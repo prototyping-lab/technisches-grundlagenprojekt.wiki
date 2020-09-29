@@ -14,7 +14,7 @@
 
 ### Semester
 
-| Type                  | Date           | Topic          |
+| Format                | Datum          | Thema       |
 |-----------------------|----------------|----------------|
 | Forum 2               | 13. OCT 2020   |   |
 | Recherche 3           | 20. OCT 2020   |   |

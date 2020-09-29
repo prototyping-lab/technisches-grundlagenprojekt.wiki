@@ -6,7 +6,7 @@
 | Intro 1 | 06. OCT 2020 — 9:00  |   |
 | Intro 2 | 06. OCT 2020 — 13:00 |   |
 | Intro 3 | 07. OCT 2020 — 9:00  |   |
-| Recherche 0 | 07. OCT 2020 — 13:00  | [Was ist ein Computer](Was ist ein Computer) |
+| Recherche 0 | 07. OCT 2020 — 13:00  | [Was ist ein Computer](Was-ist-ein-Computer) |
 | Forum 0 | 08. OCT 2020   |   |
 | Recherche 1 | 08. OCT 2020   |   |
 | Forum 1 | 09. OCT 2020   |   |

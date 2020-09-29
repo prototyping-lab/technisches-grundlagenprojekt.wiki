@@ -1,7 +1,7 @@
 
 ### Projektwoche
 
-| Format    Datum     | Thema                |                    |
+| Format              | Datum                |Thema               |
 |---------------------|----------------------|--------------------|
 | Intro 1             | 06. OCT 2020 — 9:00  |Begrüßung und Onboarding|
 | Intro 2             | 06. OCT 2020 — 13:00 |Google Pages Party  |

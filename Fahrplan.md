@@ -1,7 +1,7 @@
 
 ### Projektwoche
 
-| Type                  | Date           | Topic          |
+| Format                  | Datum           | Thema         |
 |-----------------------|----------------|----------------|
 | Intro 1 | 06. OCT 2020 — 9:00  |   |
 | Intro 2 | 06. OCT 2020 — 13:00 |   |

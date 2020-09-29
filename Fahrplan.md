@@ -9,8 +9,8 @@
 | Recherche 0         | 07. OCT 2020 — 13:00 |Was ist ein Computer|
 | Referate + Quiz 1   | 08. OCT 2020 - 9:00  |Was ist ein Computer|
 | Recherche 1         | 08. OCT 2020 - 13:00 |Codes               |
-| Referate + Quiz 2+3 | 09. OCT 2020 - 9:00  |Zahlensysteme, Alphanumerische Codes |
-| Recherche 2         | 09. OCT 2020 - 13:00 |Augen und Farben    |
+| Referate + Quiz 2+3 | 09. OCT 2020 - 9:00  |Zahlensysteme, Alphanumerische Codes
+| Recherche 2         | 09. OCT 2020 - 13:00 |Augen und Farben
 
 ### Semester
 

@@ -19,7 +19,7 @@
 | Referate + Quiz 4-6     | 13. OCT 2020   |Wie sehen wir, Bild- und Videoformate, Hardware|
 | Recherche 3             | 20. OCT 2020   |Ohren und Sound      |
 | Referate + Quiz 7-9     | 27. OCT 2020   |Wie hören wir, Audioformate, Hardware|
-| Recherche 3.            | 03. NOV 2020   |Netzwerk Technologien|
+| Recherche 3             | 03. NOV 2020   |Netzwerk Technologien|
 | Referate + Quiz 4 10-12 | 10. NOV 2020   |Ethernet, Netzwerke, Wlan|
 | Recherche 4             | 17. NOV 2020   |Netzwerk Protokolle  |
 | Referate + Quiz 5 13-15 | 24. NOV 2020   |Internet-Protokoll, Transport-Protokoll, Anwendungs-Protokolle|

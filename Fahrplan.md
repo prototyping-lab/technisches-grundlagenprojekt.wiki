@@ -23,3 +23,6 @@
 | Referate + Quiz 4 10-12 | 10. NOV 2020   |Ethernet, Netzwerke, Wlan|
 | Recherche 4             | 17. NOV 2020   |Netzwerk Protokolle  |
 | Referate + Quiz 5 13-15 | 24. NOV 2020   |Internet-Protokoll, Transport-Protokoll, Anwendungs-Protokolle|
+
+### Quiz und Referats Liste
+https://docs.google.com/document/d/14bnbo_2q-Fe-0K1R9tnOGhpQSpkxLeeWkFjXOxZCUjY/edit?usp=sharing

@@ -3,7 +3,7 @@
 
 | Type                  | Date           | Topic          |
 |-----------------------|----------------|----------------|
-| [Intro 1](Intro 1) + 2           | 06. OCT 2020   |   |
+| [Intro 1](Intro-1) + 2| 06. OCT 2020   |   |
 | Intro 3 + Recherche 0 | 07. OCT 2020   |   |
 | Forum 0 + Recherche 1 | 08. OCT 2020   |   |
 | Forum 1 + Recherche 2 | 09. OCT 2020   |   |

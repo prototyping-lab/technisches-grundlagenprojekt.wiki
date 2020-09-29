@@ -1,16 +1,16 @@
 
 ### Projektwoche
 
-| Format  | Datum     | Thema                |                    |
-|---------|-----------|----------------------|--------------------|
+| Format    Datum     | Thema                |                    |
+|---------------------|----------------------|--------------------|
 | Intro 1             | 06. OCT 2020 — 9:00  |Begrüßung und Onboarding|
 | Intro 2             | 06. OCT 2020 — 13:00 |Google Pages Party  |
 | Intro 3             | 07. OCT 2020 — 9:00  |Arbeiten mit Wiki   |
 | Recherche 0         | 07. OCT 2020 — 13:00 |Was ist ein Computer|
 | Referate + Quiz 1   | 08. OCT 2020 - 9:00  |Was ist ein Computer|
 | Recherche 1         | 08. OCT 2020 - 13:00 |Codes               |
-| Referate + Quiz 2+3 | 09. OCT 2020 - 9:00  |Zahlensysteme, Alphanumerische Codes
-| Recherche 2         | 09. OCT 2020 - 13:00 |Augen und Farben
+| Referate + Quiz 2+3 | 09. OCT 2020 - 9:00  |Zahlensysteme, Alphanumerische Codes|
+| Recherche 2         | 09. OCT 2020 - 13:00 |Augen und Farben|
 
 ### Semester
 

@@ -4,7 +4,7 @@
 | Format              | Datum                |Thema               |
 |---------------------|----------------------|--------------------|
 | Intro               | 06. OCT 2020 — 9:00  |Begrüßung und Onboarding|
-| Intro               | 06. OCT 2020 — 13:00 |Snapfilter Party  |
+| Intro               | 06. OCT 2020 — 13:00 |Google Pages / Snapfilter Party  |
 | Intro               | 07. OCT 2020 — 9:00  |Arbeiten mit Wiki, Markdown, Forms|
 | Recherche           | 07. OCT 2020 — 13:00 |Was ist ein Computer|
 | Referate + Quiz     | 08. OCT 2020 - 9:00  |Was ist ein Computer|

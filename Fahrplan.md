@@ -6,7 +6,7 @@
 | Intro               | 06. OCT 2020 — 9:00  |Begrüßung und Onboarding|
 | Intro               | 06. OCT 2020 — 13:00 |Hausparty|
 | Intro               | 07. OCT 2020 — 9:00  |Arbeiten mit Wiki, Markdown, Forms|
-| Recherche           | 07. OCT 2020 — 13:00 |[Was ist ein Computer](../Was-ist-ein-Computer)|
+| Recherche           | 07. OCT 2020 — 13:00 |[Was ist ein Computer](Was-ist-ein-Computer)|
 | Referate + Quiz     | 08. OCT 2020 - 9:00  |Was ist ein Computer|
 | Recherche           | 08. OCT 2020 - 13:00 |Codes               |
 | Referate + Quiz 2+3 | 09. OCT 2020 - 9:00  |Zahlensysteme, Alphanumerische Codes|

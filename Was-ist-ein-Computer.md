@@ -94,7 +94,7 @@ Eine Grafikkarte steuert in einem Computer die **Grafikausgabe**. Bei Ausführun
 
 ## Aufbau einer Grafikkarte
 
-![](https://codimd.s3.shivering-isles.com/demo/uploads/upload_d07db1ebd27f652430d13ef7984b51e1.png)
+![]("https://codimd.s3.shivering-isles.com/demo/uploads/upload_d07db1ebd27f652430d13ef7984b51e1.png")
 
 
 ---
@@ -115,9 +115,9 @@ Als Farbtiefe bezeichnet man die Anzahl von Bits, mit der die Farbe eines Pixels
 Für die Speichergröße eines Bildes gilt prinzipiell:
 **Speicherbedarf** = *horizontale Auflösung x vertikale Auflösung x Farbtiefe*.
    
-![Farbtiefe](https://codimd.s3.shivering-isles.com/demo/uploads/upload_dba46ece43965c2e3244c5acf3f10c20.png)
+![Farbtiefe]("https://codimd.s3.shivering-isles.com/demo/uploads/upload_dba46ece43965c2e3244c5acf3f10c20.png")
 
-![Farbtiefe2](https://codimd.s3.shivering-isles.com/demo/uploads/upload_3be08f3b756e1f936328daffa3ab4dec.png)
+![Farbtiefe2]("https://codimd.s3.shivering-isles.com/demo/uploads/upload_3be08f3b756e1f936328daffa3ab4dec.png")
 
 
 
@@ -136,6 +136,7 @@ Pixelweise erzeugung analoger Signale aus Digitalen *Steuer-, Synchronisierungs-
 ### SLI (**S**calable **L**ink **I**nterface)
 GPU Technik von NVIDIA.
 Ermöglicht Zusammenschaltung von zwei oder mehreren Grafikkarten zur Leistungssteigerung.
+
 ---
 
 # Quellen

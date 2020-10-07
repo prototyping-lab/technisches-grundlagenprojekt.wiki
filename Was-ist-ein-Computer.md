@@ -83,6 +83,61 @@ Der Prozessor ist in verschiedene Funktionsblöcke unterteilt mit jeweils unters
 Man unterscheidet zwischen einer Von-Neumann-Architektur und einer Harvard-Architektur. Bei der Von-Neumann-Architektur gibt es keine Trennung zwischen dem internen Speicher für Daten und für Programmcode.
 Dies vereinfacht die Speicherverwaltung.Bei der Harvard-Architektur werden Daten und Programme in getrennte Speicherräume gelegt. Hierbei wird die Leistungsfähigkeit gesteigert, aber auch der Verwaltungsaufwand steigt.
 
+---
+# Grafikkarten 
+
+<img src ="https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/ampere/rtx-3080/images/design/geforce-rtx-3080-3-960.jpg" width ="600" alt="VRAM">
+
+Eine Grafikkarte steuert in einem Computer die **Grafikausgabe**. Bei Ausführung eines Programms berechnet der Prozessor die Daten, leitet diese an die Grafikkarte weiter und die Grafikkarte wandelt die Daten so um, dass der Monitor alles als Bild wiedergeben kann.
+
+---
+
+## Aufbau einer Grafikkarte
+
+![](https://codimd.s3.shivering-isles.com/demo/uploads/upload_d07db1ebd27f652430d13ef7984b51e1.png)
+
+
+---
+## Bestandteile der Grafikkarte
+
+### Platine
+
+Die Platine kann als "Mainboard" der Grafikkarte angesehen werden. Hierauf verlaufen, je nach Modell unterschieldich viele Datenleitungen, welche jeweils eine maximale Übertragungsrate von *8gb/s* besitzen. Zusätzlichen werden auf der Platine, auch *PCB* (*"printed circuit board"*) genannt, verschiedene Spannungen für Chip und Speicher erzeugt und reguliert.
+
+### GPU (**G**raphic-**P**rocessing-**U**nit)
+Der GPU ist zuständig für die Durchführung von Bildberechnungen, wodurch der Hauptprozessor entlastet wird.
+
+### Grafik Speicher (Graphic Storage)
+Der Grafik Speicher bestimmt die maximale *Auflösung* und die *Farbtiefe*.
+Auflösung bezeichnet die maximale Anzahl von Bildpunkten ( Pixel ) die gesteuert werden können.
+Als Farbtiefe bezeichnet man die Anzahl von Bits, mit der die Farbe eines Pixels gespeichert wird.
+
+Für die Speichergröße eines Bildes gilt prinzipiell:
+**Speicherbedarf** = *horizontale Auflosung x vertikale Auflosung x Farbtiefe*.
+   
+![Farbtiefe](https://codimd.s3.shivering-isles.com/demo/uploads/upload_dba46ece43965c2e3244c5acf3f10c20.png)
+
+![](https://codimd.s3.shivering-isles.com/demo/uploads/upload_3be08f3b756e1f936328daffa3ab4dec.png)
+
+
+
+### Videospeicher (VRAM)
+
+Video-RAM beziehungsweise *VRAM* sind für den Einsatz auf Grafikkarten entwickelte RAM- (*Random Access Memory*) Bausteine, die Bilddaten für die Ausgabe auf Monitoren zwischenspeichern. Jeder Speicherbaustein besitzt 256MB.
+Die meisten Grafikkarten weisen zwischen 1-6GB *VRAM* auf.
+
+
+<img src ="https://www.pcgameshardware.de/screenshots/original/2014/09/NVIDIA_GeForce_GTX_980_3QtrPCB-pcgh_b2article_artwork.jpg" width ="600" alt="VRAM">
+
+
+### RAM-DAC (**D**igital-**A**nalog-**C**onverter)
+Pixelweise erzeugung analoger Signale aus Digitalen *Steuer-, Synchronisierungs-, und Bildschirminformationen*. Diese analogen Signale sind Notwendig zur Ansteuerung vom analog arbeitenden Monitor.
+
+### SLI (**S**calable **L**ink **I**nterface)
+GPU Technik von NVIDIA.
+Ermöglicht Zusammenschaltung von zwei oder mehreren Grafikkarten zur Leistungssteigerung.
+---
+
 # Quellen
 
 ## Bildquellen

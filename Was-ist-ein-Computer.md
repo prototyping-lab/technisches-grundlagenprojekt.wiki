@@ -86,7 +86,7 @@ Dies vereinfacht die Speicherverwaltung.Bei der Harvard-Architektur werden Daten
 ---
 # Grafikkarten 
 
-<img src ="https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/ampere/rtx-3080/images/design/geforce-rtx-3080-3-960.jpg" width ="600" alt="VRAM">
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/ampere/rtx-3080/images/design/geforce-rtx-3080-3-960.jpg" width ="600" alt="Grafikkarte">
 
 Eine Grafikkarte steuert in einem Computer die **Grafikausgabe**. Bei Ausführung eines Programms berechnet der Prozessor die Daten, leitet diese an die Grafikkarte weiter und die Grafikkarte wandelt die Daten so um, dass der Monitor alles als Bild wiedergeben kann.
 
@@ -127,7 +127,7 @@ Video-RAM beziehungsweise *VRAM* sind für den Einsatz auf Grafikkarten entwicke
 Die meisten Grafikkarten weisen zwischen 1-6GB *VRAM* auf.
 
 
-<img src ="https://www.pcgameshardware.de/screenshots/original/2014/09/NVIDIA_GeForce_GTX_980_3QtrPCB-pcgh_b2article_artwork.jpg" width ="600" alt="VRAM">
+<img src="https://www.pcgameshardware.de/screenshots/original/2014/09/NVIDIA_GeForce_GTX_980_3QtrPCB-pcgh_b2article_artwork.jpg" width ="600" alt="VRAM">
 
 
 ### RAM-DAC (**D**igital-**A**nalog-**C**onverter)

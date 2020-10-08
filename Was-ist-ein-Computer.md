@@ -117,6 +117,8 @@ Eine Grafikkarte steuert in einem Computer die **Grafikausgabe**. Bei Ausführun
 
 ---
 ## Bestandteile der Grafikkarte
+Da es verschiedene Hersteller von Grafikkarten gibt, unterscheiden diese sich meist im Aufbau. 
+Es gibt jedoch einige Grundsätzliche Komponenten:
 
 ### Platine
 

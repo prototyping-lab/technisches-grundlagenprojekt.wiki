@@ -38,6 +38,7 @@
 - Alle Komponenten auf Mainboard verlötet ->nicht austauschbar 
 - Massenspeicher: SSD-Flash Speicher ->2-4 GB
 - USB,Audio, Kartenleser, externes Display
+
 ![image alt](https://codimd.s3.shivering-isles.com/demo/uploads/upload_8c9260cb34f11a1c7f4324d08f980021.png)
 
 

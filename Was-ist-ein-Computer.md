@@ -1,6 +1,9 @@
 # Thema: Was ist ein Computer
-Unterteilt in:
 
-* [Hier gehts zu den elektronischen Speichern](elektronische-Speicher)
-* [Hier gehts zu dem Mainboard und den Prozessoren](Mainboard-und-Prozessor)
-* [Hier geht es zu den Geräteklassen](Geräteklassen)
+Wir haben das Thema in fünf Unterthemen gegliedert:
+
+* [Elektronischen Speicher](elektronische-Speicher)
+* [Mainboard und den Prozessoren](Mainboard-und-Prozessor)
+* [Geräteklassen](Geräteklassen)
+* [Laufwerke-und-Speichermedien](Laufwerke-und-Speichermedien)
+* [Grafikkarten](Grafikkarten)

@@ -30,8 +30,13 @@ Als Farbtiefe bezeichnet man die Anzahl von Bits, mit der die Farbe eines Pixels
 Für die Speichergröße eines Bildes gilt prinzipiell:
 **Speicherbedarf = _horizontale Auflösung x vertikale Auflösung x Farbtiefe_**.
    
-
-<img src="https://i.ibb.co/j4sqFJ3/upload-dba46ece43965c2e3244c5acf3f10c20-1.png" width="600px" alt="Farbtiefe">
+|  Auflösung | Farbtiefe in Bit | Anzahl Farben | Grafikspeicher (theoretisch) |
+| ------------- | ------------- | ------------- | ------------- |
+| 640x480 | 16  | 65536  | 1 MiByte
+| 1024x768 | 32  | 4294967304  | 4 MiByte  |
+| 1280x1024  | 24  | 16777216  | 8 MiByte |
+| 1920x1080  | 32  | 4294967269  | 8 MiByte  |
+| 3840x2160  | 36  | 68719476736  | 64 MiByte  |
 
 
 ### VRAM (Video-Speicher)

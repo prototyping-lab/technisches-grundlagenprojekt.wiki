@@ -1,4 +1,7 @@
 # Thema: Was ist ein Computer
+Unterteilt in:
+
+[Hier gehts zu den elektronischen Speichern](technisches-grundlagenprojekt/wiki/elektronische-Speicher)
 
 ## Mainboard und CPU
 ### Mainboard

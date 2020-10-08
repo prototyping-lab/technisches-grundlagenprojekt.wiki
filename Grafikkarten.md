@@ -13,11 +13,11 @@ Eine Grafikkarte steuert in einem Computer die **Grafikausgabe**. Bei Ausführun
 ---
 ## Bestandteile der Grafikkarte
 Da es verschiedene Hersteller von Grafikkarten gibt, unterscheiden diese sich meist im Aufbau. 
-Es gibt jedoch einige Grundsätzliche Komponenten:
+Es gibt jedoch einige grundsätzliche Komponenten:
 
 ### Platine
 
-Die Platine kann als "Mainboard" der Grafikkarte angesehen werden. Hierauf verlaufen, je nach Modell unterschieldich viele Datenleitungen, welche jeweils eine maximale Übertragungsrate von *8gb/s* besitzen. Zusätzlichen werden auf der Platine, auch *PCB* (*"printed circuit board"*) genannt, verschiedene Spannungen für Chip und Speicher erzeugt und reguliert.
+Die Platine kann als "Mainboard" der Grafikkarte angesehen werden. Hierauf verlaufen, je nach Modell unterschiedlich viele Datenleitungen, welche jeweils eine maximale Übertragungsrate von *8gb/s* besitzen. Zusätzlichen werden auf der Platine, auch *PCB* (*"printed circuit board"*) genannt, verschiedene Spannungen für Chip und Speicher erzeugt und reguliert.
 
 ### GPU (Graphic-Processing-Unit)
 Der GPU ist zuständig für die Durchführung von Bildberechnungen, wodurch der Hauptprozessor entlastet wird.
@@ -49,7 +49,7 @@ Die meisten Grafikkarten weisen zwischen 1-6GB *VRAM* auf.
 
 
 ### RAM-DAC (Digital-Analog-Converter)
-Pixelweise erzeugung analoger Signale aus Digitalen *Steuer-, Synchronisierungs-, und Bildschirminformationen*. Diese analogen Signale sind Notwendig zur Ansteuerung vom analog arbeitenden Monitor.
+Pixelweise Erzeugung analoger Signale aus Digitalen *Steuer-, Synchronisierungs-, und Bildschirminformationen*. Diese analogen Signale sind Notwendig zur Ansteuerung vom analog arbeitenden Monitor.
 
 ### SLI (Scalable-Link-Interface)
 SLI ist eine GPU Technik von NVIDIA.

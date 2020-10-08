@@ -121,7 +121,7 @@ Für die Speichergröße eines Bildes gilt prinzipiell:
 
 
 
-### Videospeicher (VRAM)
+### VRAM (**V**ideo-Speicher)
 
 Video-RAM beziehungsweise *VRAM* sind für den Einsatz auf Grafikkarten entwickelte RAM- (*Random Access Memory*) Bausteine, die Bilddaten für die Ausgabe auf Monitoren zwischenspeichern. Jeder Speicherbaustein besitzt 256MB.
 Die meisten Grafikkarten weisen zwischen 1-6GB *VRAM* auf.

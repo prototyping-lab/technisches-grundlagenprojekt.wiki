@@ -121,7 +121,7 @@ Eine Grafikkarte steuert in einem Computer die **Grafikausgabe**. Bei Ausführun
 
 Die Platine kann als "Mainboard" der Grafikkarte angesehen werden. Hierauf verlaufen, je nach Modell unterschieldich viele Datenleitungen, welche jeweils eine maximale Übertragungsrate von *8gb/s* besitzen. Zusätzlichen werden auf der Platine, auch *PCB* (*"printed circuit board"*) genannt, verschiedene Spannungen für Chip und Speicher erzeugt und reguliert.
 
-### GPU (G_raphic_-P_rocessing_-U_nit_)
+### GPU (Graphic-Processing-Unit)
 Der GPU ist zuständig für die Durchführung von Bildberechnungen, wodurch der Hauptprozessor entlastet wird.
 
 ### Grafik Speicher (Graphic Storage)
@@ -138,7 +138,7 @@ Für die Speichergröße eines Bildes gilt prinzipiell:
 
 
 
-### VRAM (V_ideo-Speicher_)
+### VRAM (Video-Speicher)
 
 Video-RAM beziehungsweise *VRAM* sind für den Einsatz auf Grafikkarten entwickelte RAM- (*Random Access Memory*) Bausteine, die Bilddaten für die Ausgabe auf Monitoren zwischenspeichern. Jeder Speicherbaustein besitzt 256MB.
 Die meisten Grafikkarten weisen zwischen 1-6GB *VRAM* auf.
@@ -147,10 +147,10 @@ Die meisten Grafikkarten weisen zwischen 1-6GB *VRAM* auf.
 <img src="https://www.pcgameshardware.de/screenshots/original/2014/09/NVIDIA_GeForce_GTX_980_3QtrPCB-pcgh_b2article_artwork.jpg" width ="600" alt="VRAM">
 
 
-### RAM-DAC (D_igital_-A_nalog_-C_onverter_)
+### RAM-DAC (Digital-Analog-Converter)
 Pixelweise erzeugung analoger Signale aus Digitalen *Steuer-, Synchronisierungs-, und Bildschirminformationen*. Diese analogen Signale sind Notwendig zur Ansteuerung vom analog arbeitenden Monitor.
 
-### SLI (S_calable_-L_ink_-I_nterface_)
+### SLI (Scalable-Link-Interface)
 GPU Technik von NVIDIA.
 Ermöglicht Zusammenschaltung von zwei oder mehreren Grafikkarten zur Leistungssteigerung.
 

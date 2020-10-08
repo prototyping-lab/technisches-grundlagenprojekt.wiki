@@ -18,7 +18,6 @@ Um zu zeigen, in welchem Zahlensystem sich eine Zahl befindet, hängt man einen 
 Das jeweilige Zahlensystem muss immer mit dem sogenannten Index gekennzeichnet werden.
 
 ![](https://codimd.s3.shivering-isles.com/demo/uploads/upload_2886ac66c58884d15c9dc6c9a60dd3eb.png)
-![Grafik1](https://ibb.co/qmT4Qxy)
 ## Dezimalsystem
 
 Im Dezimalsystem wird mit der Basis 10 gezählt.

@@ -1,7 +1,7 @@
 # Thema: Was ist ein Computer
 Unterteilt in:
 
-[Hier gehts zu den elektronischen Speichern](https://github.com/prototyping-lab/technisches-grundlagenprojekt/wiki/elektronische-Speicher)
+* [Hier gehts zu den elektronischen Speichern](https://github.com/prototyping-lab/technisches-grundlagenprojekt/wiki/elektronische-Speicher)
 
 ## Mainboard und CPU
 ### Mainboard

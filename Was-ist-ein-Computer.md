@@ -111,7 +111,8 @@ Eine Grafikkarte steuert in einem Computer die **Grafikausgabe**. Bei Ausführun
 
 ## Aufbau einer Grafikkarte
 
-![]("https://codimd.s3.shivering-isles.com/demo/uploads/upload_d07db1ebd27f652430d13ef7984b51e1.png")
+
+<img src="https://i.ibb.co/pRp0sNw/GraKa.png" width ="600" alt="AufbauGraKa">
 
 
 ---

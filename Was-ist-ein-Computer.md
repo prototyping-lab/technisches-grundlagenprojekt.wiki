@@ -113,7 +113,7 @@ Auflösung bezeichnet die maximale Anzahl von Bildpunkten ( Pixel ) die gesteuer
 Als Farbtiefe bezeichnet man die Anzahl von Bits, mit der die Farbe eines Pixels gespeichert wird.
 
 Für die Speichergröße eines Bildes gilt prinzipiell:
-**Speicherbedarf** = *horizontale Auflösung x vertikale Auflösung x Farbtiefe*.
+**Speicherbedarf** = **horizontale Auflösung x vertikale Auflösung x Farbtiefe**.
    
 ![Farbtiefe]("https://codimd.s3.shivering-isles.com/demo/uploads/upload_dba46ece43965c2e3244c5acf3f10c20.png")
 

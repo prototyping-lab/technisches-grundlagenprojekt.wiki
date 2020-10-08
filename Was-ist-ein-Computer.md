@@ -135,10 +135,8 @@ Als Farbtiefe bezeichnet man die Anzahl von Bits, mit der die Farbe eines Pixels
 Für die Speichergröße eines Bildes gilt prinzipiell:
 **Speicherbedarf = _horizontale Auflösung x vertikale Auflösung x Farbtiefe_**.
    
-![Farbtiefe]("https://codimd.s3.shivering-isles.com/demo/uploads/upload_dba46ece43965c2e3244c5acf3f10c20.png")
 
-![Farbtiefe2]("https://codimd.s3.shivering-isles.com/demo/uploads/upload_3be08f3b756e1f936328daffa3ab4dec.png")
-
+<img src="https://i.ibb.co/j4sqFJ3/upload-dba46ece43965c2e3244c5acf3f10c20-1.png" width="600px" alt="Farbtiefe">
 
 
 ### VRAM (Video-Speicher)

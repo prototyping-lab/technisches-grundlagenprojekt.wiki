@@ -60,3 +60,5 @@ Grundsächlich unterscheidet man die einzelne Speichermedien (flüchtig/nicht fl
 
 
 ##### [Lerninhalt verstanden ? hier geht es zum Quizz.](https://docs.google.com/forms/d/e/1FAIpQLSeQykNP8_AkWX_M1DNoxA1qqPogdG0Gly26-jRIY1tY__KcDA/viewform?usp=sf_link)
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSeQykNP8_AkWX_M1DNoxA1qqPogdG0Gly26-jRIY1tY__KcDA/viewform?usp=sf_link" target="_blank">Open page in new window</a>

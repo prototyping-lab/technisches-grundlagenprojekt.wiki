@@ -4,6 +4,10 @@
 
 ### **Einleitung**
 
+Überblick:
+
+* [Grafikkarten](#grafikkarten)
+
 #### Was ist ein Halbleiterspeicher?
 
 Das einzelne Speicherelement ist zumeist ein Halbleiterspeicher. Daten werden hierbei entweder eingelesen, zwischengespeichert, oder ausgelesen.

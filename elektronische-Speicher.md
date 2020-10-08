@@ -59,4 +59,4 @@ Grundsächlich unterscheidet man die einzelne Speichermedien (flüchtig/nicht fl
 * Speicherkapazität (gibt die vorhandenen Speicherzellen in Byte an)
 
 
-##### [Lerninhalt verstanden ? hier geht es zum Quizz.](https://docs.google.com/forms/d/e/1FAIpQLSeQykNP8_AkWX_M1DNoxA1qqPogdG0Gly26-jRIY1tY__KcDA/viewform?usp=sf_link)
+##### [Lerninhalt verstanden ? Hier geht es zum Quizz.](https://docs.google.com/forms/d/e/1FAIpQLSeQykNP8_AkWX_M1DNoxA1qqPogdG0Gly26-jRIY1tY__KcDA/viewform?usp=sf_link)

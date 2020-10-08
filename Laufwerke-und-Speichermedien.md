@@ -1,5 +1,3 @@
-# Laufwerke und Speichermedien
-
 
 ### Festplattenlaufwerke:
     - Magnetische Laufwerke (z.B. Festplatten)

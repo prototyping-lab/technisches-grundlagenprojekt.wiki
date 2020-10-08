@@ -43,8 +43,6 @@ Video-RAM beziehungsweise *VRAM* sind für den Einsatz auf Grafikkarten entwicke
 Die meisten Grafikkarten weisen zwischen 1-6GB *VRAM* auf.
 
 
-<img src="https://www.pcgameshardware.de/screenshots/original/2014/09/NVIDIA_GeForce_GTX_980_3QtrPCB-pcgh_b2article_artwork.jpg" width ="600" alt="VRAM">
-
 
 ### RAM-DAC (Digital-Analog-Converter)
 Pixelweise Erzeugung analoger Signale aus Digitalen *Steuer-, Synchronisierungs-, und Bildschirminformationen*. Diese analogen Signale sind Notwendig zur Ansteuerung vom analog arbeitenden Monitor.

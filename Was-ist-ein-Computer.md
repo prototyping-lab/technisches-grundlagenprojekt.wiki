@@ -200,4 +200,3 @@ Google: https://www.technik-kiste.de/images/Wissen/Computer/6/1.png
 ### Prozessor Kühlung
 Freepik: https://image.freepik.com/fotos-kostenlos/installieren-eines-kuehlers-auf-einem-pc-prozessor_157402-218.jpg
 
-**TODO!**

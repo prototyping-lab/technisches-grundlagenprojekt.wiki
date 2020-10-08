@@ -57,3 +57,6 @@ Grundsächlich unterscheidet man die einzelne Speichermedien (flüchtig/nicht fl
 * Datenrate ( Geschwindigkeit mit der die Daten geladen/geschrieben werden)
 * Zugriffszeit (Dauer bis auf die Speicherzelle zugegriffen werden kann)
 * Speicherkapazität (gibt die vorhandenen Speicherzellen in Byte an)
+
+
+##### [Lerninhalt verstanden ? Hier gehts zum Quiz](https://forms.gle/ZGSLesgYsXief6bx)

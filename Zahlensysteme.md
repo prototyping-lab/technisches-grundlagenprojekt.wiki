@@ -54,3 +54,6 @@ Das liegt daran, dass wir Ziffern von 0 bis 9 haben, hier jede Stelle jedoch 16 
 Ansonsten gehen wir wieder die einzelnen Stellen von links nach rechts durch und schreiben uns heraus, wie oft die einzelnen Stellen in der Hexadezimalzahl vorkommen (Beispiel siehe Grafik). So können wir die Hexadezimalzahl in eine Dezimalzahl umrechnen.
 
 ![](https://codimd.s3.shivering-isles.com/demo/uploads/upload_4d47be8c4dc29539d5ab896de8cab400.png)
+
+## Quiz
+[Teste dein Wissen](https://docs.google.com/forms/d/e/1FAIpQLSfXIkcVCIhrjinNUnThLmMph7-aaaTI-jY5NCp8acal9_OXIQ/viewform)

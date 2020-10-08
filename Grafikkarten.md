@@ -47,7 +47,7 @@ Die meisten Grafikkarten weisen zwischen 1-6GB *VRAM* auf.
 Pixelweise erzeugung analoger Signale aus Digitalen *Steuer-, Synchronisierungs-, und Bildschirminformationen*. Diese analogen Signale sind Notwendig zur Ansteuerung vom analog arbeitenden Monitor.
 
 ### SLI (Scalable-Link-Interface)
-GPU Technik von NVIDIA.
-Ermöglicht Zusammenschaltung von zwei oder mehreren Grafikkarten zur Leistungssteigerung.
+SLI ist eine GPU Technik von NVIDIA.
+Sie Ermöglicht Zusammenschaltung von zwei oder mehreren Grafikkarten zur Leistungssteigerung.
 
 ---

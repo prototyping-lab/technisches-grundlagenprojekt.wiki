@@ -188,7 +188,7 @@ So sind diese Emoji z. Bsp. **💩,🍌,🍆,😏** in der Generation Y  mit ein
 
 
 
-<img src="https://s3.eu-central-1.amazonaws.com/centaur-wp/econsultancy/prod/content/uploads/archive/images/0007/3078/oban_emoji1.png">
+<img src="https://i.ibb.co/FVBLbCc/Screenshot-20201009-151749.jpg">
 
 
 

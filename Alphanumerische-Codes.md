@@ -1,10 +1,10 @@
-
+# 🧙‍♂️
 
 ### Was ist überhaupt ein Code?
 
 Ein Code ist eine klare Vorschrift, die jedem Zeichen eines Zeichenvorrats einem anderen Zeichen eines anderen Zeichenvorrats zuordnet. Beispielsweise stellt der Morsecode eine klare Zuordnung zwischen Buchstaben und einer Abfolge kurzer und langer Signale her.
 
-# 🧙‍♂️
+
 
 
 ## Code-Arten

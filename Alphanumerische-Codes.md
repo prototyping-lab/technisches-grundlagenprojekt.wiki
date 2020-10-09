@@ -174,7 +174,7 @@ Der Code 8859-8	steht für Hebräisch
 
 ### Unicode
 Auch Unicode baut auf ASCII auf. Im Moment (Version 13.1) enthält Unicode 143,859  Zeichen.
-ASCII ist der Ursprung von Unicode. In der aktuellen Version 13.0 enthält Unicode 143,859 Zeichen und ist damit der umfangreichste Alphanumerische Code. Seine Vorteile liegen dadrin, dass dieser Code um Sprachen und Zeichen erweitert werden kann ohne diese zu kodieren.
+ASCII ist der Ursprung von Unicode. In der aktuellen Version 13.0 enthält Unicode 143,859 Zeichen und ist damit der umfangreichste Alphanumerische Code. Seine Vorteile liegen dadrin, dass dieser Code um Sprachen und Zeichen erweitert werden kann ohne diese in ein andern Code kodieren, wobei Kodierungsfehler entstehen könnten.
 
 Das Ziel von Unicode ist es, alle Zeichen der Welt, aus allen Sprachen in einem Paket zusammenzuführen. Dies funktioniert nur, indem Unicode die inkompatiblen Kodierung zwischen den verschiedenen Ländern beseitigt.
 

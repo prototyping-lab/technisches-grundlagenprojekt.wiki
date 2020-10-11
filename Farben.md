@@ -16,8 +16,7 @@ Diese erzeugen eine chemische Reaktion und schicken dann ***Impulse an unser Geh
 
 Es muss aber auch gesagt werden das unsere Zäpfchen und Stäbchen nicht alle Spektrale Wellenlängen aufnehmen und bearbeiten können.
 
-Bildquellen:
-https://imgur.com/user/timhfg
+
 
 Lediglich die folgenden Wellenlängen
 
@@ -99,3 +98,7 @@ Es gibt zwei Farbmischungsvariante welche genutzt werden. Einmal die Additive Fa
     
 	Im Druck werden eigentlich keine Farben gemischt solang man mit CMYK drucken kann und genug Druckwerke zur Verfügung hat. 
 	Wenn ja, werden die Farben übereinander im kleinen Raster gedruckt und so sieht es gemischt aus → es mischt sich additiv im Auge.
+
+
+Bildquellen:
+https://imgur.com/user/timhfg

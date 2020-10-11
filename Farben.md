@@ -1,6 +1,6 @@
 ## Wie sehen wir Menschen die Farben
 
-![opening Pic](https://i.imgur.com/6dcNvzk.png)
+<img src="https://i.imgur.com/Ig68CLo.jpeg" alt="Opener" width="1000px">
 
  ### Farbsehen durch unser Auge
  Wie sehen wir die Farben?
@@ -12,7 +12,7 @@ Auf der Netzhaut angekommen, sind unsere Rezeptoren ***(Zäpfchen & Stäbchen)**
 
 Diese erzeugen eine chemische Reaktion und schicken dann ***Impulse an unser Gehirn***.
 
-![Das Auge](https://i.imgur.com/KNKzOTM.jpeg)
+<img src="https://i.imgur.com/agrQ1MP.jpeg" alt="Aufbau Auge" width="1000px">
 
 Es muss aber auch gesagt werden das unsere Zäpfchen und Stäbchen nicht alle Spektrale Wellenlängen aufnehmen und bearbeiten können.
 
@@ -29,7 +29,7 @@ Für die restlichen Wellenlängen darüber und darunter können unsere Stäbchen
         - alles > 700 nm
           Infrarot
 
-![Wellenlängen](https://i.imgur.com/YwxjTSe.png)
+<img src="https://i.imgur.com/csbD533.jpeg" alt="Wellenlängen" width="1000px">
 
 ## Farbräume
 Woraus bestehen Farbräume?

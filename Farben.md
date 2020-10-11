@@ -16,6 +16,9 @@ Diese erzeugen eine chemische Reaktion und schicken dann ***Impulse an unser Geh
 
 Es muss aber auch gesagt werden das unsere Zäpfchen und Stäbchen nicht alle Spektrale Wellenlängen aufnehmen und bearbeiten können.
 
+Bildquellen:
+https://imgur.com/user/timhfg
+
 Lediglich die folgenden Wellenlängen
 
     - Blaubereich (Blaurezeptoren) 450 - 470 nm

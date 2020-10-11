@@ -1,6 +1,6 @@
 ## Wie sehen wir Menschen die Farben
 
-![opening Pic](https://codimd.s3.shivering-isles.com/demo/uploads/upload_bbbcd30a1bd9a965712665612914baee.png)
+![opening Pic](https://i.imgur.com/6dcNvzk.png)
 
  ### Farbsehen durch unser Auge
  Wie sehen wir die Farben?
@@ -11,6 +11,8 @@ Die Iris funktioniert dabei wie eine Blende bei einer Kamera und regelt die Hell
 Auf der Netzhaut angekommen, sind unsere Rezeptoren ***(Zäpfchen & Stäbchen)*** welche das Licht (Wellenlängen) aufnehmen.
 
 Diese erzeugen eine chemische Reaktion und schicken dann ***Impulse an unser Gehirn***.
+
+![Das Auge](https://i.imgur.com/KNKzOTM.jpeg)
 
 Es muss aber auch gesagt werden das unsere Zäpfchen und Stäbchen nicht alle Spektrale Wellenlängen aufnehmen und bearbeiten können.
 
@@ -26,6 +28,8 @@ Für die restlichen Wellenlängen darüber und darunter können unsere Stäbchen
           Ultraviolett
         - alles > 700 nm
           Infrarot
+
+![Wellenlängen](https://i.imgur.com/YwxjTSe.png)
 
 ## Farbräume
 Woraus bestehen Farbräume?

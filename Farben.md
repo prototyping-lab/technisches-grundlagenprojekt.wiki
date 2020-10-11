@@ -93,7 +93,7 @@ Es gibt zwei Farbmischungsvariante welche genutzt werden. Einmal die Additive Fa
 
 <img src="https://i.imgur.com/RSOGlWC.jpg" alt="CMYK" width="200px">
     
-  #### In welchem Bereich werden diese verwendet?
+#### In welchem Bereich werden diese verwendet?
     Grundsätzlich in allen Print Produkten.
     
 	Im Druck werden eigentlich keine Farben gemischt solang man mit CMYK drucken kann und genug Druckwerke zur Verfügung hat. 

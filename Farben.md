@@ -70,7 +70,7 @@ Standartmäßig wird in der Industrie mit CMYK gedruckt.
 Es gibt zwei Farbmischungsvariante welche genutzt werden. Einmal die Additive Farbmischung sowie die Subtraktive Farbmischung.
 
 - **Additive** Farbmischung – physiologische Farbmischung **(R G B)**
-	Bei additiven Farbmischungen werden Lichtenergien verschiedener Spektralbereiche addiert. 	Die Mischfarbe (Additive Farbmischung – Licht Farbe) enthält also mehr Licht als die Ausgangsfarbe. Durch Mischung der drei Additiven Farben entsteht ► Weiße
+	Bei additiven Farbmischungen werden Lichtenergien verschiedener Spektralbereiche addiert. 	Die Mischfarbe (Additive Farbmischung – Licht Farbe) enthält also mehr Licht als die Ausgangsfarbe. Durch Mischung der drei Additiven Farben entsteht ► Weiß
     
     - Rot + Grün = Gelb
     - Grün + Blau = Cyan

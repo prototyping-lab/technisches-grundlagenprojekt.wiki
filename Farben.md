@@ -78,6 +78,8 @@ Es gibt zwei Farbmischungsvariante welche genutzt werden. Einmal die Additive Fa
     #### In welchem Bereich werden diese verwendet?
    Monitor, Digitalkameras, Bühnenbeleuchtung usw.
 
+<img src="https://i.imgur.com/j0eHy5D.jpg" alt="RGB" width="200px">
+
     
 - **Subtraktive** Farbmischung - physikalische Farbmischung **(C M Y K)**
     Bei dieser Farbmischung wird Licht gemindert. Die Mischung hier wird im Gegensatz zur Additiven Farbmischung     dunkler. Theoretisch sollte schwarz entstehen – ist aber nie der Fall.
@@ -86,6 +88,8 @@ Es gibt zwei Farbmischungsvariante welche genutzt werden. Einmal die Additive Fa
     - Gelb + Cyan = Grün
     - Magenta + Cyan = Blau
     - Magenta + Gelb + Cyan = Schwarz
+
+<img src="https://i.imgur.com/RSOGlWC.jpg" alt="CMYK" width="200px">
     
   #### In welchem Bereich werden diese verwendet?
     Grundsätzlich in allen Print Produkten.

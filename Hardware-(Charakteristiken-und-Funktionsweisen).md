@@ -1,0 +1,130 @@
+# Auge und Farben
+# Hardware
+
+
+Man unterscheidet zwei Kategorien der Darstellungsmedien
+* Selbstleuchtende Medien wie Monitore oder diverse Display technologien oder
+* nicht selbstleuchtende Objekte wie Druckerzeugnisse, farbige Gegenstände
+
+
+## Monitore
+> Ein Bildschirm (auch Monitor bzw. englisch Screen oder Display) ist eine elektrisch angesteuerte Anzeige zur optischen Signalisierung von veränderlichen Informationen wie Zeichen und Bilder.
+> 
+
+![image alt](https://i.imgur.com/ZPoboMG.png)
+
+*Abbildung x - Computer-Monitor*
+
+Das übliche Format von Comouter-Monitoren beträgt 16:9 bei einer Auflösung von 1920x1080px und findet man häufig als Full HD Monitoren, Notebooks und Smartphones.
+Die Kennzeichnung der Monitorgröße erfolgt durch Angabe der Bilddiagonale in Inch, im Deutschen spricht man jedoch von Zoll (Abkürzung: "). Ein Inch entspricht einer Länge von 2,54 Zentimetern, so dass ein 20"-Monitor eine sichtbare Bilddiagonale von etwa 20 · 2,54 = 51 cm aufweist. Monitore besitzen üblicherweise eine Bilddiagonale zwischen 13 und 30 Zoll.
+
+
+
+Die Monitortechnologie bietet zwei wesentliche Medientypen.
+
+
+
+----
+
+### Röhrenmonitore 
+Röhrenmonitore stellen Bilder durch Ablenken von Elektronenstrahlen dar, indem am hinteren Ende der Röhre von der Kathode ein Elektronenstrahl erzeugt wird, der in Richtung Anzeigefläche gerichtet ist und dort auf die Scheibe prallt. Jede Kathodenstrahl-Röhre verfügt über drei Kathoden. Jeweils eine für die Farben Rot, Grün und Blau (Grundfarben).
+Bevor die Strahlen jedoch verwendet werden können, werden sie durch eine Loch oder eine Streifenmaske geschickt, in derer die drei Elektronenstrahlen (Rot, Grün und Blau) so gebündelt werden, dass sie exakt ihre Farbe im Phosphor innerhalb der Scheibe treffen. Je besser dies gelingt, desto hochwertiger und klarer ist die Bilddarstellung. Bei Röhrenmonitore handelt es sich um eine additive Farbmischung, je nachdem welcher der drei Farbpunkte innerhalb eines Farbtripels (RGB) leuchtet, ergibt sich ein so genannter Pixel-Farbpunkt. Leuchten beispielsweise Rot und Grün, ergibt sich die Farbe Gelb.
+ 
+![image alt](https://i.imgur.com/c0Gh543.png)
+
+*Abbildung x - Kombinationen der Elektronenstrahlen*
+
+Nachteile der Röhrenmonitore sind das Flimmern, besonders wenn das Bild feststeht. Der Grund dafür ist, dass die Elektronenstrahlen in einer bestimmten Frequenz zeilenweise von oben nach unten wandern.
+
+
+
+----
+
+
+### Thin Film Transistor (TFT) / Liquid Crystal Display (LCD) 
+Das Funktionsprinzip eines TFT- /LCD-Monitors besteht darin, dass Flüssigkristalle entdeckt wurden, die durch Anlegen eines elektrischen Feldes ihre Lage verändern und dabei lichtdurchlässig werden. Das elektrische Feld ist durch winzige elektronische Schalter (TFT, Thin Film Transistor) ein- oder ausschaltbar. Da sich Farben additiv aus den drei Grundfarben Rot, Grün und Blau zusammensetzen, werden für jeden Bildpunkt drei Transistoren benötigt. Die Farben werden dabei mit Hilfe von Farbﬁltern aus weißem Licht gewonnen. Für ein Display mit beispielsweise 1.920 x 1.080 Bildpunkten ergibt sich damit ein Bedarf von 1.920 x 1.080 x 3 = 6.220.800 Transistoren. Im Gegensatz zu Röhrenmonitoren sind TFT- /LCD-Monitore frei von Flimmern. Es werden nur die jeweils sich ändernden Bildpunkte an- oder ausgeschaltet, so dass eigentlich starre Bilder aus sich ständig austauschenden Bildelementen entstehen. 
+ 
+![LCD](https://s12.directupload.net/images/201013/v5nyczwb.png)
+
+*Abbildung x - Schematische Darstellung der Schichten eines TFT-Displays*
+
+----
+
+
+
+### OLED (Organische Licht Emittierende Dioden)
+> OLED kann als Nachfolgetechnologie von LCD angesehen werden. 
+> 
+OLED sind flexible Kunststoff-Displays aus organischen Leuchtdioden. Derzeit gibt es OLED Monitore auf dem Markt, jedoch hält sich die Nutzungsdauer in Grenzen. Zukünftlich sollen sie aufrollbare Bildschirme ermöglichen, in allen erdenklichen Größen herstellbar, sehr lichtstark aber dennoch extrem gering im Stromverbrauch sein und aus jedem Blickwinkel ein brillantes Bild bieten.
+
+
+----
+
+
+## Drucker
+> Drucker dienen der Ausgabe von Texten und Grafiken auf Papier.
+> 
+
+![image alt](https://i.imgur.com/LiPxtYE.jpg)
+
+Abbildung x - Drucker*
+
+Bei Druckerzeugnissen werden die Farben Cyan Magenta und Gelb nach subtraktiven Farbmischung gemischt und in der Regel wird die Farbe Schwarz zusätzlich verwendet um den Kontrast zu erhöhen, da die CMY Farben gemeinsam, kein so kräftiges Schwarz ergeben.
+Der wichtigste Kennwert eines Druckers ist seine Auﬂösung: Hierunter wird die Anzahl an Druckpunkten (dots) verstanden, die der Drucker auf einer Strecke von einem Inch (= 2,54 cm) ausdrucken kann. Die Einheit der Auﬂösung wird in dpi (dots per inch) angegeben. 
+Die Druckauﬂösung ist in den letzten Jahren ständig angestiegen, heutige Geräte erreichen bis zu 9.600. Viele Druckermodelle verwenden eine unterschiedliche Auﬂösung in horizontaler und vertikaler Richtung. Dieser Unterschied wird durch die Angabe zweier Auﬂösungen (z. B. 5.000 x 2.500 dpi) zum Ausdruck gebracht – im wahrsten Sinne des Wortes! Hö-hö!
+
+
+----
+
+## Scanner
+
+> Unter einem Scanner versteht man allgemein ein optisches Datenerfassungsgerät, mit dem es möglich ist, Dokumente, Texte und Abbildungen (auf bedruckten Papier oder ähnliches) mithilfe von Sensoren zu erfassen und diese in eine digitale Form zu bringen, sodass sie mit einem Computer verarbeitet, analysiert und dargestellt werden kann. 
+> 
+Image Scanner hinzufügen aus Einfache IT-Systeme Seite 186
+
+Bei einem Scanvorgang wird das Dokument jeweils von einer Lichtquelle beleuchtet. Dieses Licht wird in Abhängigkeit der Farbgestaltung des Dokuments unterschiedlich reflektiert und von lichtempfindlichen Sensoren (CMOS-Bausteine) aufgenommen. Beim Papierscannern werden platzsparende LEDs eingesetzt. LEDs benötigen keine Aufwärmphase, und sind sofort betriebsbereit. 
+
+
+
+### CMOS-Bausteine
+
+> Die Aufzeichnung der reflektierten Lichtwerte erfolgt bei Scannern mit winzigen lichtempfindlichem CMOS-Elementen (Complementary Mental Oxid Semiconductor)
+
+Image CMOS Bausteine
+
+Diese CMOS-austeine erzeugen bei Auftreffen entsprechender Lichtstärke elektrische Ladungen die anschließend mit dem Signal-Aufbereiter weiterverarbeitet werden. Durch den Einsatz von Spiegeln, lassen sich störende Einflüsse wie Streulicht vermeiden. Um ein Farbiges Dokument auffassen zu können, besitzen die CMOS-Bausteine der modernen Scanner jeweils einen Rot-, Grün- und Blaufilter, die die elektrischen Ladungen in unterschiedlichen Größen weitergeben, denn jede größe entspricht jeweils einem bestimmten Farbwert.
+Diesen Farbwertsignale werden anschließend in ein Digitalsignal umgewandelt welches vom PC zu einer Bitmap-Grafik verarbeitet werden kann.
+
+----
+
+## Digitalkamera
+> Ein digitaler Fotoapparat, auch Digitalkamera genannt, ist ein Fotoapparat, bei dem das Aufnahmemedium Film durch einen elektronischen Bildwandler (Sensor) ersetzt wurde. 
+> 
+![image alt](https://i.imgur.com/syZXN6V.jpg)
+
+*Abbildung x - Digitalkamera*
+
+Bei einer Digitalkamera gelangt das einfallende Licht über die Blende und eine oder mehrere Linsen auf den Lichtempfindlichen CMOS-Chip. Dieser wandelt das Licht pixelweise in elektrische Signale die vom nachfolgenden A/D Wandler digitalisiert werden. Die digitalisierten Daten werden kurzzeitig in einem Zwischenspeicher abgelegt und durch entsprechende Bildverarbeitungssoftwares die Bildqualität überprüft und ggf. automatisch Korrekturen vorgenommen, Pixelfehler beseitigt und die Daten komprimiert. Im Anschluss werden die Bilder im eingebauten TFT-Display angezeigt, auf die Speicherkarte geschrieben oder direkt über die eingebaute Schnittstelle (Interface) ausgegeben.
+Die Qualitätsbestimmende Größen einer Digitalkamera sind die Pixelzahl, die Größe der lichtempfindlichen Aufnahmefläche des CMOS-Chips und die Farnauflösung (Farbtiefe). Je kleiner hierbei ein einzelner Pixel ist, desto lichtunempflindlicher wird er.
+
+![image alt](https://i.imgur.com/X4w1k3c.png)
+
+*Abbildung x - Aufbau einer Digitalkamera*
+
+
+
+
+
+## Quellen
+
+**Abbildung x - Schematische Darstellung der Schichten eines TFT-Displays**
+> Aus dem Lehrbuch Kompendium der Mediengestaltung auf Seite 280
+> 
+**Abbildung x -**
+> xyz
+> 
+ 
+
+
+
+

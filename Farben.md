@@ -96,8 +96,8 @@ Es gibt zwei Farbmischungsvariante welche genutzt werden. Einmal die Additive Fa
 #### In welchem Bereich werden diese verwendet?
     Grundsätzlich in allen Print Produkten.
     
-	Im Druck werden eigentlich keine Farben gemischt solang man mit CMYK drucken kann und genug Druckwerke zur Verfügung hat. 
-	Wenn ja, werden die Farben übereinander im kleinen Raster gedruckt und so sieht es gemischt aus → es mischt sich additiv im Auge.
+Im Druck werden eigentlich keine Farben gemischt solang man mit CMYK drucken kann und genug Druckwerke zur Verfügung hat. 
+Wenn ja, werden die Farben übereinander im kleinen Raster gedruckt und so sieht es gemischt aus → es mischt sich additiv im Auge.
 
 
 Bildquellen:

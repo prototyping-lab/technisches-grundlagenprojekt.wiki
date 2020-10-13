@@ -1,4 +1,4 @@
-## Wie sehen wir Menschen die Farben
+## Wie sehen wir Menschen Farben
 
 <img src="https://i.imgur.com/Ig68CLo.jpeg" alt="Opener" width="1000px">
 

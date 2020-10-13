@@ -1,4 +1,3 @@
-
 <img src="https://i.imgur.com/Ig68CLo.jpeg" alt="Opener" width="1000px">
 
  ## Farbsehen durch das menschliche Auge

@@ -61,7 +61,7 @@ Jede farbgebende Methode hat ihren eigenen Farbraum.
     das neueste Farbprofil, bietet eine größere Farbpalette als Adobe RGB und funktioniert mit den modernen DSLRs und spiegellosen Kameras. 
     
 - #### CMY
-Farbräume bieten oft weniger Farben an als die mögliche Palette von einer Kamera.
+    Farbräume bieten oft weniger Farben an als die mögliche Palette von einer Kamera.
 Trotzdem braucht man einen Farbraum um z.B. am Ende von einem Druckprodukt die richtigen Farben zu haben ohne, dass die sich verfälschen.
 
 Sowie RGB das einfachste und praktischste für additive Farben ist, spielt CMY bei Druckprodukten die wichtigste Rolle da es eine subtraktive Farbmischung hat. Der Hintergrund auf dem Papier ist Weiß, und darauf kommen die Farben

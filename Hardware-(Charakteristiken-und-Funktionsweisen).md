@@ -14,7 +14,7 @@ Man unterscheidet zwei Kategorien der Darstellungsmedien
 <img src="https://i.imgur.com/ZPoboMG.png" alt="Monitore" width="800" height="500">
 
 
-*Abbildung x - Computer-Monitor*
+*Abbildung 1 - Computer-Monitor*
 
 Das übliche Format von Computer-Monitoren beträgt 16:9 bei einer Auflösung von 1920x1080px und findet man häufig als Full HD Monitoren, Notebooks und Smartphones.
 Die Kennzeichnung der Monitorgröße erfolgt durch Angabe der Bilddiagonale in Inch, im Deutschen spricht man jedoch von Zoll (Abkürzung: "). Ein Inch entspricht einer Länge von 2,54 Zentimetern, so dass ein 20"-Monitor eine sichtbare Bilddiagonale von etwa 20 · 2,54 = 51 cm aufweist. Monitore besitzen üblicherweise eine Bilddiagonale zwischen 13 und 30 Zoll.
@@ -34,7 +34,7 @@ Bevor die Strahlen jedoch verwendet werden können, werden sie durch eine Loch- 
  <img src="https://i.imgur.com/c0Gh543.png" alt="Röhrenmonitore" width="800" height="350">
  
 
-*Abbildung x - Kombinationen der Elektronenstrahlen*
+*Abbildung 2 - Kombinationen der Elektronenstrahlen*
 
 Nachteile der Röhrenmonitore sind das Flimmern, besonders wenn das Bild feststeht. Der Grund dafür ist, dass die Elektronenstrahlen in einer bestimmten Frequenz zeilenweise von oben nach unten wandern.
 
@@ -49,7 +49,7 @@ Das Funktionsprinzip eines TFT- /LCD-Monitors besteht darin, dass Flüssigkrista
 
 <img src="https://s12.directupload.net/images/201013/v5nyczwb.png" alt="TFT-Display" width="800" height="450">
 
-*Abbildung x - Schematische Darstellung der Schichten eines TFT-Displays*
+*Abbildung 3 - Schematische Darstellung der Schichten eines TFT-Displays*
 
 ----
 
@@ -71,7 +71,7 @@ OLED sind flexible Kunststoff-Displays aus organischen Leuchtdioden. Derzeit gib
 
 <img src="https://i.imgur.com/LiPxtYE.jpg" alt="Drucker" width="800" height="700">
 
-Abbildung x - Drucker*
+*Abbildung 4 - Drucker*
 
 Bei Druckerzeugnissen werden die Farben Cyan Magenta und Gelb nach subtraktiven Farbmischung gemischt und in der Regel wird die Farbe Schwarz zusätzlich verwendet, um den Kontrast zu erhöhen, da die CMY Farben gemeinsam, kein so kräftiges Schwarz ergeben.
 Der wichtigste Kennwert eines Druckers ist seine Auﬂösung: Hierunter wird die Anzahl an Druckpunkten (dots) verstanden, die der Drucker auf einer Strecke von einem Inch (= 2,54 cm) ausdrucken kann. Die Einheit der Auﬂösung wird in dpi (dots per inch) angegeben. 
@@ -84,7 +84,10 @@ Die Druckauﬂösung ist in den letzten Jahren ständig angestiegen, heutige Ger
 
 > Unter einem Scanner versteht man allgemein ein optisches Datenerfassungsgerät, mit dem es möglich ist, Dokumente, Texte und Abbildungen (auf bedruckten Papier oder ähnliches) mithilfe von Sensoren zu erfassen und diese in eine digitale Form zu bringen, sodass sie mit einem Computer verarbeitet, analysiert und dargestellt werden kann. 
 > 
-Image Scanner hinzufügen aus Einfache IT-Systeme Seite 186
+
+<img src="https://i.imgur.com/NpVy8Ui.png" alt="Aufbau_eines_Scanners" width="800" height="400">
+
+*Abbildung 5 - Aufbau eines Scanners*
 
 Bei einem Scanvorgang wird das Dokument jeweils von einer Lichtquelle beleuchtet. Dieses Licht wird in Abhängigkeit der Farbgestaltung des Dokuments unterschiedlich reflektiert und von lichtempfindlichen Sensoren (CMOS-Bausteine) aufgenommen. Beim Papierscannern werden platzsparende LEDs eingesetzt. LEDs benötigen keine Aufwärmphase, und sind sofort betriebsbereit. 
 
@@ -94,7 +97,6 @@ Bei einem Scanvorgang wird das Dokument jeweils von einer Lichtquelle beleuchtet
 
 > Die Aufzeichnung der reflektierten Lichtwerte erfolgt bei Scannern mit winzigen lichtempfindlichem CMOS-Elementen (Complementary Mental Oxid Semiconductor)
 
-Image CMOS Bausteine
 
 Diese CMOS-Bausteine erzeugen bei Auftreffen entsprechender Lichtstärke elektrische Ladungen die anschließend mit dem Signal-Aufbereiter weiterverarbeitet werden. Durch den Einsatz von Spiegeln, lassen sich störende Einflüsse wie Streulicht vermeiden. Um ein Farbiges Dokument auffassen zu können, besitzen die CMOS-Bausteine der modernen Scanner jeweils einen Rot-, Grün- und Blaufilter, die die elektrischen Ladungen in unterschiedlichen Größen weitergeben, denn jede größe entspricht jeweils einem bestimmten Farbwert.
 Diesen Farbwertsignale werden anschließend in ein Digitalsignal umgewandelt welches vom PC zu einer Bitmap-Grafik verarbeitet werden kann.
@@ -107,7 +109,7 @@ Diesen Farbwertsignale werden anschließend in ein Digitalsignal umgewandelt wel
 
 <img src="https://i.imgur.com/syZXN6V.jpg" alt="Digitalkamera" width="800" height="540">
 
-*Abbildung x - Digitalkamera*
+*Abbildung 6 - Digitalkamera*
 
 Bei einer Digitalkamera gelangt das einfallende Licht über die Blende und eine oder mehrere Linsen auf den Lichtempfindlichen CMOS-Chip. Dieser wandelt das Licht pixelweise in elektrische Signale die vom nachfolgenden A/D Wandler digitalisiert werden. Die digitalisierten Daten werden kurzzeitig in einem Zwischenspeicher abgelegt und durch entsprechende Bildverarbeitungssoftwares die Bildqualität überprüft und ggf. automatisch Korrekturen vorgenommen, Pixelfehler beseitigt und die Daten komprimiert. Im Anschluss werden die Bilder im eingebauten TFT-Display angezeigt, auf die Speicherkarte geschrieben oder direkt über die eingebaute Schnittstelle (Interface) ausgegeben.
 Die Qualitätsbestimmende Größen einer Digitalkamera sind die Pixelzahl, die Größe der lichtempfindlichen Aufnahmefläche des CMOS-Chips und die Farnauflösung (Farbtiefe). Je kleiner hierbei ein einzelner Pixel ist, desto lichtunempfindlicher wird er.
@@ -116,26 +118,16 @@ Die Qualitätsbestimmende Größen einer Digitalkamera sind die Pixelzahl, die G
 
 <img src="https://i.imgur.com/X4w1k3c.png" alt="Aufbau_Digitalkamera" width="800" height="400">
 
-*Abbildung x - Aufbau einer Digitalkamera*
+*Abbildung 7 - Aufbau einer Digitalkamera*
 
 
 
+## Quiz:
 
-
-
-
-
+### [Hier gehts zum Quiz](https://forms.gle/F6Le1yuPe6883uVx5)
+----
 
 ## Quellen
 
-**Abbildung x - Schematische Darstellung der Schichten eines TFT-Displays**
+**Abbildung 3 - Schematische Darstellung der Schichten eines TFT-Displays**
 > Aus dem Lehrbuch Kompendium der Mediengestaltung auf Seite 280
-> 
-**Abbildung x -**
-> xyz
-> 
- 
-
-
-
-

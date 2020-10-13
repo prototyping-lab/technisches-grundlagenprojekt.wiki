@@ -124,7 +124,7 @@ Die Qualitätsbestimmende Größen einer Digitalkamera sind die Pixelzahl, die G
 
 ## Quiz:
 
-### [Hier gehts zum Quiz](https://forms.gle/F6Le1yuPe6883uVx5)
+### [Hier gehts zum Quiz](https://forms.gle/mAfo4vNm5DCYexnY9)
 ----
 
 ## Quellen

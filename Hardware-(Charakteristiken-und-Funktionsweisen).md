@@ -47,7 +47,7 @@ Nachteile der Röhrenmonitore sind das Flimmern, besonders wenn das Bild festste
 Das Funktionsprinzip eines TFT- /LCD-Monitors besteht darin, dass Flüssigkristalle entdeckt wurden, die durch Anlegen eines elektrischen Feldes ihre Lage verändern und dabei lichtdurchlässig werden. Das elektrische Feld ist durch winzige elektronische Schalter (TFT, Thin Film Transistor) ein- oder ausschaltbar. Da sich Farben additiv aus den drei Grundfarben Rot, Grün und Blau zusammensetzen, werden für jeden Bildpunkt drei Transistoren benötigt. Die Farben werden dabei mit Hilfe von Farbﬁltern aus weißem Licht gewonnen. Für ein Display mit beispielsweise 1.920 x 1.080 Bildpunkten ergibt sich damit ein Bedarf von 1.920 x 1.080 x 3 = 6.220.800 Transistoren. Im Gegensatz zu Röhrenmonitoren sind TFT- /LCD-Monitore frei von Flimmern. Es werden nur die jeweils sich ändernden Bildpunkte an- oder ausgeschaltet, so dass eigentlich starre Bilder aus sich ständig austauschenden Bildelementen entstehen. 
  
 
-<img src="https://s12.directupload.net/images/201013/v5nyczwb.png" alt="TFT-Display" width="800" height="400">
+<img src="https://s12.directupload.net/images/201013/v5nyczwb.png" alt="TFT-Display" width="800" height="450">
 
 *Abbildung x - Schematische Darstellung der Schichten eines TFT-Displays*
 

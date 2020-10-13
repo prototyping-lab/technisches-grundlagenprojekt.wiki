@@ -14,7 +14,7 @@ Diese erzeugen eine chemische Reaktion und schicken dann ***Impulse an unser Geh
 
 <img src="https://i.imgur.com/agrQ1MP.jpeg" alt="Aufbau Auge" width="1000px">
 
-Es muss aber auch gesagt werden das unsere Zäpfchen und Stäbchen nicht alle Spektrale Wellenlängen aufnehmen und bearbeiten können.
+Es muss aber auch gesagt werden das unsere Zäpfchen und Stäbchen nicht alle Wellenlängen aufnehmen und bearbeiten können.
 
 
 

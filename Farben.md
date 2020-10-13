@@ -1,24 +1,24 @@
-## Wie sehen wir Menschen Farben
+#Farben
 
 <img src="https://i.imgur.com/Ig68CLo.jpeg" alt="Opener" width="1000px">
 
- ### Farbsehen durch unser Auge
- Wie sehen wir die Farben?
+ ## Farbsehen durch das menschliche Auge
+ #Wie sehen wir Farben?
 
-Am Anfang gesagt, sehen wir lediglich, aber keine Farbe, sondern Licht.
-Es ist einfach erklärt, das Licht was unser Auge sieht wird von der Linse fokussiert und fällt gebündelt auf unsere Netzhaut.
+Am Anfang, sehen wir lediglich, aber keine Farbe, sondern Licht.
+Es ist einfach erklärt, das Licht, was unser Auge sieht, wird von der Linse fokussiert und fällt gebündelt auf unsere Netzhaut.
 Die Iris funktioniert dabei wie eine Blende bei einer Kamera und regelt die Helligkeit. 
-Auf der Netzhaut angekommen, sind unsere Rezeptoren ***(Zäpfchen & Stäbchen)*** welche das Licht (Wellenlängen) aufnehmen.
+Auf der Netzhaut angekommen, sind unsere Rezeptoren ***(Zäpfchen & Stäbchen)*** welche das Licht in Wellenlängen aufnehmen und so unterscheiden.
 
-Diese erzeugen eine chemische Reaktion und schicken dann ***Impulse an unser Gehirn***.
+Diese erzeugen eine chemische Reaktion und schicken dann ***Impulse an unser Gehirn***. Diese Impulse nehmen wir als Farben wahr.
 
 <img src="https://i.imgur.com/agrQ1MP.jpeg" alt="Aufbau Auge" width="1000px">
 
-Es muss aber auch gesagt werden das unsere Zäpfchen und Stäbchen nicht alle Wellenlängen aufnehmen und bearbeiten können.
+Jedoch können unsere Zäpfchen und Stäbchen nicht alle Wellenlängen aufnehmen und verarbeiten.
 
 
 
-Lediglich die folgenden Wellenlängen
+Die folgenden Wellenlängen kann das menschliche Auge wahrnehmen.
 
     - Blaubereich (Blaurezeptoren) 450 - 470 nm
     - Grünbereich (Grünrezeptoren) 550 - 570 nm
@@ -34,11 +34,15 @@ Für die restlichen Wellenlängen darüber und darunter können unsere Stäbchen
 <img src="https://i.imgur.com/csbD533.jpeg" alt="Wellenlängen" width="1000px">
 
 ## Farbräume
-Woraus bestehen Farbräume?
-Farbräume bieten oft weniger Farben an als die mögliche Palette von einer Kamera.
-Trotzdem braucht man einen Farbraum um z.B. am Ende von einem Druckprodukt die richtigen Farben zu haben ohne, dass die sich verfälschen.
+Wozu brauchen wir Farbräume?
 
- - Nutzer von Farbräumen:
+Um Farben über ein Tool darzustellen, benötigen wir Farbräume. Je nach Anwendungsbereich nutzt man unterschiedliche Farbräume. Alle Farben, die ein Tool tatsächlich anwenden kann, werden in dem jeweiligen Farbraum festgehalten. Dies wird in einem dreidimensionalen Farbraum dargestellt. 
+
+Jede farbgebende Methode hat ihren eigenen Farbraum.   
+
+
+
+ - Tools von Farbräumen:
     Fotografen (sRGB, Adobe RGB, ProPhoto RGB)
     Drucker (CMYK)
     Videoproduzenten (xvYCC - Y steht für Leuchtdichte/Helligkeit und das C jeweils für Blau und Rot unterschied)
@@ -58,6 +62,9 @@ Trotzdem braucht man einen Farbraum um z.B. am Ende von einem Druckprodukt die r
     das neueste Farbprofil, bietet eine größere Farbpalette als Adobe RGB und funktioniert mit den modernen DSLRs und spiegellosen Kameras. 
     
 - #### CMY
+Farbräume bieten oft weniger Farben an als die mögliche Palette von einer Kamera.
+Trotzdem braucht man einen Farbraum um z.B. am Ende von einem Druckprodukt die richtigen Farben zu haben ohne, dass die sich verfälschen.
+
     Sowie RGB das einfachste und praktischste für additive Farben ist, spielt CMY bei Druckprodukten die wichtigste Rolle da es eine subtraktive Farbmischung hat. Der Hintergrund auf dem Papier ist Weiß, und darauf kommen die Farben
     - Nachteil
     in der Theorie funktioniert es, in der Praxis klappt es aber nicht mit dem Schwarz.
@@ -67,7 +74,7 @@ Trotzdem braucht man einen Farbraum um z.B. am Ende von einem Druckprodukt die r
 Standartmäßig wird in der Industrie mit CMYK gedruckt.
 
 ## Farbmischung 
-Es gibt zwei Farbmischungsvariante welche genutzt werden. Einmal die Additive Farbmischung sowie die Subtraktive Farbmischung.
+Es gibt zwei Farbmischungsvarianten welche genutzt werden. Einmal die Additive Farbmischung sowie die Subtraktive Farbmischung.
 
 - **Additive** Farbmischung – physiologische Farbmischung **(R G B)**
 	Bei additiven Farbmischungen werden Lichtenergien verschiedener Spektralbereiche addiert. 	Die Mischfarbe (Additive Farbmischung – Licht Farbe) enthält also mehr Licht als die Ausgangsfarbe. Durch Mischung der drei Additiven Farben entsteht ► Weiß
@@ -96,8 +103,8 @@ Es gibt zwei Farbmischungsvariante welche genutzt werden. Einmal die Additive Fa
 #### In welchem Bereich werden diese verwendet?
     Grundsätzlich in allen Print Produkten.
     
-Im Druck werden eigentlich keine Farben gemischt solang man mit CMYK drucken kann und genug Druckwerke zur Verfügung hat. 
-Wenn ja, werden die Farben übereinander im kleinen Raster gedruckt und so sieht es gemischt aus → es mischt sich additiv im Auge.
+	Im Druck werden eigentlich keine Farben gemischt solang man mit CMYK drucken kann und genug Druckwerke zur Verfügung hat. 
+	Wenn ja, werden die Farben übereinander im kleinen Raster gedruckt und so sieht es gemischt aus → es mischt sich additiv im Auge.
 
 
 Bildquellen:

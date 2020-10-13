@@ -105,6 +105,10 @@ Es gibt zwei Farbmischungsvarianten welche genutzt werden. Einmal die Additive F
 Im Druck werden eigentlich keine Farben gemischt solang man mit CMYK drucken kann und genug Druckwerke zur Verfügung hat. 
 Wenn ja, werden die Farben übereinander im kleinen Raster gedruckt und so sieht es gemischt aus → es mischt sich additiv im Auge.
 
+---
+
+[Inhalt verstanden ? Teste dich hier.](https://docs.google.com/forms/d/e/1FAIpQLSdIpqKwwLKQZQDU7aMUCM_WNagf8r4IxDfjKKAlHO0AJizO_g/viewform?usp=sf_link)
+
 
 Bildquellen:
 https://imgur.com/user/timhfg

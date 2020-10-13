@@ -1,7 +1,7 @@
 <img src="https://i.imgur.com/Ig68CLo.jpeg" alt="Opener" width="1000px">
 
  ## Farbsehen durch das menschliche Auge
- # Wie sehen wir Farben?
+ ### Wie sehen wir Farben?
 
 Am Anfang, sehen wir lediglich, aber keine Farbe, sondern Licht.
 Es ist einfach erklärt, das Licht, was unser Auge sieht, wird von der Linse fokussiert und fällt gebündelt auf unsere Netzhaut.

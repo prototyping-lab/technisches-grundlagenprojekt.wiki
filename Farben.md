@@ -99,7 +99,7 @@ Es gibt zwei Farbmischungsvarianten welche genutzt werden. Einmal die Additive F
 
 <img src="https://i.imgur.com/RSOGlWC.jpg" alt="CMYK" width="200px">
     
-#### In welchem Bereich wird dies verwendet?
+#### In welchem Bereich wird subtraktive Farbmischung verwendet?
     Grundsätzlich in allen Print Produkten.
     
 Im Druck werden eigentlich keine Farben gemischt solang man mit CMYK drucken kann und genug Druckwerke zur Verfügung hat. 

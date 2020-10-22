@@ -51,20 +51,6 @@ Die Schallwellen versetzen die Membran in Schwingungen. So ändert sich immer de
 
 <img src="https://i.imgur.com/nN07i9H.png" alt="Kondensatormikrofon" width="450px">
 
-### 1.3.1 Großmembranmikrofone
-
-Sie sind die universellen Mikrofone im Studioalltag und keinem Studio mehr wegzudenken.
-Sie gehören zu der Gruppe der Kondensatormikrofon. Man unterscheidet dabei zwischen dem Kleinmembranmikrofon und dem Großmembranmikrofon.
- 
-Von einer Großmembrankapsel spricht man ab einem Membrandurchmesser von 1 Zoll (2,54 cm). Typische Kleinmembrankapseln messen etwas über ½ Zoll (12 bis 15 mm). Dabei spielt oft die äußere Bauform eine wichtige Rolle. Kleinmembranmikrofone sind meist zigarrenförmig und man bespricht sie von vorne, Großmembranmikros sind deutlich breiter gebaut und man bespricht sie fast immer von der Seite.
-
-Der große Vorteil des Großmembranmikrofon gegenüber dem Kleinmembranmikrofon ist das es deutlich rauschärmer ist. Durch die größere Membranfläche hat es ein stärkeres Nutzsignal und damit den besseren Rauschabstand. Dazu haben Großmembranmikrofone die Eigenschaft, Schallquellen größer und fülliger darzustellen als im echten Leben. Wodurch es vorallem in Studios für Sänger genutzt wird.
-
-### 1.3.2 Elektret-Kondensatormikrofon
-
-Es handelt sich um eine besondere Bauform eines Kondensatormikrofons.
-Auf der Kondensatorplatte (gegenüber der Membran) befindet sich eine Elektretfolie. Dort werden elektrische Membranvorspannungen eingefroren. Man benutzt sie vor allem bei großen Schalldrücken, bei Studio- und Messezwecken.
-
 ### 1.4 Kohlemikrofon
 
 Das Kohlemikrofon enthält eine stromleitende Kapsel mit Kohlegrieß.

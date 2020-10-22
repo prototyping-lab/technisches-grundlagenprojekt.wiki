@@ -48,6 +48,7 @@ Die Membran ist ein zick-zack-gefalteter Aluminiumstreifen, um die sich herum ei
 
 Eine elektrisch leitende Membran befindet sich mit einem geringen Abstand vor einer Metallplatte (Gegenelektrode). Wenn sich zwei Metallplatten parallel zueinander befinden, entsteht ein Plattenkondensator, der elektrische Ladung speichern kann. Das Maß für die Menge an elektrischer Ladung, die der Kondensator speichern kann, ist die Kapazität. 
 Die Schallwellen versetzen die Membran in Schwingungen. So ändert sich immer der Abstand der Platten zueinander und auch die Kapazität. Diese Kapazitätsänderung wird dann abgenommen.
+
 <img src="https://i.imgur.com/nN07i9H.png" alt="Kondensatormikrofon" width="450px">
 
 ### 1.3.1 Großmembranmikrofone
@@ -70,7 +71,9 @@ Das Kohlemikrofon enthält eine stromleitende Kapsel mit Kohlegrieß.
 Die Membran drückt je nach Schallwellenstärke das Kohlegranulat zusammen. Dadurch verändert sich der elektrische Widerstand laufend.
 Das Kohlegranulat hinter der Membran wandelt die Übergangswiderstände um und so übertragen sich die elektrische Signale ganz einfach auf den Empfänger.
 Sie wurden früher in Telefonen eingesetzt. Später wurden dann dynamische Kapseln und Elektret-Kapseln eingesetzt, um die Sprachqualität zu verbessern. Da sich nach einiger Zeit das Kohlegranulat verdichtet.
+
 <img src="https://i.imgur.com/CFmMaBm.png" alt="Kohlemikrofon" width="450px">
+
 | Nachteile | Vorteile | 
 | -------- | -------- | 
 | schlechte Wiedergabeeigenschaften    | hohes Ausgangssignal    | 
@@ -81,6 +84,7 @@ Sie wurden früher in Telefonen eingesetzt. Später wurden dann dynamische Kapse
 ### 1.5 Piezo-/Kristallmikrofon
 
 Die Membran gibt über ein mechanisches System Schwingungen auf den Piezokristall im Inneren weiter. Dieser verformt sich dabei minimal. An den Ecken des Kristalls kann man die Spannung dann abgreiffen.
+
 <img src="https://i.imgur.com/H3ZT9pg.png" alt="Kohlemikrofon" width="450px">
 
 | **Vorteile:**  | Nachteile | Haupteinsatzbereich |
@@ -121,12 +125,15 @@ So entstehen Schallwellen, die für den Menschen hörbar sind.
 **Tauchspulenlautsprecher:**
 Dieses Prinzip wird bis heute am meisten verwendet. Eine Spule schwingt, in einem Feld, eines Magneten. Diese Technik wird elektrodynamisch angetrieben und kann unterschiedlich aussehen. Von einer Membrangröße von bis zu 30cm hin zu bis knapp 2cm.
 Schickt man ein elektrisches Signal in die Spule, dann wechselwirken die Ladung mit dem Magnetfeld. Das ist die sogennante Lorenzkraft, die die Spule und Membran damit nach oben lenkt. Die Membran gibt die Bewegung an die Luftmoleküle weiter, bis er an unser Ohr gelangt.
+
 <img src="https://i.imgur.com/qymepaJ.png" alt="Tauchspulenlautsprecher" width="450px">
 
 **Magnetostatische Lautsprecher:**
 Die Spule ist hier direkt auf der Membran angebracht.
 Wird die Membran mit Ladungen durchflossen, dann werden diese vom Magnetfeld abgelengt und die Membran bewegt sich. Der Schall wird dan durch die Aussparungen im Magnet an die  Umgebung weitergegeben.
 Magnetsostatische Lautsprecher werden vor allem als Hochtöner eingesetzt.
+
 ![magnetostatische Lautsprecher](https://i.imgur.com/kpRRMk5.png)
+
 **Piezo-Lautsprecher:**
 Dieser Lautsprecher nutzt die Piezoelektrizität, die besagt, dass ein Piezokristall bei Druckeinwirkung elektrische Spannung freisetzt und beim Anlegen einer Spannung seine Form verändert. So kann man durch ein einfaches Piezoplättchen und eines angelegten elektrischen Signals direkt Schall erzeugen. Man verwendet sie vor allem in Kleingeräten, zum Beispiel als Summer.

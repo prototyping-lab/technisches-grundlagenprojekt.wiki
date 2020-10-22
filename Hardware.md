@@ -22,6 +22,7 @@ Dynamische Mikrofone funktionieren mit elektromagnetischer Induktion. Eine Membr
 ### 1.2.1 Tauchspulenmikrofon
 
 Die Membran ist hier fest mit der Spule verbunden, die sich durch die Membranbewegung in einem dauermagnetischen Feld bewegt. Die Bewegung von Spule und Magnetfeld erzeugt durch Induktion die Signalspannung. Die Spannung ändert sich im Rhythmus der Membranschwingung.
+
 <img src="https://i.imgur.com/xGLf3pA.png" alt="Tauschspulenmikrofon" width="450px">
 
 | Vorteile                   | Haupteinsatzbereich | 

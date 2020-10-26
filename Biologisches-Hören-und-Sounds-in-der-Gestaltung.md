@@ -16,8 +16,8 @@ Jetzt kommt der Schall in der **Schnecke** an, welches das eigentliche Organ der
 
 
 ### Grundbegriffe 
-Grund- und Obertöne sind die Bausteine des Sounds. In der Physik wird der Ton als eine rein sinusförmige Schwingung dargestellt . 
-Um einen Ton besser definieren zu können gibt es folgende Kennwerte die ihn charakterisieren:
+Grund- und Obertöne sind die Bausteine des Sounds. In der Physik wird der Ton als eine rein sinusförmige Schwingung dargestellt. 
+Um einen Ton besser definieren zu können gibt es folgende Kennwerte, die ihn charakterisieren:
 
 - Eine vollständige Schwingung nennt man **Periodendauer T** und die zugehörige Einheit ist die Sekunde [s].
 - Die Anzahl an Schwingungen pro Sekunde ist die **Frequenz f** mit der Einheit Hertz [Hz]. Außerdem ist die Frequenz das Maß für die Tonhöhe: je höher die Frequenz ist, umso höher ist unsere Hörempfindung. Ein junger gesunder Mensch hört Töne zwischen etwa 20 Hz bis  20.000 Hz (20 kHz). Bei älteren Menschen sinkt die obere Hörgrenze. Sie können evtl. schon einen Ton von 10 kHz nicht mehr hören. 
@@ -39,7 +39,7 @@ In der Audiotechnik verwendet man diese Skalierung, die als Pegel a bezeichnet w
 <img src="https://i.imgur.com/DJSKvja.png" alt="Formel Pegel" width="450px">
  
 Ein positives Ergebnis (bzw. positiver Pegel) steht für eine Erhöhung der Lautstärke und somit ein negativer Pegel für eine Reduzierung.
-Audiosoftware,  Verstärker und Mischpulten zeigen allerdings nur negative Werte an. Dort ist deshalb 0dB die Aussteuergrenze.
+Audiosoftware, Verstärker und Mischpulten zeigen allerdings nur negative Werte an. Dort ist deshalb 0dB die Aussteuergrenze.
 
 Allerdings stimmt der Pegel nicht exakt mit der objektiven Lautstärkewahrnehmung des Menschen überein: Diese wird in der Einheit Phon angegeben und wird ebenfalls logarithmisch skaliert.
 
@@ -50,12 +50,10 @@ Ein Ton, ein Klang oder ein Geräusch haben unterschiedliche Entstehungseigensch
 - Wie oben schon erwähnt ist ein **Ton** eine reine Sinusschwingung. Da er nicht natürlich vorkommt, muss die Herstellung künstlich erfolgen. Ein Beispiel ist das Freizeichen bzw. der Wählton bei einem Telefon oder Handy.
 - Ein **Klang** entsteht, wenn eine Frequenz f den Grundton des Klangs mit einer sinusförmigen Schwingung überlagert. Der harmonische Klang entsteht erst, wenn die Frequenz des Obertones ein ganzzahliger Vielfach (2*f, 3*f, 4*f, …) von der Frequenz des Grundtones ist. Umso höher die Frequenz ist, umso mehr nimmt die Amplitude des Obertones ab. 
 Eine menschliche Stimme, aber auch ein Instrument, haben natürliche Klänge und eine komplexe Obertonreihen. Diese Obertöne geben unserer Stimme eine eigene und individuelle Klangfarbe. So können wir trotz z.B. schlechter Klangqualität eines Telefons, die Stimme unseres Gesprächspartners erkennen. 
+- Und zu guter Letzt das Geräusch: Hier handelt es sich um eine Überlagerung nichtperiodischer Druckschwankungen unterschiedlicher Frequenzen. Dadurch entsteht ein Frequenzgemisch ohne richtige Ordnung. Im Alltag begegnen wir immer Geräuschen, wie z.B. das Knallen einer Tür, Schritte, usw.
+Ein weiteres Beispiel ist das “Weiße Rauschen”. Das entsteht durch mehrere Tonfrequenzen, die zur selben Zeit gleich laut abgespielt werden und somit andere Geräusche maskieren, deren Frequenz sich irgendwo im selben Bereich befindet. Es klingt ähnlich statisch wie das Geräusch einer Fernsehstörung bzw. des Radios. Verwendet wir das “Weiße Rauschen” in der Audiotechnik.
 
 <img src="https://i.imgur.com/Z9ANJFa.png" alt="Klang, Ton" width="600px">
-
-- Und zu guter Letzt das **Geräusch**: Hier handelt es sich um eine Überlagerung nichtperiodischer Druckschwankungen unterschiedlicher Frequenzen. Dadurch entsteht ein Frequenzgemisch ohne richtige Ordnung. Im Alltag begegnen wir immer Geräuschen, wie z.B. das Knallen einer Tür, Schritte, usw.
-Ein weiteres Beispiel ist das "Weiße Rauschen". Das entsteht durch mehrere Tonfrequenzen, die zur selben Zeit gleich laut abgespielt werden und somit andere Geräusche maskieren, deren Frequenz sich irgendwo im selben Bereich befindet. Es klingt ähnlich statisch wie das Geräusch einer Fernsehstörung bzw. des Radios. Verwendet wir das "Weiße Rauschen" in der Audiotechnik.
-
 
 ## Wie können wir Sounds in der Gestaltung nutzen? 
 

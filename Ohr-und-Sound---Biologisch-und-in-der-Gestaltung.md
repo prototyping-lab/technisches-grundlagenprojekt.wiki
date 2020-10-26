@@ -11,8 +11,7 @@ Jetzt kommt der Schall in der **Schnecke** an, welches das eigentliche Organ der
 - Die Ermittlung der **Tonhöhe** geschieht über die Bestimmung des Ortes der Sinneszellen. Die tiefen Frequenzen registriert das Hirn im äußeren, hohe Frequenzen im inneren Teil der Schnecke.
 - Die **Richtung**, aus der der Schall kommmt kann man aus der zeitlichen Verzögerung zwischen dem linken und rechten Ohr ermitteln. So bildet sich das räumliches Hörempfinden. 
   
-![Das biologische Ohr](https://imgur.com/pqozrKL)
-
+![Das biologische Ohr](https://i.imgur.com/pqozrKL.png)
 
 
 ### Grundbegriffe 
@@ -24,22 +23,22 @@ Um einen Ton besser definieren zu können gibt es folgende Kennwerte die ihn cha
 Frequenzen unterhalb von 20 Hz nennt man Infraschall; Frequenzen überhalb von 20 kHz Ultraschall.
 - Die **Amplitude û** ist die maximale Höhe einer Schwingung und zeigt, wie laut ein Ton ist (je größer die Amplitude eines Tones ist, desto lauter wird er gehört). Zu beachten ist, dass zwischen der Amplitude und der wahrgenommenen Lautstärke kein linearer Zusammenhang besteht, sonder unser Ohr funktioniert logarithmisch. Mehr dazu erfährst du im nächsten Teil, der "Pegel".
 
-![Amplitude, Frequenz](https://files.slack.com/files-pri/T011ANNU34P-F01D493CEF7/unbenanntes_projekt_1.png)
+![Amplitude, Frequenz](https://i.imgur.com/rJlkViA.png)
 
 
 ### Pegel
-Das Weber-Fechner-Gestz beschreibt: unser Ohr kann eine Schallleistung über einen sehr großen Amplitudenbereich wahrnehmen, weshalb unser Ohr logarithmisch funktioniert. Der Vorteil an einer logarithmischen Funktionsweise ist, dass man ein viel größerer Zahlenbereich dargesstellen kann. So kann man extrem leise oder laute Töne nur an einer logarithmischen Skala darstellen und nicht an einer linearen Skala. 
+Das Weber-Fechner-Gesetz beschreibt: unser Ohr kann eine Schallleistung über einen sehr großen Amplitudenbereich wahrnehmen, weshalb unser Ohr logarithmisch funktioniert. Der Vorteil an einer logarithmischen Funktionsweise ist, dass man ein viel größerer Zahlenbereich dargesstellen kann. So kann man extrem leise oder laute Töne nur an einer logarithmischen Skala darstellen und nicht an einer linearen Skala. 
 
-![lineare und logarithmische Skala](https://files.slack.com/files-pri/T011ANNU34P-F01D493NXGD/unbenanntes_projekt_3.png)
+![lineare und logarithmische Skala](https://i.imgur.com/ogvHZEM.png)
 
 In der Audiotechnik verwendet man diese Skalierung, die als Pegel a bezeichnet wird. Die Einheit für Pegel ist Dezibel [dB]. Berechnen kann man den Pegel mit der Formel: 
 
-![Formel Pegel](https://files.slack.com/files-pri/T011ANNU34P-F01DJ12H92Q/benutzerdefiniert_____1__2_.png)
+![Formel Pegel](https://i.imgur.com/DJSKvja.png)
  
  Ein positives Ergebnis (bzw. positiver Pegel) steht für eine Erhöhung der Lautstärke und somit ein negativer Pegel für eine Reduzierung.
 Audiosoftware,  Verstärker und Mischpulten zeigen allerdings nur negative Werte an. Dort ist deshalb 0dB die Aussteuergrenze.
 
-Allerdings stimmt der Pegel nicht exakt mit der objektiven Lautstärkewahrnemung des Menschen überein: Diese wird in der Einheit Phon angegeben und wird ebenfalls logarithmisch skaliert.
+Allerdings stimmt der Pegel nicht exakt mit der objektiven Lautstärkewahrnehmung des Menschen überein: Diese wird in der Einheit Phon angegeben und wird ebenfalls logarithmisch skaliert.
 
 
 ### Ton, Klang und Geräusche

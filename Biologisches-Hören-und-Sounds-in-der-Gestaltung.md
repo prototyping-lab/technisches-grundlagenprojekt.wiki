@@ -9,7 +9,7 @@ Jetzt kommt der Schall in der **Schnecke** an, welches das eigentliche Organ der
 
 - Bei der **Lautstärke** gilt, je mehr Sinneszellen sich bewegen, desto lauter empfinden wir den Schall. Somit wird die Lautstärke über die Anzahl an erregten Sinneszellen bestimmt.
 - Die Ermittlung der **Tonhöhe** geschieht über die Bestimmung des Ortes der Sinneszellen. Die tiefen Frequenzen registriert das Hirn im äußeren, hohe Frequenzen im inneren Teil der Schnecke.
-- Die **Richtung**, aus der der Schall kommmt kann man aus der zeitlichen Verzögerung zwischen dem linken und rechten Ohr ermitteln. So bildet sich das räumliches Hörempfinden. 
+- Die **Richtung**, aus der der Schall kommt kann man aus der zeitlichen Verzögerung zwischen dem linken und rechten Ohr ermitteln. So bildet sich das räumliches Hörempfinden. 
   
 ![Das biologische Ohr](https://i.imgur.com/pqozrKL.png)
 
@@ -45,10 +45,10 @@ Allerdings stimmt der Pegel nicht exakt mit der objektiven Lautstärkewahrnehmun
 Ein Ton, ein Klang oder ein Geräusch haben unterschiedliche Entstehungseigenschaften:
 
 - Wie oben schon erwähnt ist ein **Ton** eine reine Sinusschwingung. Da er nicht natürlich vorkommt, muss die Herstellung künstlich erfolgen. Ein Beispiel ist das Freizeichen bzw. der Wählton bei einem Telefon oder Handy.
-- Ein **Klang** entsteht, wenn eine Frequenz f den Grunton des Klangs mit einer sinusförmigen Schwingung überlagert. Der harmonische Klang entsteht erst, wenn die Frequenz des Obertones ein ganzzahliger Vielfach (2*f, 3*f, 4*f, ...) von der Frequenz des Grundtones ist. Umso höher die Frequenz ist, umso mehr nimmt die Amplitude des Obertones ab. 
-Eine menschliche Stimme, aber auch ein Instrument, haben natürliche Klänge und eine komplexe Obertonreihen. Diese Obertöne geben unserer Stimme eine eigene und individuelle Klangfarbe. So können wir trotz z.B. schlechter Klangqualität eines Telefons, die Stimme unseres Gesprächpartners erkennen. 
+- Ein **Klang** entsteht, wenn eine Frequenz f den Grundton des Klangs mit einer sinusförmigen Schwingung überlagert. Der harmonische Klang entsteht erst, wenn die Frequenz des Obertones ein ganzzahliger Vielfach (2*f, 3*f, 4*f, …) von der Frequenz des Grundtones ist. Umso höher die Frequenz ist, umso mehr nimmt die Amplitude des Obertones ab. 
+Eine menschliche Stimme, aber auch ein Instrument, haben natürliche Klänge und eine komplexe Obertonreihen. Diese Obertöne geben unserer Stimme eine eigene und individuelle Klangfarbe. So können wir trotz z.B. schlechter Klangqualität eines Telefons, die Stimme unseres Gesprächspartners erkennen. 
 
-![Klang, Ton](https://files.slack.com/files-pri/T011ANNU34P-F01DDGGAK7E/unbenanntes_projekt_4.png)
+![Klang, Ton](https://i.imgur.com/Z9ANJFa.png)
 
 - Und zu guter Letzt das **Geräusch**: Hier handelt es sich um eine Überlagerung nichtperiodischer Druckschwankungen unterschiedlicher Frequenzen. Dadurch entsteht ein Frequenzgemisch ohne richtige Ordnung. Im Alltag begegnen wir immer Geräuschen, wie z.B. das Knallen einer Tür, Schritte, usw.
 Ein weiteres Beispiel ist das "Weiße Rauschen". Das entsteht durch mehrere Tonfrequenzen, die zur selben Zeit gleich laut abgespielt werden und somit andere Geräusche maskieren, deren Frequenz sich irgendwo im selben Bereich befindet. Es klingt ähnlich statisch wie das Geräusch einer Fernsehstörung bzw. des Radios. Verwendet wir das "Weiße Rauschen" in der Audiotechnik.
@@ -61,7 +61,7 @@ Mit dieser Fähigkeit kann man einem Werbespot einen bestimmten Charakter verlei
 
 [iPhone 12 Werbung](https://www.youtube.com/watch?v=uq-LimyidCY)
 
-Ab ca. Sekunde 11 entsteht eine mit künstlich hergestellten Tönen entstehende Spannung. Der Sound wird immer lauter und wirkt in die Länge gezogen. Ab dem Moment, als alle Lieder auf dem iPhone heruntergeladen worden sind, fängt der Beat wieder an. So erreicht man eine Spannung beim Kunden, der von dem Clip gefässelt ist. Er möchte mehr über das iPhone erfahren. Danach zieht uns die lebendige Rhythmik in den Bann.
+Ab ca. Sekunde 11 entsteht eine mit künstlich hergestellten Tönen entstehende Spannung. Der Sound wird immer lauter und wirkt in die Länge gezogen. Ab dem Moment, als alle Lieder auf dem iPhone heruntergeladen worden sind, fängt der Beat wieder an. So erreicht man eine Spannung beim Kunden, der von dem Clip gefesselt ist. Er möchte mehr über das iPhone erfahren. Danach zieht uns die lebendige Rhythmik in den Bann.
 
 Auch in Filmen und Serien werden Geräusche, Klänge und Töne verwendet, um bestimmte Atmosphären zu erzeugen. 
 

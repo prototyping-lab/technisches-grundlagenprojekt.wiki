@@ -12,7 +12,7 @@ Jetzt kommt der Schall in der **Schnecke** an, welches das eigentliche Organ der
 - Die **Richtung**, aus der der Schall kommmt kann man aus der zeitlichen Verzögerung zwischen dem linken und rechten Ohr ermitteln. So bildet sich das räumliches Hörempfinden. 
   
 
-![Biologische Ohr](https://files.slack.com/files-pri/T011ANNU34P-F01D493KW2H/unbenanntes_projekt_2.png)
+![biologische Ohr](https://files.slack.com/files-pri/T011ANNU34P-F01D493KW2H/unbenanntes_projekt_2.png)
 
 
 ### Grundbegriffe 

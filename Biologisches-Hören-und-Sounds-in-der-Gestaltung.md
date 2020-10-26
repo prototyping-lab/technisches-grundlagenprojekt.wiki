@@ -22,7 +22,7 @@ Um einen Ton besser definieren zu können gibt es folgende Kennwerte, die ihn ch
 - Eine vollständige Schwingung nennt man **Periodendauer T** und die zugehörige Einheit ist die Sekunde [s].
 - Die Anzahl an Schwingungen pro Sekunde ist die **Frequenz f** mit der Einheit Hertz [Hz]. Außerdem ist die Frequenz das Maß für die Tonhöhe: je höher die Frequenz ist, umso höher ist unsere Hörempfindung. Ein junger gesunder Mensch hört Töne zwischen etwa 20 Hz bis  20.000 Hz (20 kHz). Bei älteren Menschen sinkt die obere Hörgrenze. Sie können evtl. schon einen Ton von 10 kHz nicht mehr hören. 
 Frequenzen unterhalb von 20 Hz nennt man Infraschall; Frequenzen überhalb von 20 kHz Ultraschall.
-- Die **Amplitude û** ist die maximale Höhe einer Schwingung und zeigt, wie laut ein Ton ist (je größer die Amplitude eines Tones ist, desto lauter wird er gehört). Zu beachten ist, dass zwischen der Amplitude und der wahrgenommenen Lautstärke kein linearer Zusammenhang besteht, sonder unser Ohr funktioniert logarithmisch. Mehr dazu erfährst du im nächsten Teil, der "Pegel".
+- Die **Amplitude û** ist die maximale Höhe einer Schwingung und zeigt, wie laut ein Ton ist (je größer die Amplitude eines Tones ist, desto lauter wird er gehört). Zu beachten ist, dass zwischen der Amplitude und der wahrgenommenen Lautstärke kein linearer Zusammenhang besteht, sondern unser Ohr funktioniert logarithmisch. Mehr dazu erfährst du im nächsten Teil, der "Pegel".
 
 
 <img src="https://i.imgur.com/rJlkViA.png" alt="Amplitude, Frequenz" width="400px">

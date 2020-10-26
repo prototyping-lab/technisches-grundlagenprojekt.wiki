@@ -11,7 +11,8 @@ Jetzt kommt der Schall in der **Schnecke** an, welches das eigentliche Organ der
 - Die Ermittlung der **Tonhöhe** geschieht über die Bestimmung des Ortes der Sinneszellen. Die tiefen Frequenzen registriert das Hirn im äußeren, hohe Frequenzen im inneren Teil der Schnecke.
 - Die **Richtung**, aus der der Schall kommt kann man aus der zeitlichen Verzögerung zwischen dem linken und rechten Ohr ermitteln. So bildet sich das räumliches Hörempfinden. 
   
-![Das biologische Ohr](https://i.imgur.com/pqozrKL.png)
+
+<img src="https://i.imgur.com/pqozrKL.png" alt="Ohr" width="500px">
 
 
 ### Grundbegriffe 
@@ -23,19 +24,21 @@ Um einen Ton besser definieren zu können gibt es folgende Kennwerte die ihn cha
 Frequenzen unterhalb von 20 Hz nennt man Infraschall; Frequenzen überhalb von 20 kHz Ultraschall.
 - Die **Amplitude û** ist die maximale Höhe einer Schwingung und zeigt, wie laut ein Ton ist (je größer die Amplitude eines Tones ist, desto lauter wird er gehört). Zu beachten ist, dass zwischen der Amplitude und der wahrgenommenen Lautstärke kein linearer Zusammenhang besteht, sonder unser Ohr funktioniert logarithmisch. Mehr dazu erfährst du im nächsten Teil, der "Pegel".
 
-![Amplitude, Frequenz](https://i.imgur.com/rJlkViA.png)
+
+<img src="https://i.imgur.com/rJlkViA.png" alt="Amplitude, Frequenz" width="400px">
 
 
 ### Pegel
-Das Weber-Fechner-Gesetz beschreibt: unser Ohr kann eine Schallleistung über einen sehr großen Amplitudenbereich wahrnehmen, weshalb unser Ohr logarithmisch funktioniert. Der Vorteil an einer logarithmischen Funktionsweise ist, dass man ein viel größerer Zahlenbereich dargesstellen kann. So kann man extrem leise oder laute Töne nur an einer logarithmischen Skala darstellen und nicht an einer linearen Skala. 
+Das Weber-Fechner-Gesetz beschreibt: unser Ohr kann eine Schallleistung über einen sehr großen Amplitudenbereich wahrnehmen, weshalb unser Ohr logarithmisch funktioniert. Der Vorteil an einer logarithmischen Funktionsweise ist, dass man ein viel größerer Zahlenbereich darstellen kann. So kann man extrem leise oder laute Töne nur an einer logarithmischen Skala darstellen und nicht an einer linearen Skala. 
 
-![lineare und logarithmische Skala](https://i.imgur.com/ogvHZEM.png)
+<img src="https://i.imgur.com/ogvHZEM.png" alt="lineare und logarithmische Skala" width="300px">
 
 In der Audiotechnik verwendet man diese Skalierung, die als Pegel a bezeichnet wird. Die Einheit für Pegel ist Dezibel [dB]. Berechnen kann man den Pegel mit der Formel: 
 
-![Formel Pegel](https://i.imgur.com/DJSKvja.png)
+
+<img src="https://i.imgur.com/DJSKvja.png" alt="Formel Pegel" width="450px">
  
- Ein positives Ergebnis (bzw. positiver Pegel) steht für eine Erhöhung der Lautstärke und somit ein negativer Pegel für eine Reduzierung.
+Ein positives Ergebnis (bzw. positiver Pegel) steht für eine Erhöhung der Lautstärke und somit ein negativer Pegel für eine Reduzierung.
 Audiosoftware,  Verstärker und Mischpulten zeigen allerdings nur negative Werte an. Dort ist deshalb 0dB die Aussteuergrenze.
 
 Allerdings stimmt der Pegel nicht exakt mit der objektiven Lautstärkewahrnehmung des Menschen überein: Diese wird in der Einheit Phon angegeben und wird ebenfalls logarithmisch skaliert.
@@ -48,7 +51,7 @@ Ein Ton, ein Klang oder ein Geräusch haben unterschiedliche Entstehungseigensch
 - Ein **Klang** entsteht, wenn eine Frequenz f den Grundton des Klangs mit einer sinusförmigen Schwingung überlagert. Der harmonische Klang entsteht erst, wenn die Frequenz des Obertones ein ganzzahliger Vielfach (2*f, 3*f, 4*f, …) von der Frequenz des Grundtones ist. Umso höher die Frequenz ist, umso mehr nimmt die Amplitude des Obertones ab. 
 Eine menschliche Stimme, aber auch ein Instrument, haben natürliche Klänge und eine komplexe Obertonreihen. Diese Obertöne geben unserer Stimme eine eigene und individuelle Klangfarbe. So können wir trotz z.B. schlechter Klangqualität eines Telefons, die Stimme unseres Gesprächspartners erkennen. 
 
-![Klang, Ton](https://i.imgur.com/Z9ANJFa.png)
+<img src="https://i.imgur.com/Z9ANJFa.png" alt="Klang, Ton" width="600px">
 
 - Und zu guter Letzt das **Geräusch**: Hier handelt es sich um eine Überlagerung nichtperiodischer Druckschwankungen unterschiedlicher Frequenzen. Dadurch entsteht ein Frequenzgemisch ohne richtige Ordnung. Im Alltag begegnen wir immer Geräuschen, wie z.B. das Knallen einer Tür, Schritte, usw.
 Ein weiteres Beispiel ist das "Weiße Rauschen". Das entsteht durch mehrere Tonfrequenzen, die zur selben Zeit gleich laut abgespielt werden und somit andere Geräusche maskieren, deren Frequenz sich irgendwo im selben Bereich befindet. Es klingt ähnlich statisch wie das Geräusch einer Fernsehstörung bzw. des Radios. Verwendet wir das "Weiße Rauschen" in der Audiotechnik.

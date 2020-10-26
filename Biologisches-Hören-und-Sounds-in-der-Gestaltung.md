@@ -9,7 +9,7 @@ Jetzt kommt der Schall in der **Schnecke** an, welches das eigentliche Organ der
 
 - Bei der **Lautstärke** gilt, je mehr Sinneszellen sich bewegen, desto lauter empfinden wir den Schall. Somit wird die Lautstärke über die Anzahl an erregten Sinneszellen bestimmt.
 - Die Ermittlung der **Tonhöhe** geschieht über die Bestimmung des Ortes der Sinneszellen. Die tiefen Frequenzen registriert das Hirn im äußeren, hohe Frequenzen im inneren Teil der Schnecke.
-- Die **Richtung**, aus der der Schall kommt kann man aus der zeitlichen Verzögerung zwischen dem linken und rechten Ohr ermitteln. So bildet sich das räumliches Hörempfinden. 
+- Die **Richtung**, aus der der Schall kommt, kann man aus der zeitlichen Verzögerung zwischen dem linken und rechten Ohr ermitteln. So bildet sich das räumliches Hörempfinden. 
   
 
 <img src="https://i.imgur.com/pqozrKL.png" alt="Ohr" width="500px">

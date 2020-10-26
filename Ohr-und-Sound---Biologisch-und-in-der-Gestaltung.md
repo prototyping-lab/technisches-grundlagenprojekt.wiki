@@ -11,7 +11,7 @@ Jetzt kommt der Schall in der **Schnecke** an, welches das eigentliche Organ der
 - Die Ermittlung der **Tonhöhe** geschieht über die Bestimmung des Ortes der Sinneszellen. Die tiefen Frequenzen registriert das Hirn im äußeren, hohe Frequenzen im inneren Teil der Schnecke.
 - Die **Richtung**, aus der der Schall kommmt kann man aus der zeitlichen Verzögerung zwischen dem linken und rechten Ohr ermitteln. So bildet sich das räumliches Hörempfinden. 
   
-
+![Das biologische Ohr](https://imgur.com/pqozrKL)
 
 
 

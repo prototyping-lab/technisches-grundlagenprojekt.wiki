@@ -9,7 +9,7 @@ Das heutige Ethernet unterstützt Geschwindigkeiten von bis zu 1.000 Mbit/s.
 
 Jedes Gerät in einem Ethernet-Netzwerk bekommt eine eigene Adresse zugewiesen, die man MAC-Adresse (48-Bit) nennt. Die Mitglieder in diesem gemeinsamen Netzwerk können Nachrichten durch Hochfrequenz übertragen. Ethernet verwendet dafür das Basisbandverfahren und das Multiplexverfahren. Für die Kommunikation untereinander wird der reibungslose Algorithmus CSMA/CD (Carrier Sense Multiple Access/Collision Detection) verwendet. Die Netzwerk-Topologie von Ethernet ist logisch, also kann der Aufbau z. B. als Bus oder Stern realisiert werden.
 
-![Beispiel für ein Ethernet-Netzwerk](https://www.ionos.de/digitalguide/fileadmin/DigitalGuide/Screenshots/beispiel-fuer-ein-ethernet-netzwerk.png)
+![Beispiel für ein Ethernet-Netzwerk](https://i.imgur.com/WhujnHb.png
 >Per Ethernet können viele Geräte miteinander verbunden werden. Jedes Endgerät bekommt dafür eine eigene MAC-Adresse zugewiesen.
 
 Die Kommunikation mit diesem Algorithmus kann man vergleichen mit einer Gesprächsrunde, bei der jeder Teinehmer den anderen ausreden lässt. Kolliedieren zwei Nachrichten, versuchen die Teilnehmer in zufälligen Abständen eine erneute Übertragung. 

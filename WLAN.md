@@ -14,6 +14,8 @@ Die Geschwindigkeit der Datenübertragung hängt vom verwendeten Funkstandard ab
 * Der Nachfolgestandard 802.11n erlaubte Geschwindigkeiten von bis zu 150 Mbit/Sekunde.
 * Inzwischen wurde der neue WLAN-Standard 802.11a vorgestellt, der sogar mit bis 1300 MBit/Sekunde überträgt.
 
+Die Maximale Reichweite eines WLAN Netzes kann durch viele Faktoren beeinflusst werden, Hindernisse und verschiedenste Materialien spielen hier eine große Rolle. Ein normales Heimnetz verfügt meist eine Reichweite von 20 bis 30 Metern dies ist ein sehr pauschaler Wert da sich jedes Heimnetz unterschiedlichen Verrausetzungen stellen muss.
+
 
 <a><img src="https://i.ibb.co/hZt5RBD/image-2.png" alt="image-2" border="0" width="100%">Designed by Leonard Thillmann</a>
 

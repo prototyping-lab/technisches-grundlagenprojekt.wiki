@@ -12,8 +12,12 @@ Je nach örtlichen Ausdehnung ordnet man Netzwerke in unterschiedliche Klassen e
 ### LAN (Local Area Network)
 Lan Netze stellen die am meist genutze Form von Netzwreken da. Die Anwendung beschränkt sich auf Gebäude oder einzelne Gelände.
 
+<img src="https://i.ibb.co/0ykHVst/Wlan-Lan.png" width="100"/>
+
 ### WLAN (Wireless Local Area Network)
 Wlan Router ermöglichen ein Netzwerk aus kabellosen lokalen Netzen. Diese sind kostengünstiger und flexibeler zu realisieren als Lan Netzwerke. 
+
+<img src="https://i.ibb.co/0ykHVst/Wlan-Lan.png" width="100"/>
 
 ### VPN (Virtual Private Network)
 Ein VPN nutzt öffentliche Netze wie das Internet zur Übertragung privater Daten. Dadurch können zum Beispiel Firmen länderübergreifend kommunizieren. Man spricht von einem Tunnel, wenn private Daten verschlüsselt in öffentlichen Netzen übertragen werden. Anderen Nutzern ist der Zugriff auf diese Dateien nicht möglich.
@@ -21,12 +25,17 @@ Ein VPN nutzt öffentliche Netze wie das Internet zur Übertragung privater Date
 ### MAN (Metropolitan Area Network)
 Datennetze innerhalb von Städten werden als MAN (Metropolitan Area Network) bezeichnet. Ein Beispiel hierfür ist ein rechnergestütztes Verkehrsleitsystem innerhalb einer Stadt.
 
+<img src="https://i.ibb.co/DVR5CxS/MAN.png" width="120"/>
+
 ### WAN (Wide Area Network)
 Unter WAN werden landesweite oder länderübergreifende Netze verstanden, wie sie beispielsweise für die Mobiltelefonie zur Verfügung stehen.
+
+<img src="https://i.ibb.co/qMr8Z5f/WAN.png" width="100"/>
 
 ### GAN (Global Area Network)
 Bei weltumspannenden Netzen wie dem Internet spricht man von GAN.
 
+<img src="https://i.ibb.co/QCSq3x7/GAN.png" width="120"/>
 
 ## Modelle
 
@@ -37,6 +46,8 @@ Der Begriff peer bedeutet im Englischen „Ebenbürtiger“. Er stellt auf eine 
 Peer-to-Peer-Netze kann man gut im Privatbereich nutzen, um zwei oder mehr Computer miteinander zu verbinden, dadurch lassen sich  dann z. B. der Drucker oder der Internetzugang gemeinsam nutzen. 
 
 Peer-to-Peer kann auch für anonymisiertes Routing des Netzwerkverkehrs verwendet werden und dadurch auch oft zum Torrenting. Der Computer wird Teil eines virtuellen Peer-to-Peer-Netzwerks. Wenn der User nun eine Datei herunterlädt, erhält er unterschiedliche Fragmente der Datei von verschiedenen Computern im Peer-to-Peer-Netzwerk, auf denen diese Datei bereits vorhanden ist. Daher wird Peer-to-Peer häufig mit Softwarepiraterie und Urheberrechtsverletzungen in Verbindung gebracht.
+
+<img src="https://i.ibb.co/vm49BK0/p2p.png" width="600"/>
 
 ### Client-Server Konzept
 
@@ -60,6 +71,8 @@ Server mit einem durch eine Firewall geschützten Internetzugang zur Weiterleitu
 
 Neben der Datenverwaltung gehört zu den zentralen Aufgaben eines Servers die Benutzerverwaltung des Netzes. So können die Zugriffsmöglichkeiten auf Daten oder Programme für jeden Benutzer individuell freigegeben oder gesperrt und damit Datenmissbrauch verhindert werden.
 Ein weiterer Vorteil eines Servers ist die höhere Datensicherheit, da Datenbackups zentral durchgeführt werden können und der Server über eine USV (Unterbrechungsfreie Stromversorgung) vor einem Stromausfall geschützt werden kann.
+
+<img src="https://i.ibb.co/C5dh7Gc/client-server.png" width="600"/>
 
 ### Virtualisierung
 Früher gab es einen zwingenden Zusammenhang von Software und Hardware, heute können auf einem Computer mehrere Server betrieben werden.
@@ -88,6 +101,8 @@ Bus-Topologien sind einfach in der Installation, haben einen geringen Verkabelun
 
 Vorallem die beiden letztgenannten Nachteile macht die Bus-Technologie zu unsicher und hat zur Ablösung des Busses durch die Stern-Technologie geführt.
 
+<img src="https://i.ibb.co/x3BctpT/bus.png" width="600"/>
+
 ### Ring-Topologie
 
 
@@ -100,14 +115,20 @@ Negativ fallen der Verkabelungdsaufwand, die teuren Komponenten und Inkompatibil
 
 Anhand der aufwändigen Realisierung und der Tatsache, dass eine kollisionsfreie Datenübertragung durch den Einsatz von Switches auch im Sternnetz möglich sind, hat die Ring-Topologie mit der Zeit seine bedeutung verloren.
 
+<img src="https://i.ibb.co/b652w0h/ring.png" width="500"/>
+
 ### Stern-Topologie
 In der Stern-Topologie befindet sich eine Netzwerk-Komponenten, die eine physikalische Verbindung zu allen Hosts unterhält. Jeder Host ist über eine eigene Leitung mit der zentralen Netzwerk-Komponente verbunden. Es handelt sich im Regelfall um einen Hub oder einen Switch. Der Hub oder Switch übernimmt die Verteilfunktion für die Datenpakete. Dazu werden die Datenpakete entgegen genommen und an das Ziel weitergeleitet.
 Die Datenbelastung des zentralen Verteiler kann sehr hoch sein, da alle Daten und Verbindungen darüber laufen. Hosts können jederzeit hinzugefügt oder entfernt werden. Das hat keinen Einfluss auf den Betrieb des Netzwerks.
+
+<img src="https://i.ibb.co/Pc6M4ty/stern.png" width="600"/>
 
 Ein Netzwerk mit Stern-Bus-Struktur ist ein Kombination aus Stern- und Bus-Topologie. Über eine Sternstruktur sind die Stationen mit einem Hub verbunden. Mehrere Switche sind über eine Busleitung miteinander verbunden.
 
 ### Baum-Topologie
 Die Baum-Topologie ist eine erweiterte Stern-Topologie. Größere lokale Netze haben diese Struktur. Vor allem dann, wenn mehrere Topologien miteinander kombiniert werden. Meist bildet ein übergeordnetes Netzwerk-Element, entweder ein Router oder eine anderen Topologie, die Wurzel (hier umgekehrt dargestellt). Von dort bildet sich ein Stamm mit vielen Verästelungen und Verzweigungen.
+
+<img src="https://i.ibb.co/LR0ZCfd/baum.png" width="600"/>
 
 ## Komponenten
 Zu den aktiven Netzwerkkomponenten, also Bausteine mit eigener Logik, gehören Netzwerkkarten, Repeater, Hubs, Switches, Bridges und Router. Ihre Grundfunktionen sind folgende:
@@ -115,16 +136,27 @@ Zu den aktiven Netzwerkkomponenten, also Bausteine mit eigener Logik, gehören N
 ### Netzwerkkarte 
 Die Netzwerkkarte ermöglicht die Verbindung eines Computers mit einem Netzwerk. Sie ist ein Adapter, welche in modernen Computern fest verbaut ist.
 
+<img src="https://i.ibb.co/MCLz3w5/Netzwerkkarte.png" width="400"/>
+
 ### Hub
 Der Mittelpunkt eines sterförmigen Netzwerkes bildet der Hub. An diesem Verteiler laufen alle Leitungen zusammen und die Signale werden verstärkt.
+
+<img src="https://i.ibb.co/jfrS7Wf/Hub.png" width="420"/>
 
 ### Switch
 Um einzelne Stationen eines Netzwerkes direkt miteinander zu verbinden ohne das restliche Netzwerk zu belasten, wird ein intelligenter Hub, der sogennante Switch, zwischen geschaltet.
 
+<img src="https://i.ibb.co/7pZPBvV/switch.png" width="420"/>
+
 ### Router 
 Mehrere Netzwerksegmente die mit unterschiedlichen Protokollen arbeiten, werden durch ein Router verbunden.
 
+<img src="https://i.ibb.co/9gPqLFR/Router.png" width="400"/>
+
 ### Repeater
 Um längere Datenleitungen zu ermöglichen, wird ein Repeater (Signalverstärker) genutzt. Dieser erhöht die maximale Reichweite von Signalen.
+
+<img src="https://i.ibb.co/sFWgn7h/Repeater.png" width="300"/>
+
 
 ## Hast du alles verstanden? Dann teste dich [hier](https://docs.google.com/forms/d/e/1FAIpQLScbwp-oowO9R0Qn2K9aXjFV_iNPbIbdyT4wE9M4voBEB5lBuw/viewform?usp=sf_link/ "Quiz").

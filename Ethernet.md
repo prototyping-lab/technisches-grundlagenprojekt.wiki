@@ -18,7 +18,7 @@ Signalgeschwindigkeit und Übertragungsrate regeln das reibungslose Kommuniziere
 
 Damit eine Kollision von Daten verhindert wird, muss ein entsprechendes Störsignal vor dem **Datenpaket** beim Empfänger ankommen. Weil heutzutage die miesten Netzwerke im Vollduplexmodus (Daten können gleichzeitig auf einem Signalträger in beide Richtungen fließen) funktionieren, ist dieses Problem jedoch nur selten anzutreffen. 
 
-![Ethernet Algorithmus](https://www.ionos.de/digitalguide/fileadmin/DigitalGuide/Screenshots/ethernet-algorithmus.png =400x)
+![Ethernet Algorithmus](https://imgur.com/WhujnHb=400x)
 >Mit dem Ethernet-Algorithmus regelt das Netzwerk den kollisionsfreien Austausch von Datenpaketen.
 
 ## Verbindungen/Kabel
@@ -96,9 +96,9 @@ Wie so häufig wurde nicht jeder Standard in ein fertiges Produkt umgesetzt. Aus
 
 
 ### Ethernet-Standards im Überblick
-![](https://codimd.s3.shivering-isles.com/demo/uploads/upload_dfc431eed3bc23c2f481f6af3c24165d.PNG)
+![](https://imgur.com/i0woiBd
 
 
 
 ## Quiz 
-[Teste dein Wissen](https://docs.google.com/forms/d/e/1FAIpQLSfEFQhG0eHlNcP6hHbS7eHRbwoJ2OIVl5MkqP-mTtDCBp-3Uw/viewform?usp=sf_link)````
+[Teste dein Wissen](https://docs.google.com/forms/d/e/1FAIpQLSfEFQhG0eHlNcP6hHbS7eHRbwoJ2OIVl5MkqP-mTtDCBp-3Uw/viewform?usp=sf_link)

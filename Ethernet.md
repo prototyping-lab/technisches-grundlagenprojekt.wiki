@@ -96,8 +96,7 @@ Wie so häufig wurde nicht jeder Standard in ein fertiges Produkt umgesetzt. Aus
 
 
 ### Ethernet-Standards im Überblick
-![](https://imgur.com/i0woiBd)
-
+![img]https://i.imgur.com/i0woiBd.png[/img]
 
 
 ## Quiz 

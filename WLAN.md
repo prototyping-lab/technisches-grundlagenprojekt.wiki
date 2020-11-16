@@ -23,12 +23,12 @@ Die Geschwindigkeit der Datenübertragung hängt vom verwendeten Funkstandard ab
 ### Das Channel System ?
 Da ein WLAN Netz aus elektromagnetischen Wellen besteht und wir nicht für jedes einzelne Gerät eine andere Frequenz auswählen können hat man sich auf mehrere Frquenzbereiche festgelegt. Der meistgenutzte Bereich liegt bei 2,4 GHz und der zweite bei 5 GHz. Das 2,4 GHz Frequenzband wird dann nochmals in insgesammt 79 Schmalbandige Kanäle mit 5 Mhz unterschied zusammengefasst. Diese "schmalbandigen" Kanäle sind aneinader gereit und Überlappen sich deshalb kann man nicht alle 14 Kanäle verwenden. Je nach Verteilung der Kanäle sind ca. 3 oder 4 benutzbar. In deisen Kanälen werden unsere Daten Übertragen.
 
-<a><img src="https://i.ibb.co/WPsdFnF/image-3.png" alt="image-3" border="0" width="60%">Channels im 2,4 GHz bereich | Designed by Leonard Thillmann</a>
+<a><img src="https://i.ibb.co/WPsdFnF/image-3.png" alt="image-3" border="0" width="100%">Channels im 2,4 GHz bereich | Designed by Leonard Thillmann</a>
 
 ---
 ### Wie sicher ist WLAN? Und welche Sicherheitstandards gibt es? 
 
-<a><img src="https://i.ibb.co/thvtfQr/image-4.png" alt="image-4" border="0" width="60%"> Designed by Leonard Thillmann</a>
+<a><img src="https://i.ibb.co/thvtfQr/image-4.png" alt="image-4" border="0" width="100%"> Designed by Leonard Thillmann</a>
 
 ### Was ist WPS ?
 WPS steht für "Wi-Fi Protected Setup". 

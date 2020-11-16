@@ -1,0 +1,63 @@
+# WLAN
+### Ein Überblick in die Technologie des Wireless local area network.
+---
+### Definition WLAN
+WLAN steht für Wireless local area Network
+--> Drahtloses lokales Netzwerk 
+
+
+---
+### Geschwindigkeit und Reichweite von WLAN
+Die Geschwindigkeit der Datenübertragung hängt vom verwendeten Funkstandard ab.
+
+* Lange Zeit war der Standard 802.11g gängig, der mit bis zu 54 MBit/Sekunde Daten überträgt.
+* Der Nachfolgestandard 802.11n erlaubte Geschwindigkeiten von bis zu 150 Mbit/Sekunde.
+* Inzwischen wurde der neue WLAN-Standard 802.11a vorgestellt, der sogar mit bis 1300 MBit/Sekunde überträgt.
+
+
+<a><img src="https://i.ibb.co/hZt5RBD/image-2.png" alt="image-2" border="0" width="100%">Designed by Leonard Thillmann</a>
+
+---
+
+
+### Das Channel System ?
+Da ein WLAN Netz aus elektromagnetischen Wellen besteht und wir nicht für jedes einzelne Gerät eine andere Frequenz auswählen können hat man sich auf mehrere Frquenzbereiche festgelegt. Der meistgenutzte Bereich liegt bei 2,4 GHz und der zweite bei 5 GHz. Das 2,4 GHz Frequenzband wird dann nochmals in insgesammt 79 Schmalbandige Kanäle mit 5 Mhz unterschied zusammengefasst. Diese "schmalbandigen" Kanäle sind aneinader gereit und Überlappen sich deshalb kann man nicht alle 14 Kanäle verwenden. Je nach Verteilung der Kanäle sind ca. 3 oder 4 benutzbar. In deisen Kanälen werden unsere Daten Übertragen.
+
+<a><img src="https://i.ibb.co/WPsdFnF/image-3.png" alt="image-3" border="0" width="60%">Channels im 2,4 GHz bereich | Designed by Leonard Thillmann</a>
+
+---
+### Wie sicher ist WLAN? Und welche Sicherheitstandards gibt es? 
+
+<a><img src="https://i.ibb.co/thvtfQr/image-4.png" alt="image-4" border="0" width="60%"> Designed by Leonard Thillmann</a>
+
+### Was ist WPS ?
+WPS steht für "Wi-Fi Protected Setup". 
+WPS wird heufig zur einrichtung von Drathlosen-Verbindungen mit End-Geräten eingesetzt die keine Form von Display bzw. User-Interface besitzt.
+
+Ein gutes Beispiel sind WLAN-Repeater. Einstecken, Knopf drücken (zeitgleich den WPS knopf am Router drücken ), warten und in der Regel ist eine stabile Verbindung aufgebaut. Dies ermöglicht WPS. Da Wir davon ausgehen können das Unbefugte keinen physichen Zutritt zum Router, also auch keinen Zugriff zum WPS knopf des Netzwerk haben ist es möglich bei gleichzeitiger aktivierung von WPS auf dem Router wie auf dem Endgerät eine Verbindung ohne manuelle Passworteingabe herzustellen. 
+
+
+### Sicherheitsstandarts kurz erklärt
+
+* WEP: steht für Wired Equivalent Privacy und basiert auf dem WLAN-Standard IEEE 802.11 und dem Verschlüsselungsstandard RC4. Es ist ein alter Sicherheitsstandard aus dem Jahr 1999 und gilt nicht mehr als sicher, sollte also nicht mehr eingesetzt werden.
+
+* WPA: WiFi Protected Access basiert auf einem Entwurf der WLAN-Norm IEEE 802.11i und stammt aus dem Jahr 2003. Zuvor unterstützte die Wi-Fi Allianz den Standard unter der Bezeichnung TKIP (Temporary Key Integrity Protocol). WPA ist nicht der modernste Standard und wird nicht mehr zur Nutzung weiterempfohlen.
+
+* WPA2: Zur Verwendung weiterempfohlen wird stattdessen WPA 2 (WiFi Protected Access 2), eine Weiterentwicklung von WPA aus dem Jahre 2004, die ebenfalls auf dem Funkstandard IEEE 802.11i basiert, aber mit AES (Advanced Encryption Standard) eine modernere Verschlüsselungsmethode nutzt. Es ist der modernste WLAN-Sicherheitsstandard.
+
+
+---
+### Welche Konfigurationen gibt es und welche Vorteile oder Nachteile bringen sie mit sich?
+
+Die zwei meist genutzen Konfigurationen im bereich der WLAN Netzstruktur sind Ad-hoc und die Basis-Infrastruktur.
+
+* Ad-hoc
+Bei der Ad-hoc struktur werden Funkverbindungen zwischen zwei Clients hergestellt z.b zwei Smartphones. Hierbei besteht kein Zugang zum Internet, dennoch sind die beiden Endgeräte in einem Netzwerk und können Daten austauschen.
+* Basis-Infrastruktur
+Bei der Basis-Infrastruktur spannt ein WLAN-Router ein Wireless local area network auf. Die Endgeräte verbinden sich nun nicht mehr untereinander sondern ausschließlich mit dem Router. Über den Router kann eine connectivität zum Internet hergestellt werden.
+
+
+
+---
+Alles verstanden ? Gut weil jetzt wirds kniflig, hier geht zum [Quiz.](https://)
+

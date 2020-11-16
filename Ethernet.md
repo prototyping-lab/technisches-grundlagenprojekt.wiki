@@ -14,7 +14,7 @@ Jedes Gerät in einem Ethernet-Netzwerk bekommt eine eigene Adresse zugewiesen, 
 
 Die Kommunikation mit diesem Algorithmus kann man vergleichen mit einer Gesprächsrunde, bei der jeder Teinehmer den anderen ausreden lässt. Kolliedieren zwei Nachrichten, versuchen die Teilnehmer in zufälligen Abständen eine erneute Übertragung. 
 Weil für eine **erfolgreiche Kommunkation** sowohl gesendet als auch empfangen werden muss, darf es nicht zum Datenstau kommen, etwa wenn eine gesendete Nachricht zu stark für eine eher schwache Empfangsleistung ist. Ansonsten können Daten verloren gehen.
-Signalgeschwindigkeit und Übertragungsrate regeln das reibungslose Kommunizieren, indem Regeln für die Datenframes festgeegt werden.
+Signalgeschwindigkeit und Übertragungsrate regeln das reibungslose Kommunizieren, indem Regeln für die Datenframes festgelegt werden.
 
 Damit eine Kollision von Daten verhindert wird, muss ein entsprechendes Störsignal vor dem **Datenpaket** beim Empfänger ankommen. Weil heutzutage die miesten Netzwerke im Vollduplexmodus (Daten können gleichzeitig auf einem Signalträger in beide Richtungen fließen) funktionieren, ist dieses Problem jedoch nur selten anzutreffen. 
 

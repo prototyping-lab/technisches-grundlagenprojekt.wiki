@@ -20,7 +20,7 @@
 | Recherche               | 20. OCT 2020   |Ohren und Sound      |
 | Referate + Quiz 7-9     | 27. OCT 2020   |Wie hören wir, Audioformate, [Hardware](Hardware)|
 | Recherche               | 03. NOV 2020   |Netzwerk Technologien|
-| Referate + Quiz 10-12   | 10. NOV 2020   |[Ethernet](Ethernet), Netzwerke, Wlan|
+| Referate + Quiz 10-12   | 10. NOV 2020   |[Ethernet](Ethernet), [Netzwerke](Netzwerke), Wlan|
 | Recherche               | 17. NOV 2020   |Netzwerk Protokolle  |
 | Referate + Quiz 13-15   | 24. NOV 2020   |Internet-Protokoll, Transport-Protokoll, Anwendungs-Protokolle|
 

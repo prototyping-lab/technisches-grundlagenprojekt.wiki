@@ -72,7 +72,7 @@ Nun gibt es einen User der unseren Webserver unter 1.2.3.4 aufrufen will.
 Weil aussagekräftige Namen leichter zu merken sind als nackte Zahlenkolonnen verwendet er aber die Domain: *www.beispiel.de*
 
 DNS ist dann wie ein Telefonbuch für Websites. DNS ist ein großes verteiltes System, nicht nur ein Server. Also wird die Adresse in viele Teile aufgebrochen und nach und nach verarbeitet wie folgende Grafik zeigt:
-<a href="https://ibb.co/ccks2w9"><img src="https://i.ibb.co/MDZJPfH/DNS2.png" alt="DNS2" border="0"></a>
+<a href="https://ibb.co/0Qbs0pX"><img src="https://i.ibb.co/kMCmLVy/DNS3.png" alt="DNS3" border="0"></a>
 
 1. Ein Benutzer öffnet seinen Webbrowser ung gibt in die Adressleiste *"www.beispiel.de"* ein.
 2. Die Anforderung für *"www.beispiel.de"* wird an einen DNS-Resolver geleitet.

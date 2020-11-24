@@ -29,7 +29,7 @@ Das Hypertext Transfer Protocol überträgt Informationen unverschlüsselt im Kl
 
 # DNS
 
-DNS ist ein **hierarchisches Namensverzeichnis** für IP Adressen (Adressbuch des
+DNS (*Domain-Name-System*) ist ein **hierarchisches Namensverzeichnis** für IP Adressen (Adressbuch des
 Internets) und verwaltet eine statische Datenbasis, die sich über zahlreiche Internet Hosts erstreckt. Konzeptionell ist das Internet in mehrere hundert Domänen aufgeteilt. Die **Domänen** sind wiederum in **Teildomänen** (Subdomains) untergliedert usw. Es ist allerdings eine rein organisatorische und *keine* physikalische Einteilung.
 Man spricht auch von einem **weltweit** verteilten Namensraum, der als Baum strukturiert ist. Die Blätter des Baumes sind die Hosts.
 

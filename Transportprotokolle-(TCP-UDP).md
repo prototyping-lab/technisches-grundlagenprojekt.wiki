@@ -2,7 +2,7 @@
 
 Transportprotokolle werden auf der vierten Schicht des OSI-Modells (Transport Layer) genutzt.
 
-<img src="https://codimd.s3.shivering-isles.com/demo/uploads/upload_c6feb3028d67e2d4fde26cf6fb477432.png" height="500" width="700">
+<a href="https://ibb.co/gDxsGg4"><img src="https://i.ibb.co/9q7RJYZ/Physikalisches-Medium.png" alt="Physikalisches-Medium" border="0" height="500" width="700"></a>
 
 *OSI-Modell*
 <br>
@@ -18,7 +18,7 @@ TCP header: 20 bytes
 Um die Verbindung von einem Client zu einem Server aufzubauen sind beim TCP ein paar Schritte erforderlich. 
 Der sogenannte "3-Way Handshake":
 
-<img src="https://codimd.s3.shivering-isles.com/demo/uploads/upload_33b4604d3444bef43d7179732369d929.png" height="500" width="700">
+<a href="https://ibb.co/d7dP7QY"><img src="https://i.ibb.co/jHcyHLX/TPC-Verbindungsabbau-TPC-Teardown.png" alt="TPC-Verbindungsabbau-TPC-Teardown" border="0" height="500" width="700"></a>
 
 Als Erstes sendet der Client einen Verbindungswunsch über eine SYN-Flag (SYN für synchronisation) an den Server. Der Server empfängt dieses Signal und falls er Daten senden möchte, sendet er eine Bestätigung durch eine ACK-Flag (ACK für Acknolegement) zurück, gefolgt durch eine SYN-Flag, um die Erlaubnis des Clients zu bekommen. Der Client empfängt beide Flags und schickt daraufhin auch eine ACK-Flag zum Server, um seine Anfrage wiederum zu bestätigen.
 Danach ist der "3-Way Handshake" abgeschlossen und Datenpakete können übertragen werden.
@@ -29,7 +29,7 @@ Daten die versendet werden, werden in Segmente aufgeteilt. Beispielsweise wird e
 
 ### Verbindungsabbau
 
-<img src="https://codimd.s3.shivering-isles.com/demo/uploads/upload_5341f00748d636262a8a3b338eb03d23.png" height="500" width="700">
+<a href="https://ibb.co/Z6Tb1wv"><img src="https://i.ibb.co/0jJzVW1/TPC-Verbindungsaufbau-Drei-Wege-Handshake.png" alt="TPC-Verbindungsaufbau-Drei-Wege-Handshake" border="0" height="500" width="700"></a>
 
 Wenn alle Datenpakete vom Client empfangen wurden, sendet dieser eine FIN-Flag (FIN für finish) an den Server. Der Server schickt daraufhin eine ACK-Flag und auch eine FIN-Flag an den Client zurück. Beendet wird das ganze noch mit einer ACK-Flag vom Client an den Server und der Datenaustausch ist beendet.
 

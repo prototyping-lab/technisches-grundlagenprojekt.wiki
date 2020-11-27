@@ -1,4 +1,4 @@
-# Anwendungsprotokolle II (IoT Protokolle)
+
 Das Internet der Dinge ist eine Technologie, die physische und virtuelle Gegenstände miteinander über verschiedene Systeme vernetzt. Der Mensch interagiert also mit vernetzten elektronischen Systemen und kann so zum Beispiel Smart Homes, Cities oder Wearables nutzen. 
 ![IoT Protokolle](https://i.ibb.co/ngn9pPM/IOT-Protokolle.png)
 

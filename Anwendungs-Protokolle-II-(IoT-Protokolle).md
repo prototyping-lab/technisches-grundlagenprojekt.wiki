@@ -87,7 +87,7 @@ Aufgrund seiner weiten Verbreitung kann man das TUIO-Protokoll und die TUIO-Clie
 ### Einsatz Beispiele
 
 ##### Tracker Anwendungen
-Tracker Anwendungs Beispiele sind unter anderem:
+TUIO-Fähige Tracker Anwendungs Beispiele sind unter anderem:
 
 * reacTIVision: Computer Vision System um Objekte zu tracken und für basic multi-touch 
 * BullsEye: Computer Vision Anwendung für optisch bezogenes Tracking

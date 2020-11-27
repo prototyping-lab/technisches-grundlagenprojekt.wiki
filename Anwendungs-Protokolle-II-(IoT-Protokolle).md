@@ -21,7 +21,7 @@ Eine sogenannte *OSC Message* ist aufgeteilt in:
 * Arguments
 
 ##### Address Pattern 
-Das Address Pattern gibt an, wohin die Nachricht gesendet werden soll. Die Adresse ist durch ein “/” gekennzeichnet. Bei einem Klangerzeuger, z.B. einem Virus, kann man sich folgendes vorstellen: 
+Das Address Pattern gibt an, wohin die Nachricht gesendet werden soll. Die Adresse ist durch ein “/” gekennzeichnet. Bei einem Klangerzeuger, z.B. einem Virus-Synthesizer, kann man sich folgendes vorstellen: 
 
     /virus/filter/cutoff
 

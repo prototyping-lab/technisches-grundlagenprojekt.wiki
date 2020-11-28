@@ -71,7 +71,7 @@ Die Broadcastadresse das ist die Adresse, wenn man an alle IP-Adressen des Netzw
 
 
 
-<h4>2.5. Anwedungsbeispiele (Windows)</h4>
+<h4>2.5. Anwendungsbeispiele (Windows)</h4>
 
 <h5>Welche IP-Adresse hat mein Computer?</h5>
 

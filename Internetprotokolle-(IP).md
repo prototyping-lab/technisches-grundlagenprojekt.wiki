@@ -141,14 +141,14 @@ Trotzdem wird eine Koexistenz mit IPv4 angestrebt, da es unmöglich ist das Inte
 
 <h4>3.3. Aufbau einer IPv6-Adresse</h4>
 
-IPv6-Adressen bestehen aus 8 Blöcken zu 16 Bit mit jeweils vierstelligen hexadezimalen Zahlen. Diese Blöcke werden jeweils durch einen Doppelpunkt getrennt. 
+IPv6-Adressen bestehen aus 8 Blöcken zu 16 Bit mit jeweils vierstelligen hexadezimalen Zahlen. Diese Blöcke werden jeweils durch einen Doppelpunkt getrennt. IPv6-Adressen sind 128 Bit lang. Jede Zahl/Buchstabe ist 4 Bit lang. 
 
      Beispiel: 2001:0620:0000:0000:0211:24FF:FE80:C12C
 
 * ersten 64 Bit = Netzwerkpräfix, für das Routing zuständig
 * letzten 64 Bit = Internface Identifier (IID), Host-Adressanteil
 
-An die Stelle der IPv4-Netzmaske und der IPv4-Netzwerkadresse treten bei IPv6 die Präfixlänge und das Präfix. Die Präfixlänge gibt die Anzahl der Bits an, die den Präfix bilden. Die typische IPv6-Präfixlänge für ein Netzwerk ist /64. Die MAC-Adresse ist im Interface Identifier integriert. 
+An die Stelle der IPv4-Netzmaske und der IPv4-Netzwerkadresse treten bei IPv6 die Präfixlänge und das Präfix. Die Präfixlänge gibt die Anzahl der Bits an, die den Präfix bilden. Die typische IPv6-Präfixlänge für ein Netzwerk ist /64. Das heißt die ersten 64 Bit gehören dem Netz. Die MAC-Adresse ist im Interface Identifier integriert. MAC-Adressen sind einmalig. 
 
 <h4>3.3.1. Notationregeln</h4>
 

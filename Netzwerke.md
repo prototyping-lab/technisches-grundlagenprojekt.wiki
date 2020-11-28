@@ -1,3 +1,5 @@
+Doch nicht? Zurück zum [Fahrplan](Fahrplan)!
+
 Ein Netzwerk ist die physikalische und logische Verbindung von Computersystemen. Es geht also prinzipiell darum Computer miteinadner zu verbinden.
 
 Ein Netzwerk besteht aus mindestens zwei Computern, die miteinander verbunden beziehungsweise „vernetzt“ sind. Sie sind somit in der Lage ihre Ressourcen ( Daten, Speicher, Drucker, Programme, usw. ) gemeinsam zu nutzen. 

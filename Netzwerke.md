@@ -1,12 +1,10 @@
-
-
 Ein Netzwerk ist die physikalische und logische Verbindung von Computersystemen. Es geht also prinzipiell darum Computer miteinadner zu verbinden.
 
 Ein Netzwerk besteht aus mindestens zwei Computern, die miteinander verbunden beziehungsweise „vernetzt“ sind. Sie sind somit in der Lage ihre Ressourcen ( Daten, Speicher, Drucker, Programme, usw. ) gemeinsam zu nutzen. 
 
 Die Datenübertragung kann grundsätzlich auf zwei Arten erfolgen. Entweder verbindungsorientiert oder verbindungslos.
 
-Kein Interesse? Hier kommst du zurück zum [Fahrplan](Fahrplan)!
+Zum ersten Mal auf dem Netwerke Wiki? Lese einfach wie gewohnt den Artikel durch! Falls du dich schon etwas auskennst, kannst du dir [hier](https://docs.google.com/presentation/d/1a0vxS-e8CuEjqLKEf9WE29kRGJAYULvPUnQza3conVk/edit?usp=sharing) die Präsentation mit Stichpunkten anschauen. Oder bist du auf der falschen Wiki-Seite gelandet? Dann kommst du hier zurück zum [Fahrplan](Fahrplan)!
 
 
 ## Klassifikationen
@@ -162,7 +160,7 @@ Um längere Datenleitungen zu ermöglichen, wird ein Repeater (Signalverstärker
 
 <img src="https://i.ibb.co/sFWgn7h/Repeater.png" width="300"/>
 
-Hier kommst du zurück zum [Fahrplan](Fahrplan)!
-
 
 ## Hast du alles verstanden? Dann teste dich [hier](https://docs.google.com/forms/d/e/1FAIpQLScbwp-oowO9R0Qn2K9aXjFV_iNPbIbdyT4wE9M4voBEB5lBuw/viewform?usp=sf_link/ "Quiz").
+
+Hier kommst du zurück zum [Fahrplan](Fahrplan)!

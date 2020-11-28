@@ -137,3 +137,50 @@ Weitere Verbesserungen sind:
 
 Trotzdem wird eine Koexistenz mit IPv4 angestrebt, da es unmöglich ist das Internet auf einen Schlag komplett umzustellen. Durch IPv6 gibt es 340 Sextillionen IP-Adressen, das sind 1500 IP-Adressen pro Quadratmeter. Zumindest stand heute ist es unvorstellbar das diese ganzen Adressen irgendwann belegt sind. 
 
+<h4>3.2. Funktionsweise</h4>
+
+<h4>3.3. Aufbau einer IPv6-Adresse</h4>
+
+IPv6-Adressen bestehen aus 8 Blöcken zu 16 Bit mit jeweils vierstelligen hexadezimalen Zahlen. Diese Blöcke werden jeweils durch einen Doppelpunkt getrennt. 
+
+     Beispiel: 2001:0620:0000:0000:0211:24FF:FE80:C12C
+
+* ersten 64 Bit = Netzwerkpräfix, für das Routing zuständig
+* letzten 64 Bit = Internface Identifier (IID), Host-Adressanteil
+
+An die Stelle der IPv4-Netzmaske und der IPv4-Netzwerkadresse treten bei IPv6 die Präfixlänge und das Präfix. Die Präfixlänge gibt die Anzahl der Bits an, die den Präfix bilden. Die typische IPv6-Präfixlänge für ein Netzwerk ist /64. Die MAC-Adresse ist im Interface Identifier integriert. 
+
+<h4>3.3.1. Notationregeln</h4>
+
+Weil IPv6-Adressen sehr lang sein können, werden sie in der Regel gekürzt. Diese beinhalten unter Anderem folgende Regeln: 
+
+    2001:0db6:0000:affe:0000:0000:0000:0001
+
+1.) Führende Nullen innerhalb eines Blockes dürfen ausgelassen werden. 
+   
+    2001:db6:0:affe:0:0:0:1
+2.) Einmal darf eine Folge von Nullblöcken durch "::" ersetzt werden. Nur einmal, da sie sonst nicht mehr eindeutig identifizierbar ist. 
+
+    2001:db8:0:affe::1
+    
+3.) Immer Kleinbuchstaben
+4.) Die Kürzung zu zwei Doppelpunkte ("::") darf nur einmal bei der längsten Folge von Nullerblöcken durchgeführt werden. Oder bei gleicher Länge, die erste von links.
+ 
+
+
+<h4>3.4. Adresstypen</h4>
+
+ * Unicast 
+     * one-to-one Kommunikation
+     * Adressen für ein einzelnes Interface
+
+ * Anycast
+     * one-to-nearest Kommunikation
+     * Adressen für mehrere Interfaces, wobei nur eines davon das Paket empfängt
+
+ * Multicast
+     * one-to-many Kommunikation
+     *  Adressen für mehrere Interfaces, die alle das selbe Paket empfangen
+
+--> In IPv6 gibt es keine Broadcast-Adressen. Diese Funktionen werden von Multicast-Adressen erfüllt.
+

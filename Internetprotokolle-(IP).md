@@ -139,16 +139,26 @@ Trotzdem wird eine Koexistenz mit IPv4 angestrebt, da es unmöglich ist das Inte
 
 <h4>3.2. Funktionsweise</h4>
 
+Bei IPv6 fragt der Rechner selbst ins Netzwerk rein und fragt, welche Netzadresse, welchen Netzbereich (die ersten 64 Bit), welche 64 Bit sind den hier für ihn zuständig. Dann bekommt er vom Router die Netzwerkpräfix, hiermit ist der Router fertig. Den hinteren Teil wird über die MAC-Adresse und einen zufälligen Bit generiert. Somit kann er sich selbst eine Adresse geben, weil er den Netzbereich kennt. Der Vorteil von dieser Kommunikation ist der Router weiß ganz genau, was in dem Netzwerk los ist. 
+Er kennt jetzt diesen Rechner, weil er bereits angefragt hat. Das heißt, es ist keine IP-Adressenvergabe möglich, ohne das sich hier die Geräte angemeldet haben. Das ist ein Sicherheitspunkt. Jetzt könnte es natürlich durch Zufall sein, das aufgrund der MAC-Adresse und dem zufälligen Bit den er generiert hat eine Adresse doppelt vergeben wird. Doppelt vergebene Adressen würden ein Netzwerk zusammen brechen lassen, minimum für die Geräte die die doppelten Adressen haben, wenn nicht sogar das gesamte Netzwerk. 
+
+Dafür gibt es DAD (Duplicate Address Detection), dabei wird wie folgt gearbeitet; der Rechner erstellt sich erstmal eine fertige IPv6-Adresse konfiguriert sich auch damit und danach sendet er an diese Adresse eine Anfrage. Wenn eine Antwort zurückkommt, dann weiß der Rechner, das diese Adresse bereits vergeben ist. Dann ändert er diesen Bereich und schon wissen wir warum er das zufällig generieren kann. Er schickt wieder eine Anfrage los und wenn er wieder eine Antwort bekommt, weiß er die ist auch schon belegt. Das macht er solange bis er irgendwann keine Antwort bekommt und dann weiß er diese Adresse ist gerade frei. Wir reden hier von der automatisierten Aktion man kann natürlich auch IPv6-Adressen statisch vergeben. Das macht man allerdings nur dann, wenn der Administrator auch weiß was in den Netzwerken los ist. DAD ist ein Vorgang der verhindert, das IP-Adressen doppelt vorkommen. Und trotzdem sehr wenig Verkehr im Netz herscht. 
+
+Das Problem hierbei ist nur, dass man die MAC-Adresse leicht rausfinden kann und es somit nicht mehr so sicher ist. Die Lösung sind Privacy Extensions die machen folgendes, sie nutzen hinten einfach willkürlich andere Zahlen. Um es nochmal sicherer zu machen, wechselt dieser hintere Anteil ständig, je nachdem wie es eingestellt ist. 
+
 <h4>3.3. Aufbau einer IPv6-Adresse</h4>
 
 IPv6-Adressen bestehen aus 8 Blöcken zu 16 Bit mit jeweils vierstelligen hexadezimalen Zahlen. Diese Blöcke werden jeweils durch einen Doppelpunkt getrennt. IPv6-Adressen sind 128 Bit lang. Jede Zahl/Buchstabe ist 4 Bit lang. 
 
-     Beispiel: 2001:0620:0000:0000:0211:24FF:FE80:C12C
+Bild
 
 * ersten 64 Bit = Netzwerkpräfix, für das Routing zuständig
 * letzten 64 Bit = Internface Identifier (IID), Host-Adressanteil
 
-An die Stelle der IPv4-Netzmaske und der IPv4-Netzwerkadresse treten bei IPv6 die Präfixlänge und das Präfix. Die Präfixlänge gibt die Anzahl der Bits an, die den Präfix bilden. Die typische IPv6-Präfixlänge für ein Netzwerk ist /64. Das heißt die ersten 64 Bit gehören dem Netz. Die MAC-Adresse ist im Interface Identifier integriert. MAC-Adressen sind einmalig. 
+An die Stelle der IPv4-Netzmaske und der IPv4-Netzwerkadresse treten bei IPv6 die Präfixlänge und das Präfix. Die Präfixlänge gibt die Anzahl der Bits an, die den Präfix bilden. Die typische IPv6-Präfixlänge für ein Netzwerk ist /64. Das heißt die ersten 64 Bit gehören dem Netz. 
+Der Interface Teil ändert sich pro Gerät. Die Teilung ist in diesem Fall nach 64 Bit, ab da beginnnt der Host-Adressteil. 
+
+Der Interface Identifier wird wie folgt zusammengesetzt und zwar nimmt man sich hierfür die MAC-Adresse. Die MAC-Adresse hier in unserem Fall wäre es die 02:00:00:37:02:10. Die MAC-Adresse wird jetzt binär ausgeschrieben zum besseren Verständnis. Der zweite Bit im ersten Block, zum Verständnis man liest eine binäre Adresse immer von rechts nach links, wird negiert. Sollte hier also eine Eins stehen wie in unserem Fall, wird daraus eine Null. Das ist jetzt auch der einzige Bit der geändert wird. Alles andere bleibt dann so. Das heißt die ersten drei Blöcke, werden unten übernommen. Das schwarze ist ein zufällig generierter Block und 16 Bit lang. Dieser wird ebenfalls unten eingefügt. Nun wird der Rest der MAC-Adresse unten übernommen. Der Netzwerkbereich ist identisch. Nun haben wir die IPv6-Adresse. 
 
 <h4>3.3.1. Notationregeln</h4>
 

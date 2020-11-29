@@ -24,13 +24,10 @@ Bild
 
 Die IP-Adresse 192.168.178.5 (als Beispiel) ist eine IP-Adresse aus einem Heimnetz. Jedes Gerät mit Internetzugang besitzt in einem Heimnetzwerk seine eigene IP-Adresse. Diese Adresse ist nichts weiter als die Anschrift von unseren Computer, Laptop, Handy, etc. Diese Adresse kann von mehreren abgeschlossenen privaten Netzwerken verwendet werden, ohne dass es zu Adresskollisionen kommt, da nach außen nur die IP-Adresse des NAT-Routers sichtbar ist. NAT steht für Netzwerkadressübersetzung. Die IP nach außen wechselt abhängig vom Internetprovider, bei der Telekom zum Beispiel alle 24 Stunden. Das hilft auch dafür zu sorgen, dass weniger IP-Adressen benötigt werden, da hiermit bis zu 254 IP-Adressen pro Heimnetzwerk mit einer öffentlichen IP-Adresse abgedeckt werden. Das heißt mit dieser einen IP-Adresse gehen alle Geräte in diesem Netzwerk über den Router raus und bekommen auch auf diese Adresse eine Antwort. Damit nun der Router weiß, an wen er welches Paket weiterleiten muss gibt es die NAT Tabellen(Network Adress Translation). Diese NAT Tabelle übersetzt die ankommenden Informationen. 
 
-Bild
-
-Das ist im Moment die öffentliche IP-Adresse meines Routers nach außen. 
-
-Bild
-
-Wie man jetzt hier gut sehen kann, weiß der Laptop nichts von der öffentlichen IP-Adresse und kennt nur die interne IP-Adresse. 
+<img src="https://i.imgur.com/QMJAHHC.png" width="500" alt="Bild">
+<br/>
+<br/>
+Das ist im Moment die öffentliche IP-Adresse meines Routers nach außen. Mein Laptop weiß nichts von der öffentlichen IP-Adresse und kennt nur die interne IP-Adresse. 
 
 
 <h4>2.3. Aufbau einer IPv4-Adresse</h4>
@@ -63,7 +60,8 @@ Der Befehl "Ipconfig" in der Kommandozeile von Windows eingegeben liefert: IP-Ad
 
     Ipconfig
 
-Bild
+<img src="https://i.imgur.com/OBbc5xt.png" width="900" alt="Bild">
+
 <h5>Wie sieht der Weg von meinem Laptop zu Google aus?</h5>
 
 Der Befehl "tracert www.google.de" protokolliert den Weg von meinem Laptop zu Google: 

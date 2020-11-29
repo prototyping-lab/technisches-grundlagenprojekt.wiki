@@ -50,26 +50,11 @@ Die Broadcastadresse das ist die Adresse, wenn man an alle IP-Adressen des Netzw
 <h4>2.4. Aufgaben</h4>
 
 - Logische Adressierung von IPv4-Adressen
-  - Die wichtigste Aufgabe von IP ist, dass jeder Host in einem TCP/IP-Netzwerk erreichbar ist. Dazu wird jedem Hardware-Interface (Schnittstellen zwischen physischen Systemen der Computertechnik) eine logische IPv4-Adresse zugeteilt.
 - IPv4-Konfiguration
-  - Bei der IPv4-Konfiguration sorgt man dafür, dass ein IP-Host diese Parameter enthält, damit er das TCP/IP-Netzwerk nutzen kann.
-    - IPv4-Adresse 
-    - Subnetzmakse
-    - IPv4-Adresse des Standard-Gateways (für Verbindungen ins öffentliche Netzwerk)
-    - IPv4-Adresse des DNS-Servers (für die Auflösung von Domain- und Computernamen)
 - IPv4-Header
-    - Der in einem Protokoll beschriebene Aufbau eines Datenpaketes enthält für den Datenaustausch wichtige Informationen über das Paket wie beispielsweise: Absender, Empfänger, Typ des Pakets, Paketgröße. Diese Informationen werden den Nutzdaten als Header vorangestellt oder als Trailer angehängt.
 - IP-Routing
-    - Das Routing ist ein Vorgang, der den Weg eines Datenpakets durch ein Netzwerk bestimmt. Die verfügbaren Routen werden in einer Routing-Tabelle festgehalten. 
-    - Ein Router entscheidet jedes Mal neu, welche Übertragungsstrecke das Paket auf dem Weg zum Ziel nimmt. 
-
 - Namensauflösung
-    - Die Namensauflösung, ist ein Verfahren bei dem numerische Adressen in für Menschen leichter merkbare Namen übersetzt werden.
-
- 
-
-
-
+  
 <h4>2.5. Anwendungsbeispiele (Windows)</h4>
 
 <h5>Welche IP-Adresse hat mein Computer?</h5>

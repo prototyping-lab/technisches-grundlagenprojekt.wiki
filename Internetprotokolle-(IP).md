@@ -3,6 +3,7 @@
 
 Damit die Rechner miteinander kommunizieren können, müssen sie sich verstehen können. Das regeln die sogenannten Protokolle. Sie definieren die Syntax und Semantik innerhalb derer Daten über die Leitungen des Internet ausgetauscht werden können. Eines dieser Protokolle ist das Internetprotokoll, dieses ist ein in Computernetzen weit verbreitetes Netzwerkprotokoll und stellt die Grundlage des Internets dar. 
 Die Internetschicht ist für die Weitervermittlung von Paketen und die Wegwahl (Routing) zuständig. Die Aufgabe dieser Schicht ist es, zu einem empfangenen Paket das nächste Zwischenziel zu ermitteln und das Paket dorthin weiterzuleiten. 
+
 Kern dieser Schicht ist das Internet Protocol (IP) in der Version 4 oder 6, das einen Paketauslieferungsdienst bereitstellt. Es verpackt die zu vermittelnden Informationen in IP-Datenpakete und regelt die Vermittlung der Datenpakete an das jeweilige Ziel. 
 Die Dual-Stacks, die es in der Windows Welt ab Vista gibt, können dabei automatisch erkennen, ob sie einen Kommunikationspartner über IPv6 oder IPv4 erreichen können und nutzen vorzugsweise IPv6. Die Internetschicht entspricht der Vermittlungsschicht des ISO/OSI-Referenzmodells.
 
@@ -61,11 +62,9 @@ Die Broadcastadresse das ist die Adresse, wenn man an alle IP-Adressen des Netzw
 - IP-Routing
     - Das Routing ist ein Vorgang, der den Weg eines Datenpakets durch ein Netzwerk bestimmt. Die verfügbaren Routen werden in einer Routing-Tabelle festgehalten. 
     - Ein Router entscheidet jedes Mal neu, welche Übertragungsstrecke das Paket auf dem Weg zum Ziel nimmt. 
-    - Typischerweise verfügen Clients über keine Routing-Tabelle. Für sie gilt das Prinzip des Standard-Gateways. Hierbei handelt es sich um eine Art Verkehrsschild, das "Alle Richtungen" anzeigt.
 
 - Namensauflösung
-    - Die Namensauflösung, ist ein Verfahren bei dem numerische Adressen in für Menschen leichter merkbare Namen übersetzt werden. 
-        - Beispiel: DNS
+    - Die Namensauflösung, ist ein Verfahren bei dem numerische Adressen in für Menschen leichter merkbare Namen übersetzt werden.
 
  
 

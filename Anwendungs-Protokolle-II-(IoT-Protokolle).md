@@ -150,6 +150,8 @@ Zum Erreichen dieser Ziele ist das Protokoll MQTT entwickelt worden. 2010 wurde 
 
 Durch das Einbringen der MQTT-Bibliothek in die Eclipse Foundation entstand das Eclipse-Paho-Projekt. Derzeit sind Implementierungen in C, C++, Java, JavaScript, Lua und Python verfügbar. 
 
+### MQTT Explorer
+In diesem [Video](https://www.youtube.com/watch?v=pvuVjJ0AnrQ) kannst du MQTT bzw. einen MQTT Explorer in Aktion sehen.
 
 ### Einsatz Beispiele
 

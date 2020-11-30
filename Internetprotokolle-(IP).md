@@ -114,7 +114,7 @@ Der Hauptgrund für die Einführung von IPv6 war die Adressproblematik, da es be
 Weitere Verbesserungen sind:
  * schnelleres Routing
  * den Umfang der Routingtabellen reduzieren
- * Datenpakete bis 4 GByte (Jumbograms)
+ * Datenpakete bis 4 GB (Jumbograms)
  * eine höhere Sicherheit in der 3.Schicht bieten
 
 Trotzdem wird eine Koexistenz mit IPv4 angestrebt, da es unmöglich ist das Internet auf einen Schlag komplett umzustellen. Durch IPv6 gibt es 340 Sextillionen IP-Adressen, das sind 1500 IP-Adressen pro Quadratmeter. Zumindest stand heute ist es unvorstellbar das diese ganzen Adressen irgendwann belegt sind. 

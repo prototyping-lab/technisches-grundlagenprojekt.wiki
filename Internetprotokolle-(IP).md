@@ -168,6 +168,9 @@ Weil IPv6-Adressen sehr lang sein können, werden sie in der Regel gekürzt. Die
  * Multicast
      * one-to-many Kommunikation
      *  Adressen für mehrere Interfaces, die alle das selbe Paket empfangen
+![](https://github.com/hfg-paul-b/Images/blob/main/Web%201920%20%E2%80%93%203@2x.png?raw=true)
+![](https://github.com/hfg-paul-b/Images/blob/main/Web%201920%20%E2%80%93%202@2x.png?raw=true)
+![](https://github.com/hfg-paul-b/Images/blob/main/Web%201920%20%E2%80%93%201@2x.png?raw=true)
 
 --> In IPv6 gibt es keine Broadcast-Adressen. Diese Funktionen werden von Multicast-Adressen erfüllt.
 

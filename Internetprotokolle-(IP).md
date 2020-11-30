@@ -34,7 +34,7 @@ Das ist im Moment die öffentliche IP-Adresse meines Routers nach außen. Mein L
 
 Eine IPv4-Adresse besteht aus **32 Bit (4 Byte)**. Damit diese besser strukturiert ist, wird sie in jeweils 8 Bit (1 Byte) aufgeteilt und durch einen Punkt voneinander getrennt. Zur besseren Lesbarkeit werden IPv4-Adressen in der **dezimalen Schreibweise** dargestellt.
 
-Bild
+<img src="https://i.imgur.com/QWxDxTa.png" width="500" alt="Bild">
 
 Die **ersten zwei Blöcke** der untenstehenden IPv4-Adresse gehören dem **Heimnetzwerk** und sind in diesem immer identisch. Der **dritte Block** steht in diesem Fall für die **Fritz Box**, bei jeder Fritz Box ist diese Stelle identisch. Die ersten drei Blöcke zusammen sind die Netzwerkadresse, der letzte Block die Hostadresse. Der **letzte Block ist variabel** und kann in dem Heimnetzwerk jedem Gerät seine eigene IP-Adresse geben, entweder durch DHCP (automatische IP-Adressvergabe) oder durch die Vergabe fester IP-Adressen. Diese letzte Zahl befindet sich im Bereich zwischen **0 und 255**. Das heißt es existieren **256 verfügbare IP-Adressen pro Heimnetzwerk**. Jedoch muss man hiervon noch **2 IP-Adressen "abziehen"**, damit man auf die richtige Anzahl nutzbarer IP-Adressen kommt.
 Da jeder IP-Adressbereich eine IP-Adresse für die **Netzadresse (192.168.178.0)**, die kleinste Adresse im Netz, und eine für die **Broadcastadresse (192.168.178.255)**, die größte Adresse im Netz, benötigt. Diese Adressen können an keinen Host vergeben werden. 
@@ -167,10 +167,6 @@ Weil IPv6-Adressen sehr lang sein können, werden sie in der Regel gekürzt. Die
  * Multicast
      * one-to-many Kommunikation
      *  Adressen für mehrere Interfaces, die alle das selbe Paket empfangen
-
-
-![](https://i.imgur.com/QWxDxTa.png)
-
 
 --> In IPv6 gibt es keine Broadcast-Adressen. Diese Funktionen werden von Multicast-Adressen erfüllt.
 

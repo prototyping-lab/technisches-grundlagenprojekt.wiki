@@ -55,8 +55,11 @@ Der Befehl "Ipconfig" in der Kommandozeile von Windows eingegeben liefert: IP-Ad
 <h5>Wie sieht der Weg von meinem Laptop zu Google aus?</h5>
 
 Der Befehl "tracert www.google.de" protokolliert den Weg von meinem Laptop zu Google: 
+<br/>
 1.Zu dem Router im Netzwerk
+<br/>
 2.Zum Provider
+<br/>
 3.Über mehere Knotenpunkte zum Google Server
 
     tracert www.google.de

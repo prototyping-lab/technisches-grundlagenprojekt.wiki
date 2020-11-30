@@ -62,25 +62,15 @@ Ein DNS-Service ist ein **global** verteilter Service, der menschenlesbare Namen
 
 Das DNS-System des Internets funktioniert ähnlich wie ein Telefonbuch: Es verwaltet die Zuweisung zwischen Namen und Nummern. DNS-Server übersetzen **Namensanforderungen** in IP-Adressen und steuern dabei, welchen Server ein Endbenutzer erreicht, wenn er in seinen Webbrowser einen Domain-Namen eingibt. Diese Aufforderungen werden als Anfragen bezeichnet.
 
-Stellt euch vor ihr wollt ein Webserver hosten:
-Dieser hat IP-Adresse 1.2.3.4.
-
-Hier kommt DNS zum einsatz!
-
-Nun gibt es einen User der unseren Webserver unter 1.2.3.4 aufrufen will.
-
-Weil aussagekräftige Namen leichter zu merken sind als nackte Zahlenkolonnen verwendet er aber die Domain: *www.beispiel.de*
-
-DNS ist dann wie ein Telefonbuch für Websites. DNS ist ein großes verteiltes System, nicht nur ein Server. Also wird die Adresse in viele Teile aufgebrochen und nach und nach verarbeitet wie folgende Grafik zeigt:
 <a href="https://ibb.co/0Qbs0pX"><img src="https://i.ibb.co/kMCmLVy/DNS3.png" alt="DNS3" border="0"></a>
 
-1. Ein Benutzer öffnet seinen Webbrowser ung gibt in die Adressleiste *"www.beispiel.de"* ein.
+1. Ein Benutzer öffnet seinen Webbrowser und gibt in die Adressleiste *"www.beispiel.de"* ein.
 2. Die Anforderung für *"www.beispiel.de"* wird an einen DNS-Resolver geleitet.
-3. Der DNS-Resover leitet die Anforderung an einen DNS Root name Server weiter.
-4. Der DNS-Resoler leitet die Anforderung ein weiteres mal weiter, dieses mal an einen TLD(*Top-Level-Domain*)-Namenserver für .de-Domains. Der Namensserver für .de-domains beantwortet diese Anforderung mit den Namen von vier Namensserver, denen die domain *"www.beispiel.de"* zugeordnet ist.
+3. Der DNS-Resolver leitet die Anforderung an einen DNS Root name Server weiter.
+4. Der DNS-Resolver leitet die Anforderung ein weiteres mal weiter, dieses mal an einen TLD(*Top-Level-Domain*)-Namenserver für .de-Domains. Der Namensserver für .de-domains beantwortet diese Anforderung mit den Namen von vier Namensserver, denen die domain *"www.beispiel.de"* zugeordnet ist.
 5. Der DNS-Resolver wählt einen dieser Namensserver aus und leitet die Anforderung für *"www.beispiel.de"* an diesen Namensserver.
 6. Der gewählte Namensserver durchsucht die gehostete Zone beispiel.de nach *"www.beispiel.de"* und ruft die zugehörige IP-Adresse auf (bsp. 123.0.4.56) und gibt diese zurück.
 7. Somit liegt dem DNS-Resolver die angeforderte IP-Adresse vor! Der Resolver gibt diese Adresse an den Web-Browser zurück.
-8. Der Web Browser sendet nun eine Anfrage für *"www.beispiel.de"* an die vom DNS-Resolver zurückgegebene IP-Adresse. An dieser Stelle, befindet sich der zugehörige Webserver, welcher den angeforderten INhalt enthält.
+8. Der Web Browser sendet nun eine Anfrage für *"www.beispiel.de"* an die vom DNS-Resolver zurückgegebene IP-Adresse. An dieser Stelle, befindet sich der zugehörige Webserver, welcher den angeforderten Inhalt enthält.
 9. Der Webserver an 123.0.4.56 gibt die Website *"www.beispiel.com"* an den Browser zurück, der wiederrum die Seite anzeigt.
 

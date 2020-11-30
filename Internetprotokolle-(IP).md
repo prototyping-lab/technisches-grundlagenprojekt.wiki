@@ -44,15 +44,8 @@ Bild
 
 Die **Broadcastadresse** das ist die Adresse, wenn man **an alle IP-Adressen des Netzwerks** etwas senden will, dann schickt man es an diese Adresse und dann bekommt jedes Gerät eine Anfrage und muss eine Antwort schicken. Dies geschieht mit sogenannten Hello Paketen. Jedes Gerät das mit dem Netzwerk verbunden ist sendet in gewissen Abständen sogenannte Hello Pakete und zwar an die Broadcastadresse. Um zu zeigen, dass das jeweilige Gerät noch aktiv ist. 
 
-<h4>2.4. Aufgaben</h4>
-
-- Logische Adressierung von IPv4-Adressen
-- IPv4-Konfiguration
-- IPv4-Header
-- IP-Routing
-- Namensauflösung
   
-<h4>2.5. Anwendungsbeispiele (Windows)</h4>
+<h4>2.4. Anwendungsbeispiele (Windows)</h4>
 
 <h5>Welche IP-Adresse hat mein Computer?</h5>
 

@@ -27,22 +27,22 @@ Die IP-Adresse **192.168.178.5** (als Beispiel) ist eine IP-Adresse aus einem He
 <img src="https://i.imgur.com/QMJAHHC.png" width="500" alt="Bild">
 <br/>
 <br/>
-Das ist im Moment die **öffentliche IP-Adresse** meines Routers nach außen. Mein Laptop weiß nichts von der öffentlichen IP-Adresse und kennt nur die interne IP-Adresse. 
+Das ist im Moment die öffentliche IP-Adresse meines Routers nach außen. Mein Laptop weiß nichts von der öffentlichen IP-Adresse und kennt nur die interne IP-Adresse. 
 
 
 <h4>2.3. Aufbau einer IPv4-Adresse</h4>
 
-Eine IPv4-Adresse besteht aus 32 Bit (4 Byte). Damit diese besser strukturiert ist, wird sie in jeweils 8 Bit (1 Byte) aufgeteilt und durch einen Punkt voneinander getrennt. Zur besseren Lesbarkeit werden IPv4-Adressen in der dezimalen Schreibweise dargestellt.
+Eine IPv4-Adresse besteht aus **32 Bit (4 Byte)**. Damit diese besser strukturiert ist, wird sie in jeweils 8 Bit (1 Byte) aufgeteilt und durch einen Punkt voneinander getrennt. Zur besseren Lesbarkeit werden IPv4-Adressen in der **dezimalen Schreibweise** dargestellt.
 
 Bild
 
- Die ersten zwei Blöcke der untenstehenden IPv4-Adresse gehören dem Heimnetzwerk und sind in diesem immer identisch. Der dritte Block steht in diesem Fall für die Fritz Box, bei jeder Fritz Box ist diese Stelle identisch. Der letzte Block ist variabel und kann in dem Heimnetzwerk jedem Gerät seine eigene IP-Adresse geben, entweder durch DHCP (automatische IP-Adressvergabe) oder durch die Vergabe fester IP-Adressen. Diese letzte Zahl befindet sich im Bereich zwischen 0 und 255. Das heißt es existieren 256 verfügbare IP-Adressen pro Heimnetzwerk. Jedoch muss man hiervon noch 2 IP-Adressen abziehen, damit man auf die richtige Anzahl nutzbarer IP-Adressen kommt.
-Da jeder IP-Adressbereich eine IP-Adresse für die Netzadresse (192.168.178.0), die kleinste Adresse im Netz, und eine für die Broadcastadresse (192.168.178.255), die größte Adresse im Netz, benötigt. Diese Adressen können an keinen Host vergeben werden. 
+Die **ersten zwei Blöcke** der untenstehenden IPv4-Adresse gehören dem **Heimnetzwerk** und sind in diesem immer identisch. Der **dritte Block** steht in diesem Fall für die **Fritz Box**, bei jeder Fritz Box ist diese Stelle identisch. Der **letzte Block ist variabel** und kann in dem Heimnetzwerk jedem Gerät seine eigene IP-Adresse geben, entweder durch DHCP (automatische IP-Adressvergabe) oder durch die Vergabe fester IP-Adressen. Diese letzte Zahl befindet sich im Bereich zwischen **0 und 255**. Das heißt es existieren **256 verfügbare IP-Adressen pro Heimnetzwerk**. Jedoch muss man hiervon noch **2 IP-Adressen "abziehen"**, damit man auf die richtige Anzahl nutzbarer IP-Adressen kommt.
+Da jeder IP-Adressbereich eine IP-Adresse für die **Netzadresse (192.168.178.0)**, die kleinste Adresse im Netz, und eine für die **Broadcastadresse (192.168.178.255)**, die größte Adresse im Netz, benötigt. Diese Adressen können an keinen Host vergeben werden. 
 
 
 Bild
 
-Die Broadcastadresse das ist die Adresse, wenn man an alle IP-Adressen des Netzwerks etwas senden will, dann schickt man es an diese Adresse und dann bekommt jeder jedes Gerät eine Anfrage und muss eine Antwort schicken. Passiert mit sogenannten Hello Paketen, jeder PC jedes Gerät das mit dem Netzwerk verbunden ist sendet in gewissen Abständen sogenannte Hello Pakete und zwar an die Broadcastadresse. Um zu zeigen, dass das jeweilige Gerät noch aktiv ist. 
+Die **Broadcastadresse** das ist die Adresse, wenn man **an alle IP-Adressen des Netzwerks** etwas senden will, dann schickt man es an diese Adresse und dann bekommt jeder jedes Gerät eine Anfrage und muss eine Antwort schicken. Passiert mit sogenannten Hello Paketen, jeder PC jedes Gerät das mit dem Netzwerk verbunden ist sendet in gewissen Abständen sogenannte Hello Pakete und zwar an die Broadcastadresse. Um zu zeigen, dass das jeweilige Gerät noch aktiv ist. 
 
 <h4>2.4. Aufgaben</h4>
 
@@ -77,8 +77,8 @@ Bild
 <h3>3. Subnetting</h3>
 <h4>3.1. Definition</h4>
 
-Die Aufteilung eines zusammenhängenden Adressraums von IP-Adressen in mehrere kleinere Adressräume nennt man Subnetting.
-Ein Subnet, Subnetz bzw. Teilnetz ist ein physikalisches Segment eines Netzwerks, in dem IP-Adressen mit der gleichen Netzwerkadresse benutzt werden. Diese Teilnetze können über Routern miteinander verbunden werden und bilden dann ein großes zusammenhängendes Netzwerk. Das bedeutet, dass mittels IP-Adresse und Subnetzmaske für IPv4, bzw. Präfixlänge bei IPv6, Computer innerhalb eines Netzwerkes in logische Einheiten, sogenannte Subnetze, gruppiert werden können. Auf dieser Basis ist es möglich, Computer in größeren Netzwerken zu adressieren und ihnen IP-Pakete zu senden, da logische Adressierung die Grundlage für Routing ist.
+Die **Aufteilung eines zusammenhängenden Adressraums von IP-Adressen in mehrere kleinere Adressräume** nennt man Subnetting.
+Ein Subnet, Subnetz bzw. Teilnetz ist ein physikalisches Segment eines Netzwerks, in dem IP-Adressen mit der gleichen Netzwerkadresse benutzt werden. Diese Teilnetze können über Routern miteinander verbunden werden und bilden dann ein großes zusammenhängendes Netzwerk. Das bedeutet, dass mittels IP-Adresse und **Subnetzmaske für IPv4**, bzw. **Präfixlänge bei IPv6**, Computer innerhalb eines Netzwerkes in logische Einheiten, sogenannte Subnetze, gruppiert werden können. Auf dieser Basis ist es möglich, Computer in größeren Netzwerken zu adressieren und ihnen IP-Pakete zu senden, da logische Adressierung die Grundlage für Routing ist.
 
 <h4>3.2. Funktionsweise</h4>
 
@@ -90,8 +90,8 @@ Es gibt zwei Formen der Schreibweise für die Subnetzmaske in Kombination mit de
 
 Bild
 
-Jede IP-Adresse teilt sich in Netz-Adresse und Host-Adresse.
-Die Slash 24 bedeutet die ersten 24 Bit von insgesamt 32 Bit gehören dem Netz (8 Bit für 3 Zeichen). In dem Fall sind die 24 Bit genau hier bei dem Punkt getrennt, das heißt die ersten drei Stellen sind die Netzadresse, das heißt diese drei Stellen müssen in einem Heimnetzwerk immer gleich sein. Die letzte Stelle ist die Host-Adresse. Die Zahl nach dem Slash, also das Suffix gibt immer die Größe der Bit an, die dem Netz gehören, der Rest gehört zur Hostadresse. 
+Jede IP-Adresse teilt sich in **Netz-Adresse** und **Host-Adresse**.
+Die Slash 24 bedeutet die ersten 24 Bit von insgesamt 32 Bit gehören dem Netz **(8 Bit für 3 Zeichen)**. In dem Fall sind die 24 Bit genau hier bei dem Punkt getrennt, das heißt die ersten drei Stellen sind die Netzadresse, das heißt diese drei Stellen müssen in einem Heimnetzwerk immer gleich sein. Die letzte Stelle ist die Host-Adresse. Die Zahl nach dem Slash, also das Suffix gibt immer die Größe der Bit an, die dem Netz gehören, der Rest gehört zur Hostadresse. 
 Eine andere Art und Weise dies darzustellen ist mithilfe der Subnetzmaske: 255.255.255.0. 
 Die Subnetzmaske bestimmt, an welcher Stelle diese Trennung stattfindet. Die nachfolgende Tabelle enthält Subnetzmasken. Je nach verwendeter Netzwerk-Adresse und Subnetzmaske wird eine bestimmte Host-Anzahl in einem Subnetz adressierbar.
 

@@ -2,7 +2,7 @@
 <h4>1.1. Definition</h4>
 
 Damit die Rechner miteinander kommunizieren können, müssen sie sich verstehen können. Das regeln die Protokolle. Sie definieren die Syntax und Semantik innerhalb derer Daten über die Leitungen des Internet ausgetauscht werden können. Eines dieser Protokolle ist das **Internetprotokoll**, dieses ist ein in Computernetzen weit verbreitetes Netzwerkprotokoll und stellt die **Grundlage des Internets** dar. 
-Die Internetschicht ist für die **Weitervermittlung von Paketen und die Wegwahl (Routing)** zuständig. Die Aufgabe dieser Schicht ist es, zu einem empfangenen Paket das nächste Zwischenziel zu ermitteln und das Paket dorthin weiterzuleiten. 
+Die Internetschicht ist für die **Weitervermittlung von Paketen und die Wegwahl (Routing)** zuständig. Die Aufgabe dieser Schicht ist es, einem empfangenen Paket das nächste Zwischenziel zu ermitteln und das Paket dorthin weiterzuleiten. 
 
 Kern dieser Schicht ist das Internet Protocol (IP) in der **Version 4 oder 6**, das einen Paketauslieferungsdienst bereitstellt. Es verpackt die zu vermittelnden Informationen in IP-Datenpakete und regelt die Vermittlung der Datenpakete an das jeweilige Ziel. 
 Die **Dual-Stacks**, die es in der Windows Welt ab Vista gibt, können dabei automatisch erkennen, ob sie einen Kommunikationspartner über IPv6 oder IPv4 erreichen können und nutzen vorzugsweise IPv6. Die Internetschicht entspricht der **Vermittlungsschicht des ISO/OSI-Referenzmodells**.

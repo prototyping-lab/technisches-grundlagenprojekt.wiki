@@ -16,11 +16,11 @@ IPv4 ist **Version 4** der Internetprotokolle und kam ab **1983** zum Einsatz.
 
 <h4>2.2. Funktionsweise</h4>
 
-Bild
+<img src="https://i.imgur.com/dyARpxh.png" width="500" alt="Bild">
 
 Jedes Gerät besitzt eine feste **MAC-Adresse**. Nun hat beispielsweise unser Laptop im Moment WLAN und funkt „Hallo ich bin da“ herum. Der Laptop schickt seine MAC-Adresse herum und der Router empfängt diese MAC-Adresse. Wenn im Router **DHCP** aktiviert ist, schaut der Router nach der nächsten freien IP-Adresse und vergibt diese an den Laptop. Sobald sie nun die IP-Adressen voneinander kennen können sie Datenpakete austauschen. 
 
-Bild 
+<img src="https://i.imgur.com/6bceS15.png" width="500" alt="Bild">
 
 Die IP-Adresse **192.168.178.5** (als Beispiel) ist eine IP-Adresse aus einem Heimnetz. Jedes Gerät mit Internetzugang besitzt in einem Heimnetzwerk seine eigene IP-Adresse. Diese Adresse ist nichts weiter als die **Anschrift von unseren Computer**, Laptop, Handy, etc. Diese Adresse kann von mehreren abgeschlossenen privaten Netzwerken verwendet werden, ohne dass es zu Adresskollisionen kommt, da nach außen nur die IP-Adresse des NAT-Routers sichtbar ist. **NAT** steht für **Netzwerkadressübersetzung**. Die IP nach außen wechselt abhängig vom Internetprovider, bei der Telekom zum Beispiel alle 24 Stunden. Das hilft auch dafür zu sorgen, dass weniger IP-Adressen benötigt werden, da hiermit bis zu **254 IP-Adressen (nutzbare) pro Heimnetzwerk mit einer öffentlichen IP-Adresse abgedeckt** werden. Das heißt mit dieser einen IP-Adresse gehen alle Geräte in diesem Netzwerk über den Router raus und bekommen auch auf diese Adresse eine Antwort. Damit nun der Router weiß, an wen er welches Paket weiterleiten muss gibt es die **NAT Tabellen (Network Adress Translation)**. Diese NAT Tabelle übersetzt die ankommenden Informationen. 
 
@@ -167,8 +167,8 @@ Weil IPv6-Adressen sehr lang sein können, werden sie in der Regel gekürzt. Die
  * Multicast
      * one-to-many Kommunikation
      *  Adressen für mehrere Interfaces, die alle das selbe Paket empfangen
-![](https://i.imgur.com/dyARpxh.png)
-![](https://i.imgur.com/6bceS15.png)
+
+
 ![](https://i.imgur.com/QWxDxTa.png)
 
 

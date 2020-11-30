@@ -72,7 +72,7 @@ Der Befehl "tracert www.google.de" protokolliert den Weg von meinem Laptop zu Go
 Die **Aufteilung eines zusammenhängenden Adressraums von IP-Adressen in mehrere kleinere Adressräume** nennt man Subnetting.
 Ein Subnet, Subnetz bzw. Teilnetz ist ein physikalisches Segment eines Netzwerks, in dem IP-Adressen mit der gleichen Netzwerkadresse benutzt werden. Diese Teilnetze können über Routern miteinander verbunden werden und bilden dann ein großes zusammenhängendes Netzwerk. Das bedeutet, dass mittels IP-Adresse und **Subnetzmaske für IPv4**, bzw. **Präfixlänge bei IPv6**, Computer innerhalb eines Netzwerkes in logische Einheiten, sogenannte Subnetze, gruppiert werden können. Auf dieser Basis ist es möglich, Computer in größeren Netzwerken zu adressieren und ihnen IP-Pakete zu senden, da logische Adressierung die Grundlage für Routing ist.
 
-<h4>3.2. Funktionsweise</h4>
+<h4>3.2. Subnetzmaske</h4>
 
 Es gibt zwei Formen der Schreibweise für die Subnetzmaske in Kombination mit der IP-Adresse. 
 

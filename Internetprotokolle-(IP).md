@@ -147,10 +147,10 @@ Weil IPv6-Adressen sehr lang sein können, werden sie in der Regel gekürzt. Die
 
     2001:0db6:0000:affe:0000:0000:0000:0001
 
-1.) Führende Nullen innerhalb eines Blockes dürfen ausgelassen werden. 
+1.) Führende Nullen innerhalb eines Blockes dürfen ausgelassen werden.
    
     2001:db6:0:affe:0:0:0:1
-2.) Einmal darf eine Folge von Nullblöcken durch "::" ersetzt werden. Nur einmal, da sie sonst nicht mehr eindeutig identifizierbar ist. 
+2.) Einmal darf eine Folge von Nullblöcken durch "::" ersetzt werden. Nur einmal, da sie sonst nicht mehr eindeutig identifizierbar ist.
 
     2001:db8:0:affe::1
     

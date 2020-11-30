@@ -89,6 +89,7 @@ Die Slash 24 bedeutet die ersten 24 Bit von insgesamt 32 Bit gehören dem Netz *
 Eine andere Art und Weise dies darzustellen ist mithilfe der **Subnetzmaske: 255.255.255.0**. 
 Die Subnetzmaske bestimmt, an welcher Stelle diese Trennung stattfindet. Die nachfolgende Tabelle enthält Subnetzmasken. Je nach verwendeter Netzwerk-Adresse und Subnetzmaske wird eine bestimmte Host-Anzahl in einem Subnetz adressierbar.
 
+<img src="https://i.imgur.com/w4z8QYj.png" alt="Bild">
 Tabelle1
 
 Die 4 Dezimalzahlen jeder IP-Adresse entspricht einem 32-Bit-Wert. Die Subnetzmaske ist mit **32 Bit** genauso lang, wie jede IP-Adresse. Jedes Bit der Subnetzmaske ist einem Bit einer IP-Adresse zugeordnet. Die Subnetzmaske besteht aus einer zusammenhängenden Folge von 1 und 0. An der Stelle, wo die Subnetzmaske von 1 auf 0 umspringt trennt sich die IP-Adresse in Netz-Adresse und Host-Adresse.

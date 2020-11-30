@@ -156,6 +156,7 @@ Weil IPv6-Adressen sehr lang sein können, werden sie in der Regel gekürzt. Die
     2001:db8:0:affe::1
     
 3.) Immer Kleinbuchstaben
+
 4.) Die Kürzung zu zwei Doppelpunkte ("::") darf nur einmal bei der längsten Folge von Nullerblöcken durchgeführt werden. Oder bei gleicher Länge, die erste von links.
  
 

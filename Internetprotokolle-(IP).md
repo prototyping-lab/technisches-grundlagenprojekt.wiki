@@ -42,7 +42,7 @@ Da jeder IP-Adressbereich eine IP-Adresse für die **Netzadresse (192.168.178.0)
 
 Bild
 
-Die **Broadcastadresse** das ist die Adresse, wenn man **an alle IP-Adressen des Netzwerks** etwas senden will, dann schickt man es an diese Adresse und dann bekommt jeder jedes Gerät eine Anfrage und muss eine Antwort schicken. Passiert mit sogenannten Hello Paketen, jeder PC jedes Gerät das mit dem Netzwerk verbunden ist sendet in gewissen Abständen sogenannte Hello Pakete und zwar an die Broadcastadresse. Um zu zeigen, dass das jeweilige Gerät noch aktiv ist. 
+Die **Broadcastadresse** das ist die Adresse, wenn man **an alle IP-Adressen des Netzwerks** etwas senden will, dann schickt man es an diese Adresse und dann bekommt jedes Gerät eine Anfrage und muss eine Antwort schicken. Passiert mit sogenannten Hello Paketen, jeder PC jedes Gerät das mit dem Netzwerk verbunden ist sendet in gewissen Abständen sogenannte Hello Pakete und zwar an die Broadcastadresse. Um zu zeigen, dass das jeweilige Gerät noch aktiv ist. 
 
 <h4>2.4. Aufgaben</h4>
 

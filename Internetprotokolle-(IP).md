@@ -82,8 +82,7 @@ Es gibt zwei Formen der Schreibweise für die Subnetzmaske in Kombination mit de
     IP-Adresse/Subnetzmaske: 192.168.178.87/255.255.255.0
     IP-Adresse/Suffix: 192.168.178.87/24
 
-
-Bild
+<img src="https://i.imgur.com/HBaa0jU.png" width="1100" alt="Bild">
 
 Jede IP-Adresse teilt sich in **Netz-Adresse** und **Host-Adresse**.
 Die Slash 24 bedeutet die ersten 24 Bit von insgesamt 32 Bit gehören dem Netz **(8 Bit für 3 Zeichen)**. In dem Fall sind die 24 Bit genau hier bei dem Punkt getrennt, das heißt die ersten drei Stellen sind die Netzadresse, das heißt diese drei Stellen müssen in einem Heimnetzwerk immer gleich sein. Die letzte Stelle ist die Host-Adresse. Die Zahl nach dem Slash, also das **Suffix gibt immer die Größe der Bit an, die dem Netz gehören**, der Rest gehört zur Hostadresse. 

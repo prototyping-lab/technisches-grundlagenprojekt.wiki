@@ -72,7 +72,6 @@ Der Befehl "tracert www.google.de" protokolliert den Weg von meinem Laptop zu Go
     tracert www.google.de
  
 <img src="https://i.imgur.com/vUIboVQ.png" width="900" alt="Bild">
-Bild
 
 <h3>3. Subnetting</h3>
 <h4>3.1. Definition</h4>

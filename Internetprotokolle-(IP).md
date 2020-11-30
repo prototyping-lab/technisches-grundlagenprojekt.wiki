@@ -50,7 +50,7 @@ Der Befehl "Ipconfig" in der Kommandozeile von Windows eingegeben liefert: IP-Ad
 
     Ipconfig
 
-<img src="https://i.imgur.com/OBbc5xt.png" width="800" alt="Bild">
+<img src="https://i.imgur.com/OBbc5xt.png" width="600" alt="Bild">
 
 <h5>Wie sieht der Weg von meinem Laptop zu Google aus?</h5>
 
@@ -61,7 +61,7 @@ Der Befehl "tracert www.google.de" protokolliert den Weg von meinem Laptop zu Go
 
     tracert www.google.de
  
-<img src="https://i.imgur.com/vUIboVQ.png" width="800" alt="Bild">
+<img src="https://i.imgur.com/vUIboVQ.png" width="600" alt="Bild">
 
 <h3>3. Subnetting</h3>
 <h4>3.1. Definition</h4>
@@ -80,17 +80,22 @@ Es gibt zwei Formen der Schreibweise für die Subnetzmaske in Kombination mit de
     IP-Adresse/Suffix: 192.168.178.87/24
 
 <img src="https://i.imgur.com/3zNxfAp.png" width="1000" alt="Bild">
-
+<br/>
+<br/>
 Jede IP-Adresse teilt sich in **Netz-Adresse** und **Host-Adresse**.
 Die Slash 24 bedeutet die ersten 24 Bit von insgesamt 32 Bit gehören dem Netz **(8 Bit für 3 Zeichen)**. In dem Fall sind die 24 Bit genau hier bei dem Punkt getrennt, das heißt die ersten drei Stellen sind die Netzadresse, das heißt diese drei Stellen müssen in einem Heimnetzwerk immer gleich sein. Die letzte Stelle ist die Host-Adresse. Die Zahl nach dem Slash, also das **Suffix gibt immer die Größe der Bit an, die dem Netz gehören**, der Rest gehört zur Hostadresse. 
 Eine andere Art und Weise dies darzustellen ist mithilfe der **Subnetzmaske: 255.255.255.0**. 
 Die Subnetzmaske bestimmt, an welcher Stelle diese Trennung stattfindet. Die nachfolgende Tabelle enthält Subnetzmasken. Je nach verwendeter Netzwerk-Adresse und Subnetzmaske wird eine bestimmte Host-Anzahl in einem Subnetz adressierbar.
-
+<br/>
+<br/>
 <img src="https://i.imgur.com/w4z8QYj.png" width="500" alt="Bild">
-
+<br/>
+<br/>
 Die 4 Dezimalzahlen jeder IP-Adresse entspricht einem 32-Bit-Wert. Die Subnetzmaske ist mit **32 Bit** genauso lang, wie jede IP-Adresse. Jedes Bit der Subnetzmaske ist einem Bit einer IP-Adresse zugeordnet. Die Subnetzmaske besteht aus einer zusammenhängenden Folge von 1 und 0. An der Stelle, wo die Subnetzmaske von 1 auf 0 umspringt trennt sich die IP-Adresse in Netz-Adresse und Host-Adresse.
 
-<img src="" width="500" alt="Bild">
+
+<img src="" width="500" alt="Bild4">
+
 
 Die Subnetzmaske wird also wie eine Schablone auf die IP-Adresse gelegt um die Netz-Adresse und Host-Adresse herauszufinden. Die Informationen über die Netz-Adresse ist wichtig bei der Zustellung eines IP-Datenpakets. Ist die Netz-Adresse bei der Quell- und Ziel-Adresse gleich, wird das Datenpaket innerhalb des gleichen Subnetzes zugestellt. Sind die Netz-Adressen unterschiedlich muss das Datenpaket über das Standard-Gateway in ein anderes Subnetz geroutet werden.
 

@@ -156,19 +156,3 @@ Weil IPv6-Adressen sehr lang sein können, werden sie in der Regel gekürzt. Die
  
 
 
-<h4>3.4. Adresstypen</h4>
-
- * Unicast 
-     * one-to-one Kommunikation
-     * Adressen für ein einzelnes Interface
-
- * Anycast
-     * one-to-nearest Kommunikation
-     * Adressen für mehrere Interfaces, wobei nur eines davon das Paket empfängt
-
- * Multicast
-     * one-to-many Kommunikation
-     *  Adressen für mehrere Interfaces, die alle das selbe Paket empfangen
-
---> In IPv6 gibt es keine Broadcast-Adressen. Diese Funktionen werden von Multicast-Adressen erfüllt.
-

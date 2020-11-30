@@ -96,8 +96,8 @@ Die Subnetzmaske bestimmt, an welcher Stelle diese Trennung stattfindet. Die nac
 <br/>
 Die 4 Dezimalzahlen jeder IP-Adresse entspricht einem 32-Bit-Wert. Die Subnetzmaske ist mit 32 Bit genauso lang, wie jede IP-Adresse. Jedes Bit der Subnetzmaske ist einem Bit einer IP-Adresse zugeordnet. Die Subnetzmaske besteht aus einer zusammenhängenden Folge von 1 und 0. An der Stelle, wo die Subnetzmaske von 1 auf 0 umspringt trennt sich die IP-Adresse in Netz-Adresse und Host-Adresse.
 <br/>
+<img src="https://i.imgur.com/wqxzL2g.png" width="600" alt="Bild">
 
-<a href="https://imgur.com/wqxzL2g"><img src="https://i.imgur.com/wqxzL2g.png" title="source: imgur.com" /></a><br/>
 
 Die Subnetzmaske wird also wie eine Schablone auf die IP-Adresse gelegt um die Netz-Adresse und Host-Adresse herauszufinden. Die Informationen über die Netz-Adresse ist wichtig bei der Zustellung eines IP-Datenpakets. Ist die Netz-Adresse bei der Quell- und Ziel-Adresse gleich, wird das Datenpaket innerhalb des gleichen Subnetzes zugestellt. Sind die Netz-Adressen unterschiedlich muss das Datenpaket über das Standard-Gateway in ein anderes Subnetz geroutet werden.
 

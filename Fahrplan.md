@@ -22,7 +22,7 @@
 | Recherche               | 03. NOV 2020   |Netzwerk Technologien|
 | Referate + Quiz 10-12   | 10. NOV 2020   |[Ethernet](Ethernet), [Netzwerke](Netzwerke), Wlan|
 | Recherche               | 17. NOV 2020   |Netzwerk Protokolle  |
-| Referate + Quiz 13-15   | 24. NOV 2020   |[Internetprotokoll](Internetprotokolle (IP)), [Transportprotokolle](Transportprotokolle), Anwendungs-Protokolle I, [Anwendungs-Protokolle II (IoT-Protokolle)](Anwendungs-Protokolle-II-(IoT-Protokolle))|
+| Referate + Quiz 13-15   | 24. NOV 2020   |[Internetprotokolle](Internetprotokolle (IP)), [Transportprotokolle](Transportprotokolle), Anwendungs-Protokolle I, [Anwendungs-Protokolle II (IoT-Protokolle)](Anwendungs-Protokolle-II-(IoT-Protokolle))|
 
 
 ### Quiz und Referats Liste + Recherche Quellen

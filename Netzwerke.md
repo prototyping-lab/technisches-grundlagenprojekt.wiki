@@ -164,3 +164,5 @@ Um längere Datenleitungen zu ermöglichen, wird ein Repeater (Signalverstärker
 ## Hast du alles verstanden? Dann teste dich [hier](https://docs.google.com/forms/d/e/1FAIpQLScbwp-oowO9R0Qn2K9aXjFV_iNPbIbdyT4wE9M4voBEB5lBuw/viewform?usp=sf_link/ "Quiz").
 
 Hier kommst du zurück zum [Fahrplan](Fahrplan)!
+
+**Text:** Tim Henrik Seib | **Bild:** Vivienne Vollmar | **Quiz:** Nadine Schaller

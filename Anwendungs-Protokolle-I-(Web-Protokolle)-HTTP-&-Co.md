@@ -11,11 +11,11 @@ HTTP steht für *"Hypertext Transfer Protocol"* und wird hauptsächlich zur Übe
 Die Entwicklung des Protokolls erfolgte 1989. Die Version *HTTP/1.0* wurde im Jahr 1996 im RFC 1945 spezifiziert. Es folgten weitere Versionen wie *HTTP/1.1* im Jahr 1999 (RFC 2616) und HTTP/2 im Jahr 2015 (RFC 7540).
 
 
-#### Datensicherheit bei HTTP
+### Datensicherheit bei HTTP
 HTTP arbeitet unverschlüsselt und sendet alle Informationen im **Klartext**. Um ein Abhören von Verbindungen zu verhindern, lassen sich verschlüsselte VPN-Tunnel (*Virtual Private Network*) oder die verschlüsselte Variante des Protokolls HTTPS einsetzen.
 
 
-#### Wie funktioniert HTTP?
+### Wie funktioniert HTTP?
 Das HTTP Protokoll arbeitet nach dem [**Client-Server Prinzip.**](https://github.com/prototyping-lab/technisches-grundlagenprojekt/wiki/Netzwerke#client-server-konzept) Hierbei fungiert der Webbrowser als **client** und der Webserver als **HTTP-Server**. Damit der Browser eine Webseite aufrufen kann sendet er einen HTTP-request an den *Port 80* des Servers, den dieser bearbeitet und mit einer Response Nachricht beantwortet. Request- und Response-Nachrichten bestehen aus dem Header mit den Steuernachrichten und den eigentlichen Daten. Mit der Antwort ist die Verbindung beendet.
 <a href="https://ibb.co/yBd7Fns"><img src="https://i.ibb.co/M5ZQkDN/HTTP.png" alt="HTTP" border="0"></a><br /><a target='_blank' href='https://de.imgbb.com/'></a>
 

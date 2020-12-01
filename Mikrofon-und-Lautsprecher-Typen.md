@@ -1,4 +1,3 @@
-**Text:** Fabienne **Bild:** Simon **Quiz:** Paul
 
 ## 1. Mikrofon 
 
@@ -123,3 +122,5 @@ Magnetsostatische Lautsprecher werden vor allem als Hochtöner eingesetzt.
 
 **Piezo-Lautsprecher:**
 Dieser Lautsprecher nutzt die Piezoelektrizität, die besagt, dass ein Piezokristall bei Druckeinwirkung elektrische Spannung freisetzt und beim Anlegen einer Spannung seine Form verändert. So kann man durch ein einfaches Piezoplättchen und eines angelegten elektrischen Signals direkt Schall erzeugen. Man verwendet sie vor allem in Kleingeräten, zum Beispiel als Summer.
+
+**Text:** Fabienne | **Bild:** Simon | **Quiz:** Paul

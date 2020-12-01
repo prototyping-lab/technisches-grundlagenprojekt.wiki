@@ -135,7 +135,8 @@ IPv6-Adressen bestehen aus **8 Blöcken zu 16 Bit** mit jeweils vierstelligen he
 <img src="https://i.imgur.com/AyKeXDC.png" width="500" alt="Bild">
 <br/>
 Screenshot: https://www.youtube.com/watch?v=4X1zuJ6QoTE
-
+<br/>
+<br/>
 * **ersten 64 Bit = Netzwerkpräfix, für das Routing zuständig**
 * **letzten 64 Bit = Internface Identifier (IID), Host-Adressanteil**
 

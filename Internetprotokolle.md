@@ -129,11 +129,6 @@ Das Problem hierbei ist nur, dass man die MAC-Adresse leicht rausfinden kann und
 
 IPv6-Adressen bestehen aus **8 Blöcken zu 16 Bit** mit jeweils vierstelligen hexadezimalen Zahlen. Diese Blöcke werden jeweils durch einen Doppelpunkt getrennt. IPv6-Adressen sind **128 Bit lang**. Jede Zahl/Buchstabe ist 4 Bit lang. 
 
-<img src="https://i.imgur.com/AyKeXDC.png" width="500" alt="Bild">
-<br/>
-Screenshot: https://www.youtube.com/watch?v=4X1zuJ6QoTE
-<br/>
-<br/>
 * **ersten 64 Bit = Netzwerkpräfix, für das Routing zuständig**
 * **letzten 64 Bit = Internface Identifier (IID), Host-Adressanteil**
 

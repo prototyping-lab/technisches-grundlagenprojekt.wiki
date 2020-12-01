@@ -73,7 +73,6 @@ Man merkt, Sounds spielen eine wichtige Rolle in der Gestaltung und in der Wirku
 
 
 ### Quellen 
-Bilder von Mikias Ehrmann
-
+**Text:** Agnes| **Bild:** Mikias| **Quiz:** Fabienne
 
 [Hier kannst du dein Wissen prüfen!](https://forms.gle/EvqLeQ3qK8PMhvCF9)

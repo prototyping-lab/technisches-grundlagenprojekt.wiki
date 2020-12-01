@@ -8,6 +8,8 @@ Kern dieser Schicht ist das Internet Protocol (IP) in der **Version 4 oder 6**, 
 Die **Dual-Stacks**, die es in der Windows Welt ab Vista gibt, können dabei automatisch erkennen, ob sie einen Kommunikationspartner über IPv6 oder IPv4 erreichen können und nutzen vorzugsweise IPv6. Die Internetschicht entspricht der **Vermittlungsschicht des ISO/OSI-Referenzmodells**.
 
 <img src="https://i.imgur.com/XRdPXg4.png" width="500" alt="Bild">
+<br/>
+Quelle: https://dev-supp.de/fileadmin/_processed_/2/a/csm_iso-osi-schichtenmodell_3671978625.jpg 
 
 <h3>2. IPv4</h3>
 <h4>2.1. Allgemein</h4>
@@ -118,8 +120,6 @@ Weitere Verbesserungen sind:
 Trotzdem wird eine **Koexistenz mit IPv4** angestrebt, da es unmöglich ist das Internet auf einen Schlag komplett umzustellen. Durch IPv6 gibt es **340 Sextillionen IP-Adressen**, das sind 1500 IP-Adressen pro Quadratmeter. Zumindest stand heute ist es unvorstellbar das diese ganzen Adressen irgendwann belegt sind. 
 
 <h4>3.2. Funktionsweise</h4>
-
-<img src="https://i.imgur.com/YxIlE69.png" width="500" alt="Bild">
 
 Bei IPv6 fragt der Rechner selbst ins Netzwerk rein und fragt, welche Netzadresse, welchen **Netzbereich (die ersten 64 Bit)**, welche 64 Bit sind den hier für ihn zuständig. Dann bekommt er vom Router die Netzwerkpräfix, hiermit ist der Router fertig. Den hinteren Teil wird über die MAC-Adresse und einen zufälligen Bit generiert. Somit kann er sich selbst eine Adresse geben, weil er den Netzbereich kennt. Der Vorteil von dieser Kommunikation ist der Router weiß ganz genau, was in dem Netzwerk los ist. 
 Er kennt jetzt diesen Rechner, weil er bereits angefragt hat. Das heißt, es ist keine IP-Adressenvergabe möglich, ohne das sich hier die Geräte angemeldet haben. Das ist ein Sicherheitspunkt. Jetzt könnte es natürlich durch Zufall sein, das aufgrund der MAC-Adresse und dem zufälligen Bit den er generiert hat eine Adresse doppelt vergeben wird. Doppelt vergebene Adressen würden ein Netzwerk zusammen brechen lassen, minimum für die Geräte die die doppelten Adressen haben, wenn nicht sogar das gesamte Netzwerk. 

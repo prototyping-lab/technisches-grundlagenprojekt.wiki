@@ -7,7 +7,7 @@ Die Internetschicht ist für die **Weitervermittlung von Paketen und die Wegwahl
 Kern dieser Schicht ist das Internet Protocol (IP) in der **Version 4 oder 6**, das einen Paketauslieferungsdienst bereitstellt. Es verpackt die zu vermittelnden Informationen in IP-Datenpakete und regelt die Vermittlung der Datenpakete an das jeweilige Ziel. 
 Die **Dual-Stacks**, die es in der Windows Welt ab Vista gibt, können dabei automatisch erkennen, ob sie einen Kommunikationspartner über IPv6 oder IPv4 erreichen können und nutzen vorzugsweise IPv6. Die Internetschicht entspricht der **Vermittlungsschicht des ISO/OSI-Referenzmodells**.
 
-Bild
+<img src="https://i.imgur.com/XRdPXg4.png" width="500" alt="Bild">
 
 <h3>2. IPv4</h3>
 <h4>2.1. Allgemein</h4>

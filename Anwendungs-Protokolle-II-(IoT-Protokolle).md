@@ -158,8 +158,11 @@ In diesem [Video](https://www.youtube.com/watch?v=pvuVjJ0AnrQ) kannst du MQTT bz
 * Facebook Messenger
 * Vernetzung von Automobilen &#8594; ermitteln von auszutauschenden Teilen, 
   anzeigen von Stau auf der Route im Navigationssystem 
-
-# 
-
+#
 ### Quiz
 #### Alles Verstanden? Dann teste dein Wissen [hier!](https://forms.gle/SoBBvTVBjphH576M6)
+
+# 
+**Text:** Vivienne | **Bild:** Fabienne | **Quiz:** Simon
+
+

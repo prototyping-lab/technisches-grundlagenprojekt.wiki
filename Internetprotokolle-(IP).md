@@ -124,13 +124,15 @@ Er kennt jetzt diesen Rechner, weil er bereits angefragt hat. Das heißt, es ist
 
 Dafür gibt es **DAD (Duplicate Address Detection)**, dabei wird wie folgt gearbeitet; der Rechner erstellt sich erstmal eine fertige IPv6-Adresse konfiguriert sich auch damit und danach sendet er an diese Adresse eine Anfrage. Wenn eine Antwort zurückkommt, dann weiß der Rechner, das diese Adresse bereits vergeben ist. Dann ändert er diesen Bereich und schon wissen wir warum er das zufällig generieren kann. Er schickt wieder eine Anfrage los und wenn er wieder eine Antwort bekommt, weiß er die ist auch schon belegt. Das macht er solange bis er irgendwann keine Antwort bekommt und dann weiß er diese Adresse ist gerade frei. Wir reden hier von der automatisierten Aktion man kann natürlich auch IPv6-Adressen statisch vergeben. Das macht man allerdings nur dann, wenn der Administrator auch weiß was in den Netzwerken los ist. DAD ist ein Vorgang der **verhindert, das IP-Adressen doppelt vorkommen**. Und trotzdem sehr wenig Verkehr im Netz herscht. 
 
-Das Problem hierbei ist nur, dass man die MAC-Adresse leicht rausfinden kann und es somit nicht mehr so sicher ist. Die Lösung sind **Privacy Extensions** die machen folgendes, sie nutzen hinten einfach willkürlich andere Zahlen. Um es nochmal sicherer zu machen, wechselt dieser hintere Anteil ständig, je nachdem wie es eingestellt ist. 
+Das Problem hierbei ist nur, dass man die MAC-Adresse leicht rausfinden kann und es somit nicht mehr so sicher ist. Die Lösung sind **Privacy Extensions** die machen folgendes, sie nutzen hinten einfach willkürlich andere Zahlen. Um es nochmal sicherer zu machen, wechselt dieser hintere Anteil ständig, je nachdem wie es eingestellt ist.
+
+<img src="https://i.imgur.com/YxIlE69.png" width="500" alt="Bild">
 
 <h4>3.3. Aufbau einer IPv6-Adresse</h4>
 
 IPv6-Adressen bestehen aus **8 Blöcken zu 16 Bit** mit jeweils vierstelligen hexadezimalen Zahlen. Diese Blöcke werden jeweils durch einen Doppelpunkt getrennt. IPv6-Adressen sind **128 Bit lang**. Jede Zahl/Buchstabe ist 4 Bit lang. 
 
-Bild
+<img src="https://i.imgur.com/AyKeXDC.png" width="500" alt="Bild">
 
 * **ersten 64 Bit = Netzwerkpräfix, für das Routing zuständig**
 * **letzten 64 Bit = Internface Identifier (IID), Host-Adressanteil**

@@ -160,4 +160,6 @@ Weil IPv6-Adressen sehr lang sein können, werden sie in der Regel gekürzt. Die
 4.) Die Kürzung zu zwei Doppelpunkte ("::") darf nur einmal bei der längsten Folge von Nullerblöcken durchgeführt werden. Oder bei gleicher Länge, die erste von links.
  
 
+<h4>Hier kannst du dein wissen in einem Quiz testen</h4>
 
+https://forms.gle/ok44pJrB1J1ArVVR6

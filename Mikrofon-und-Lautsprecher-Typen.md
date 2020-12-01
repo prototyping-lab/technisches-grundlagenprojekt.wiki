@@ -1,3 +1,4 @@
+**Text:** Fabienne **Bild:** Simon **Quiz:** Paul
 
 ## 1. Mikrofon 
 

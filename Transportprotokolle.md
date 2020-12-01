@@ -1,5 +1,3 @@
-# Transportprotokolle
-
 Transportprotokolle werden auf der vierten Schicht des OSI-Modells (Transport Layer) genutzt.
 
 <a href="https://ibb.co/qNxjyYW"><img src="https://i.ibb.co/jyHf6kW/Physikalisches-Medium.png" alt="Physikalisches-Medium" border="0"></a>
@@ -61,3 +59,7 @@ Die Entwicklung begann 1977, da man ein einfacheres Protokoll für den Transport
 #
 
 #### Alles Verstanden? Dann teste dein Wissen [hier!](https://forms.gle/GWkYwfnZ4efkiPeu9)
+
+
+
+**Text:** | Leonard **Bild:** Agnes | **Quiz:** Vivienne

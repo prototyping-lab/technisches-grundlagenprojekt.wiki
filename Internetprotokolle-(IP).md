@@ -119,14 +119,14 @@ Trotzdem wird eine **Koexistenz mit IPv4** angestrebt, da es unmöglich ist das 
 
 <h4>3.2. Funktionsweise</h4>
 
+<img src="https://i.imgur.com/YxIlE69.png" width="500" alt="Bild">
+
 Bei IPv6 fragt der Rechner selbst ins Netzwerk rein und fragt, welche Netzadresse, welchen **Netzbereich (die ersten 64 Bit)**, welche 64 Bit sind den hier für ihn zuständig. Dann bekommt er vom Router die Netzwerkpräfix, hiermit ist der Router fertig. Den hinteren Teil wird über die MAC-Adresse und einen zufälligen Bit generiert. Somit kann er sich selbst eine Adresse geben, weil er den Netzbereich kennt. Der Vorteil von dieser Kommunikation ist der Router weiß ganz genau, was in dem Netzwerk los ist. 
 Er kennt jetzt diesen Rechner, weil er bereits angefragt hat. Das heißt, es ist keine IP-Adressenvergabe möglich, ohne das sich hier die Geräte angemeldet haben. Das ist ein Sicherheitspunkt. Jetzt könnte es natürlich durch Zufall sein, das aufgrund der MAC-Adresse und dem zufälligen Bit den er generiert hat eine Adresse doppelt vergeben wird. Doppelt vergebene Adressen würden ein Netzwerk zusammen brechen lassen, minimum für die Geräte die die doppelten Adressen haben, wenn nicht sogar das gesamte Netzwerk. 
 
 Dafür gibt es **DAD (Duplicate Address Detection)**, dabei wird wie folgt gearbeitet; der Rechner erstellt sich erstmal eine fertige IPv6-Adresse konfiguriert sich auch damit und danach sendet er an diese Adresse eine Anfrage. Wenn eine Antwort zurückkommt, dann weiß der Rechner, das diese Adresse bereits vergeben ist. Dann ändert er diesen Bereich und schon wissen wir warum er das zufällig generieren kann. Er schickt wieder eine Anfrage los und wenn er wieder eine Antwort bekommt, weiß er die ist auch schon belegt. Das macht er solange bis er irgendwann keine Antwort bekommt und dann weiß er diese Adresse ist gerade frei. Wir reden hier von der automatisierten Aktion man kann natürlich auch IPv6-Adressen statisch vergeben. Das macht man allerdings nur dann, wenn der Administrator auch weiß was in den Netzwerken los ist. DAD ist ein Vorgang der **verhindert, das IP-Adressen doppelt vorkommen**. Und trotzdem sehr wenig Verkehr im Netz herscht. 
 
 Das Problem hierbei ist nur, dass man die MAC-Adresse leicht rausfinden kann und es somit nicht mehr so sicher ist. Die Lösung sind **Privacy Extensions** die machen folgendes, sie nutzen hinten einfach willkürlich andere Zahlen. Um es nochmal sicherer zu machen, wechselt dieser hintere Anteil ständig, je nachdem wie es eingestellt ist.
-
-<img src="https://i.imgur.com/YxIlE69.png" width="500" alt="Bild">
 
 <h4>3.3. Aufbau einer IPv6-Adresse</h4>
 

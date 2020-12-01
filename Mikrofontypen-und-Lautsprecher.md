@@ -1,4 +1,3 @@
-# Mikrofontypen und Lautsprecher
 
 ## 1. Mikrofon 
 

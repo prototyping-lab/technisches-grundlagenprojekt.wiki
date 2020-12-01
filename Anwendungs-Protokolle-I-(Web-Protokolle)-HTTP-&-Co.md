@@ -1,3 +1,4 @@
+**Text:** Joschua| **Bild:** Jannes| **Quiz:** Leonard
 # HTTP
 
 Ganz vorne in der Adresse einer Website steht *"http://"* (oder *"https://"*). Dies bezeichnet das HTTP-Protokoll, welches der Webbrowser benutzt um eine Website aufzurufen.

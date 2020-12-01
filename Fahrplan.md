@@ -18,7 +18,7 @@
 |-------------------------|----------------|---------------------|
 | Referate + Quiz 4-6     | 13. OCT 2020   |Wie sehen wir, [Bild- und Videoformate](Bild-und-Videoformat), Hardware|
 | Recherche               | 20. OCT 2020   |Ohren und Sound      |
-| Referate + Quiz 7-9     | 27. OCT 2020   |Wie hören wir, Audioformate, [Hardware](Hardware)|
+| Referate + Quiz 7-9     | 27. OCT 2020   |Wie hören wir, Audioformate, [Mikrofon und Lautsprecher-Typen](Mikrofon und Lautsprecher-Typen)|
 | Recherche               | 03. NOV 2020   |Netzwerk Technologien|
 | Referate + Quiz 10-12   | 10. NOV 2020   |[Ethernet](Ethernet), [Netzwerke](Netzwerke), [Wlan](WLAN)|
 | Recherche               | 17. NOV 2020   |Netzwerk Protokolle  |

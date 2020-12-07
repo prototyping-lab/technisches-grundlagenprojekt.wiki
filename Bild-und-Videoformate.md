@@ -1,4 +1,4 @@
-# Bild- und Videoformat (+ Grafik)
+# Bild- und Videoformate (+ Grafik)
 
 Ein durch den Computer entstandenes Bild wird Computergrafik genannt. Bei einem Bild- oder Videoformat handelt es sich um ein konkretes Dateiformat, bei dem die dazugehörigen Grafik- und Videoinformationen abgespeichert werden. Aber wie unterscheiden sich verschiedene Grafiken und welche bekannten Formate gibt es?
 

@@ -64,3 +64,5 @@ Bei QuickTime handelt es sich um einen Apple-Standard und ermöglicht eine profe
 
 ## Quiz
 [Hier geht es zum Quiz!](https://forms.gle/SgYPTK15Wzt4MBJJ6)
+
+**Text:** Mikias | **Bild:** Marvin | **Quiz:** Joschua

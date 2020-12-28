@@ -86,3 +86,4 @@ Bei der Basis-Infrastruktur spannt ein WLAN-Router ein Wireless local area netwo
 ---
 Alles verstanden ? Gut weil jetzt wirds kniflig, hier geht zum [Quiz.](https://docs.google.com/forms/d/e/1FAIpQLScMooZ1-vgyFA9yS5_ZDYlppFerXItGuQsJizH044yqO5wHuA/viewform?usp=sf_link)
 
+**Text:** Luca| **Bild:** Leonard| **Quiz:** Emre

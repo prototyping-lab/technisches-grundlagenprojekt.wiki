@@ -103,3 +103,6 @@ Wie so häufig wurde nicht jeder Standard in ein fertiges Produkt umgesetzt. Aus
 ## Quiz 
 [Teste dein Wissen](https://docs.google.com/forms/d/e/1FAIpQLSfEFQhG0eHlNcP6hHbS7eHRbwoJ2OIVl5MkqP-mTtDCBp-3Uw/viewform?usp=sf_link)
 
+**Text:** Simon | **Bild:** Emre | **Quiz:** Mikias
+
+

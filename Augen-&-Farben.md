@@ -109,6 +109,8 @@ Wenn ja, werden die Farben übereinander im kleinen Raster gedruckt und so sieht
 [Inhalt verstanden ? Teste dich hier.](https://docs.google.com/forms/d/e/1FAIpQLSdIpqKwwLKQZQDU7aMUCM_WNagf8r4IxDfjKKAlHO0AJizO_g/viewform?usp=sf_link)
 
 ---
+**Text:** Emre | **Bild:** Tim | **Quiz:** Luca
+| Augen
 
 Bildquellen:
 https://imgur.com/user/timhfg

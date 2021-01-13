@@ -99,7 +99,7 @@ Bei einem Scanvorgang wird das Dokument jeweils von einer Lichtquelle beleuchtet
 
 
 Diese CMOS-Bausteine erzeugen bei Auftreffen entsprechender Lichtstärke elektrische Ladungen, die anschließend mit dem Signal-Aufbereiter weiterverarbeitet werden. Durch den Einsatz von Spiegeln lassen sich störende Einflüsse wie Streulicht vermeiden. Um ein farbiges Dokument auffassen zu können, besitzen die CMOS-Bausteine der modernen Scanner jeweils einen Rot-, Grün- und Blaufilter, die die elektrischen Ladungen in unterschiedlichen Größen weitergeben, denn jede größe entspricht jeweils einem bestimmten Farbwert.
-Diesen Farbwertsignale werden anschließend in ein Digitalsignal umgewandelt welches vom PC zu einer Bitmap-Grafik verarbeitet werden kann.
+Diese Farbwertsignale werden anschließend in ein Digitalsignal umgewandelt welches vom PC zu einer Bitmap-Grafik verarbeitet werden kann.
 
 ----
 
@@ -111,8 +111,8 @@ Diesen Farbwertsignale werden anschließend in ein Digitalsignal umgewandelt wel
 
 *Abbildung 6 - Digitalkamera*
 
-Bei einer Digitalkamera gelangt das einfallende Licht über die Blende und eine oder mehrere Linsen auf den Lichtempfindlichen CMOS-Chip. Dieser wandelt das Licht pixelweise in elektrische Signale die vom nachfolgenden A/D Wandler digitalisiert werden. Die digitalisierten Daten werden kurzzeitig in einem Zwischenspeicher abgelegt und durch entsprechende Bildverarbeitungssoftwares die Bildqualität überprüft und ggf. automatisch Korrekturen vorgenommen, Pixelfehler beseitigt und die Daten komprimiert. Im Anschluss werden die Bilder im eingebauten TFT-Display angezeigt, auf die Speicherkarte geschrieben oder direkt über die eingebaute Schnittstelle (Interface) ausgegeben.
-Die Qualitätsbestimmende Größen einer Digitalkamera sind die Pixelzahl, die Größe der lichtempfindlichen Aufnahmefläche des CMOS-Chips und die Farnauflösung (Farbtiefe). Je kleiner hierbei ein einzelner Pixel ist, desto lichtunempfindlicher wird er.
+Bei einer Digitalkamera gelangt das einfallende Licht über die Blende und eine oder mehrere Linsen auf den lichtempfindlichen CMOS-Chip. Dieser wandelt das Licht pixelweise in elektrische Signale, die vom nachfolgenden A/D Wandler digitalisiert werden. Die digitalisierten Daten werden kurzzeitig in einem Zwischenspeicher abgelegt und durch entsprechende Bildverarbeitungssoftwares die Bildqualität überprüft und ggf. automatisch Korrekturen vorgenommen, Pixelfehler beseitigt und die Daten komprimiert. Im Anschluss werden die Bilder im eingebauten TFT-Display angezeigt, auf die Speicherkarte geschrieben oder direkt über die eingebaute Schnittstelle (Interface) ausgegeben.
+Die qualitätsbestimmenden Größen einer Digitalkamera sind die Pixelzahl, die Größe der lichtempfindlichen Aufnahmefläche CMOS-Chips und die Farbauflösung (Farbtiefe). Je kleiner hierbei ein einzelner Pixel ist, desto lichtunempfindlicher wird er.
 
 
 

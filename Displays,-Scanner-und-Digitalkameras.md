@@ -3,7 +3,7 @@
 
 
 Man unterscheidet zwei Kategorien der Darstellungsmedien:
-* Selbstleuchtende Medien wie Monitore oder diverse Display, Technologien oder
+* Selbstleuchtende Medien wie Monitore/ diverse Display Technologien oder
 * nicht selbstleuchtende Objekte wie Druck-Erzeugnisse, farbige Gegenstände
 
 
@@ -28,8 +28,8 @@ Die Monitortechnologie bietet zwei wesentliche Medientypen.
 ----
 
 ### Röhrenmonitore 
-Röhrenmonitore stellen Bilder durch Ablenken von Elektronenstrahlen dar, indem am hinteren Ende der Röhre von der Kathode ein Elektronenstrahl erzeugt wird, der in Richtung Anzeigefläche gerichtet ist und dort auf die Scheibe prallt. Jede Kathodenstrahl-Röhre verfügt über drei Kathoden. Jeweils eine für die Farben Rot, Grün und Blau (Grundfarben).
-Bevor die Strahlen jedoch verwendet werden können, werden sie durch eine Loch- oder eine Streifenmaske geschickt, in derer die drei Elektronenstrahlen (Rot, Grün und Blau) so gebündelt werden, dass sie exakt ihre Farbe im Phosphor innerhalb der Scheibe treffen. Je besser dies gelingt, desto hochwertiger und klarer ist die Bilddarstellung. Bei Röhrenmonitore handelt es sich um eine additive Farbmischung, je nachdem welcher der drei Farbpunkte innerhalb eines Farbtripels (RGB) leuchtet, ergibt sich ein sogenannter Pixel-Farbpunkt. Leuchten beispielsweise Rot und Grün, ergibt sich die Farbe Gelb.
+Röhrenmonitore stellen Bilder durch Ablenken von Elektronenstrahlen dar, indem am hinteren Ende der Röhre die Kathode ein Elektronenstrahl erzeugt, der in Richtung Anzeigefläche gerichtet ist und dort auf die Scheibe prallt. Jede Kathodenstrahl-Röhre verfügt über drei Kathoden. Jeweils eine für die Farben Rot, Grün und Blau (Grundfarben).
+Bevor die Strahlen jedoch verwendet werden können, verläuft ihr Weg durch eine Loch- oder eine Streifenmaske , in derer die drei Elektronenstrahlen (Rot, Grün und Blau) so gebündelt werden, dass sie exakt ihre Farbe im Phosphor innerhalb der Scheibe treffen. Je besser dies gelingt, desto hochwertiger und klarer ist die Bilddarstellung. Bei Röhrenmonitore handelt es sich um eine additive Farbmischung, je nachdem welcher der drei Farbpunkte innerhalb eines Farbtripels (RGB) leuchtet, ergibt sich ein sogenannter Pixel-Farbpunkt. Leuchten beispielsweise Rot und Grün, ergibt sich die Farbe Gelb.
  
  <img src="https://i.imgur.com/c0Gh543.png" alt="Röhrenmonitore" width="800" height="350">
  
@@ -44,7 +44,10 @@ Nachteile der Röhrenmonitore sind das Flimmern, besonders wenn das Bild festste
 
 
 ### Thin Film Transistor (TFT) / Liquid Crystal Display (LCD) 
-Das Funktionsprinzip eines TFT- /LCD-Monitors besteht darin, dass Flüssigkristalle entdeckt wurden, die durch Anlegen eines elektrischen Feldes ihre Lage verändern und dabei lichtdurchlässig werden. Das elektrische Feld ist durch winzige elektronische Schalter (TFT, Thin Film Transistor) ein- oder ausschaltbar. Da sich Farben additiv aus den drei Grundfarben Rot, Grün und Blau zusammensetzen, werden für jeden Bildpunkt drei Transistoren benötigt. Die Farben werden dabei mirhilfe von Farbfiltern aus weißem Licht gewonnen. Für ein Display mit beispielsweise 1.920 x 1.080 Bildpunkten ergibt sich damit ein Bedarf von 1.920 x 1.080 x 3 = 6.220.800 Transistoren. Im Gegensatz zu Röhrenmonitoren sind TFT- /LCD-Monitore frei von Flimmern. Es werden nur die jeweils sich ändernden Bildpunkte an- oder ausgeschaltet, sodass eigentlich starre Bilder aus sich ständig austauschenden Bildelementen entstehen. 
+
+
+Das Funktionsprinzip eines TFT- /LCD-Monitors besteht darin, dass die entdeckten Flüssigkristalle, durch Anlegen eines elektrischen Feldes ihre Lage verändern und dabei die Eigenschaft der Lichtdurchlässigkeit aufweisen. 
+Das elektrische Feld ist durch winzige elektronische Schalter (TFT, Thin Film Transistor) ein- oder ausschaltbar. Da sich Farben additiv aus den drei Grundfarben Rot, Grün und Blau zusammensetzen, werden für jeden Bildpunkt drei Transistoren benötigt. Die Farben werden dabei mirhilfe von Farbfiltern aus weißem Licht gewonnen. Für ein Display mit beispielsweise 1.920 x 1.080 Bildpunkten ergibt sich damit ein Bedarf von 1.920 x 1.080 x 3 = 6.220.800 Transistoren. Im Gegensatz zu Röhrenmonitoren sind TFT- /LCD-Monitore frei von Flimmern. Lediglich die sich ändernden Bildpunkte schalten sich an oder aus, sodass eigentlich starre Bilder aus sich ständig austauschenden Bildelementen entstehen. 
  
 
 <img src="https://s12.directupload.net/images/201013/v5nyczwb.png" alt="TFT-Display" width="800" height="450">
@@ -72,6 +75,10 @@ OLED sind flexible Kunststoff-Displays aus organischen Leuchtdioden. Derzeit gib
 <img src="https://i.imgur.com/LiPxtYE.jpg" alt="Drucker" width="800" height="700">
 
 *Abbildung 4 - Drucker*
+
+Bei Druck-Erzeugnissen vermischt man die Farben Cyan Magenta und Gelb anhand subtraktiver Farbmischung. In der Regel wird die Farbe Schwarz zusätzlich verwendet, um den Kontrast zu erhöhen, da die CMY Farben ein reines Schwarz und kein tiefes Schwarz ergeben.
+
+<a href="https://www.onlineprinters.de/magazin/tiefschwarz-cmyk/" target="_blank">Reines und Tiefes Schwarz</a>
 
 Bei Druck-Erzeugnissen werden die Farben Cyan Magenta und Gelb nach subtraktiven Farbmischung gemischt und in der Regel wird die Farbe Schwarz zusätzlich verwendet, um den Kontrast zu erhöhen, da die CMY Farben gemeinsam kein so kräftiges Schwarz ergeben.
 Der wichtigste Kennwert eines Druckers ist seine Auﬂösung: Hierunter wird die Anzahl an Druckpunkten (dots) verstanden, die der Drucker auf einer Strecke von einem Inch (= 2,54 cm) ausdrucken kann. Die Einheit der Auﬂösung wird in dpi (dots per inch) angegeben. 

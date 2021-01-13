@@ -78,9 +78,9 @@ OLED sind flexible Kunststoff-Displays aus organischen Leuchtdioden. Derzeit gib
 
 Bei Druck-Erzeugnissen vermischt man die Farben Cyan Magenta und Gelb anhand subtraktiver Farbmischung. In der Regel wird die Farbe Schwarz zusätzlich verwendet, um den Kontrast zu erhöhen, da die CMY Farben ein reines Schwarz und kein tiefes Schwarz ergeben.
 
+<a href="https://github.com/prototyping-lab/technisches-grundlagenprojekt/wiki/Augen-&-Farben" target="_blank">Mehr zu den Farbmischsystemen?</a>
 <a href="https://www.onlineprinters.de/magazin/tiefschwarz-cmyk/" target="_blank">Reines und Tiefes Schwarz</a>
 
-Bei Druck-Erzeugnissen werden die Farben Cyan Magenta und Gelb nach subtraktiven Farbmischung gemischt und in der Regel wird die Farbe Schwarz zusätzlich verwendet, um den Kontrast zu erhöhen, da die CMY Farben gemeinsam kein so kräftiges Schwarz ergeben.
 Der wichtigste Kennwert eines Druckers ist seine Auﬂösung: Hierunter wird die Anzahl an Druckpunkten (dots) verstanden, die der Drucker auf einer Strecke von einem Inch (= 2,54 cm) ausdrucken kann. Die Einheit der Auﬂösung wird in dpi (dots per inch) angegeben. 
 Die Druckauﬂösung ist in den letzten Jahren ständig angestiegen, heutige Geräte erreichen bis zu 9.600 dpi. Viele Druckermodelle verwenden eine unterschiedliche Auﬂösung in horizontaler und vertikaler Richtung. Dieser Unterschied wird durch die Angabe zweier Auﬂösungen (z. B. 5.000 x 2.500 dpi) zum Ausdruck gebracht – im wahrsten Sinne des Wortes! Hö-hö!
 
@@ -105,7 +105,7 @@ Bei einem Scanvorgang wird das Dokument jeweils von einer Lichtquelle beleuchtet
 > Die Aufzeichnung der reflektierten Lichtwerte erfolgt bei Scannern mit winzigen lichtempfindlichem CMOS-Elementen (Complementary Mental Oxid Semiconductor)
 
 
-Diese CMOS-Bausteine erzeugen bei Auftreffen entsprechender Lichtstärke elektrische Ladungen, die anschließend mit dem Signal-Aufbereiter weiterverarbeitet werden. Durch den Einsatz von Spiegeln lassen sich störende Einflüsse wie Streulicht vermeiden. Um ein farbiges Dokument auffassen zu können, besitzen die CMOS-Bausteine der modernen Scanner jeweils einen Rot-, Grün- und Blaufilter, die die elektrischen Ladungen in unterschiedlichen Größen weitergeben, denn jede größe entspricht jeweils einem bestimmten Farbwert.
+Diese CMOS-Bausteine erzeugen bei Auftreffen entsprechender Lichtstärke elektrische Ladungen die der Signal-Aufbereiter weiter Verarbeitet. Durch den Einsatz von Spiegeln lassen sich störende Einflüsse wie Streulicht vermeiden. Um ein farbiges Dokument auffassen zu können, besitzen die CMOS-Bausteine der modernen Scanner jeweils einen Rot-, Grün- und Blaufilter, die die elektrischen Ladungen in unterschiedlichen Größen weitergeben, denn jede größe entspricht jeweils einem bestimmten Farbwert.
 Diese Farbwertsignale werden anschließend in ein Digitalsignal umgewandelt welches vom PC zu einer Bitmap-Grafik verarbeitet werden kann.
 
 ----
@@ -118,7 +118,7 @@ Diese Farbwertsignale werden anschließend in ein Digitalsignal umgewandelt welc
 
 *Abbildung 6 - Digitalkamera*
 
-Bei einer Digitalkamera gelangt das einfallende Licht über die Blende und eine oder mehrere Linsen auf den lichtempfindlichen CMOS-Chip. Dieser wandelt das Licht pixelweise in elektrische Signale, die vom nachfolgenden A/D Wandler digitalisiert werden. Die digitalisierten Daten werden kurzzeitig in einem Zwischenspeicher abgelegt und durch entsprechende Bildverarbeitungssoftwares die Bildqualität überprüft und ggf. automatisch Korrekturen vorgenommen, Pixelfehler beseitigt und die Daten komprimiert. Im Anschluss werden die Bilder im eingebauten TFT-Display angezeigt, auf die Speicherkarte geschrieben oder direkt über die eingebaute Schnittstelle (Interface) ausgegeben.
+Bei einer Digitalkamera gelangt das einfallende Licht über die Blende und eine oder mehrere Linsen auf den lichtempfindlichen CMOS-Chip. Dieser wandelt das Licht pixelweise in elektrische Signale, die der nachfolgenden A/D Wandler digitalisiert. Die digitalisierten Daten werden kurzzeitig in einem Zwischenspeicher abgelegt und durch entsprechende Bildverarbeitungssoftwares die Bildqualität überprüft und ggf. automatisch Korrekturen vorgenommen, Pixelfehler beseitigt und die Daten komprimiert. Im Anschluss zeigt der eingebaute TFT-Display die Bilder an, überschreibt sie auf die Speicherkarte oder gibt Sie direkt über die eingebaute Schnittstelle (Interface) aus.
 Die qualitätsbestimmenden Größen einer Digitalkamera sind die Pixelzahl, die Größe der lichtempfindlichen Aufnahmefläche CMOS-Chips und die Farbauflösung (Farbtiefe). Je kleiner hierbei ein einzelner Pixel ist, desto lichtunempfindlicher wird er.
 
 

@@ -110,7 +110,6 @@ Wenn ja, werden die Farben übereinander im kleinen Raster gedruckt und so sieht
 
 ---
 **Text:** Emre | **Bild:** Tim | **Quiz:** Luca
-| Augen
 
 Bildquellen:
 https://imgur.com/user/timhfg

@@ -42,7 +42,7 @@ Wenn wir nun die 8 und die 2 addieren, erhalten wir die Zahl 10<sub>10</sub>. So
 
 Aufgrund der Arbeitsweise eines Rechners müssen dezimale Zahlen in duale transformiert werden. In der IT-Technik werden nur binäre Signale verarbeitet.
 
-![](https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/benytt5d.png)
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/benytt5d.png" title="Binär"></a>
 
 ## Hexadezimalsystem
 Auch das Hexadezimalsystem funktioniert wieder nach dem gleichen Schema wie das Binär- und auch das Dezimalsystem.  

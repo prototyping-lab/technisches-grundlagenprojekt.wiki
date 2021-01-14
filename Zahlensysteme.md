@@ -34,8 +34,6 @@ Der größte Teiler aus der Zehner Potenzreihe, ist die 1000<sub>10</sub>, welch
 ## Binär-/ Dualsystem
 Während wir im Dezimalsystem die Basis 10 haben, wird im Dualsystem mit der Basis 2 gearbeitet. die Potenzen verhalten sich genau gleich wie im Dezimalsystem, sie sind also von Null aufsteigend. 
 
-<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/benytt5d.png" title="Kostenlos Bilder und Fotos hochladen" width="500px"></a> 
-
 Wo wir nun im Dezimalsystem die Einer-, Zehner- oder Hunderterstellen haben, sind im Dualsystem Einer-, Zweier-, oder Viererstellen.  
 Wenn wir also eine Binäre Zahl wie die 1010<sub>2</sub> in der Grafik unten haben, gehen wir genauso vor wie mit der 1010<sub>10</sub>, die wir bei den Dezimalzahlen als Beispiel hatten. 
 Die linke eins zeigt also an, dass wir eine Achterstelle haben. Die 0 rechts daneben zeigt uns eine Viererstelle an. Die darauffolgende 1 wieder, dass wir eine Zweierstelle haben und die ganz rechte 0, symbolisiert das wir keine Einerstelle haben.
@@ -44,7 +42,7 @@ Wenn wir nun die 8 und die 2 addieren, erhalten wir die Zahl 10<sub>10</sub>. So
 
 Aufgrund der Arbeitsweise eines Rechners müssen dezimale Zahlen in duale transformiert werden. In der IT-Technik werden nur binäre Signale verarbeitet.
 
-![](https://codimd.s3.shivering-isles.com/demo/uploads/upload_7f87b5b933aef7d8cbd677e16a19a960.png)
+![](https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/benytt5d.png)
 
 ## Hexadezimalsystem
 Auch das Hexadezimalsystem funktioniert wieder nach dem gleichen Schema wie das Binär- und auch das Dezimalsystem.  

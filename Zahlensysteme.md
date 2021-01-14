@@ -26,7 +26,7 @@ Bei den Einern ist die Potenz der Basis eine 0, bei den Zehnern die 1, den Hunde
 In der Grafik haben wir als Beispiel die Zahl 1010<sub>10</sub> genommen.  
 Der größte Teiler aus der Zehner Potenzreihe, ist die 1000<sub>10</sub>, welche 1 Mal hinein passt. Es bleibt als Rest die 10 Übrig. In die 10 passt nun kein vollständiger Hunderter mehr hinein, also steht in der Tabelle eine 0. Danach folgt wieder ein Zehner und zum Schluss bleibt kein Rest mehr, weshalb bei der Einerstelle wieder eine Null steht.
 
-<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210115/33o29ccs.png" title="Kostenlos Bilder und Fotos hochladen"></a>
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210115/7jxfc48f.png" title="Kostenlos Bilder und Fotos hochladen" width="500"></a>
 
 ## Binär-/ Dualsystem
 Während wir im Dezimalsystem die Basis 10 haben, wird im Dualsystem mit der Basis 2 gearbeitet. die Potenzen verhalten sich genau gleich wie im Dezimalsystem, sie sind also von Null aufsteigend. 
@@ -39,7 +39,7 @@ Wenn wir nun die 8 und die 2 addieren, erhalten wir die Zahl 10<sub>10</sub>. So
 
 Aufgrund der Arbeitsweise eines Rechners müssen dezimale Zahlen in duale transformiert werden. In der IT-Technik werden nur binäre Signale verarbeitet.
 
-<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/fveid6t5.png" title="Dezimal"></a>
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210115/lkwu8kij.png" title="Kostenlos Bilder und Fotos hochladen" width="500"></a>
 
 ## Hexadezimalsystem
 Auch das Hexadezimalsystem funktioniert wieder nach dem gleichen Schema wie das Binär- und auch das Dezimalsystem.  

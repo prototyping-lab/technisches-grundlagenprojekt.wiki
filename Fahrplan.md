@@ -23,7 +23,7 @@
 | Recherche               | 03. NOV 2020   |Netzwerk Technologien|
 | Referate + Quiz 10-12   | 10. NOV 2020   |[Ethernet](Ethernet), [Netzwerke](Netzwerke), [Wlan](WLAN)|
 
-| Recherche               | 17. NOV 2020   |Netzwerk Protokolle  |
+| Recherche               | 17. NOV 2020   |Netzwerk Protokolle|
 | Referate + Quiz 13-15   | 01. DEZ 2020   |[Internetprotokolle](Internetprotokolle), [Transportprotokolle](Transportprotokolle), [Anwendungs-Protokolle I (HTTP&DNS)](Anwendungs-Protokolle-I-(Web-Protokolle)-HTTP-&-Co), [Anwendungs-Protokolle II (IoT-Protokolle)](Anwendungs-Protokolle-II-(IoT-Protokolle))|
 
 

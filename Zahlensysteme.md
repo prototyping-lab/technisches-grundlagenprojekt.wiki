@@ -19,8 +19,7 @@ Um zu zeigen, in welchem Zahlensystem sich eine Zahl befindet, hängt man einen 
 
 Das jeweilige Zahlensystem muss immer mit dem sogenannten Index gekennzeichnet werden.
 
-![](https://codimd.s3.shivering-isles.com/demo/uploads/upload_2886ac66c58884d15c9dc6c9a60dd3eb.png)
-## Dezimalsystem
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/benytt5d.png" title="Binär"></a>
 
 Im Dezimalsystem wird mit der Basis 10 gezählt.
 In der Grundschule haben wahrscheinlich einige die Schreibweise kennen gelernt, bei der über die entsprechenden Stellen einer Zahl die Einerstellen, Zehnerstellen, Hunderterstellen und Tausenderstellen geschrieben werden. Das ist auch in der Grafik unten zu sehen.  
@@ -42,7 +41,7 @@ Wenn wir nun die 8 und die 2 addieren, erhalten wir die Zahl 10<sub>10</sub>. So
 
 Aufgrund der Arbeitsweise eines Rechners müssen dezimale Zahlen in duale transformiert werden. In der IT-Technik werden nur binäre Signale verarbeitet.
 
-<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/benytt5d.png" title="Binär"></a>
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/fveid6t5.png" title="Kostenlos Bilder und Fotos hochladen"></a>
 
 ## Hexadezimalsystem
 Auch das Hexadezimalsystem funktioniert wieder nach dem gleichen Schema wie das Binär- und auch das Dezimalsystem.  

@@ -26,7 +26,7 @@ Bei den Einern ist die Potenz der Basis eine 0, bei den Zehnern die 1, den Hunde
 In der Grafik haben wir als Beispiel die Zahl 1010<sub>10</sub> genommen.  
 Der größte Teiler aus der Zehner Potenzreihe, ist die 1000<sub>10</sub>, welche 1 Mal hinein passt. Es bleibt als Rest die 10 Übrig. In die 10 passt nun kein vollständiger Hunderter mehr hinein, also steht in der Tabelle eine 0. Danach folgt wieder ein Zehner und zum Schluss bleibt kein Rest mehr, weshalb bei der Einerstelle wieder eine Null steht.
 
-<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/benytt5d.png" title="Binär"></a>
+<a https://www.directupload.net/file/d/6064/fa8cnoex_png.htm" title="Binär"></a>
 
 
 ## Binär-/ Dualsystem

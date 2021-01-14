@@ -11,7 +11,7 @@ Um eine Binärzahl zu schreiben (Bsp. 1111<sub>2</sub>), benötigt man viel Plat
 
 Eine Gruppe aus 4 Binärziffern lässt sich also immer mit einer Hexadezimalzahl darstellen (2<sup>4</sup> = 16).
 
-![Lookup-Table](https://raw.githubusercontent.com/prototyping-lab/technisches-grundlagenprojekt/master/Bilder/lookup-table.png) 
+<a href="https://www.directupload.net/file/d/6064/93qxva2e_png.htm" target="_blank"><img src="https://s12.directupload.net/images/210115/temp/93qxva2e.png" border="1" title="Kostenlos Bilder und Fotos hochladen"></a>
 
 #### Unterscheidung der Zahlensysteme
 

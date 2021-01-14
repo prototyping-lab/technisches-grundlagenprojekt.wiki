@@ -12,7 +12,7 @@ Um eine Binärzahl zu schreiben (Bsp. 1111<sub>2</sub>), benötigt man viel Plat
 Eine Gruppe aus 4 Binärziffern lässt sich also immer mit einer Hexadezimalzahl darstellen (2<sup>4</sup> = 16).
 
 ![Lookup-Table](https://www.directupload.net/file/d/6064/33o29ccs_png.htm) 
-
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210115/33o29ccs.png" title="Kostenlos Bilder und Fotos hochladen" width="700"></a>
 #### Unterscheidung der Zahlensysteme
 
 Um zu zeigen, in welchem Zahlensystem sich eine Zahl befindet, hängt man einen sogenannten Index an die Zahl an. Eine 10 kann zum Beispiel entweder eine Binärzahl, Dezimalzahl oder eine Hexadezimalzahl sein. Um diese Verwechslung zu vermeiden, schreibt man also 10<sub>10</sub> für das Dezimalsystem und 10<sub>2</sub> um zu symbolisieren, dass eine Binärzahl gemeint ist, bzw. 10<sub>16</sub> bei einer Zahl im Hexadezimalsystem.

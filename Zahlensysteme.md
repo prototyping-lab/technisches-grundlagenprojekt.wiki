@@ -26,7 +26,7 @@ Bei den Einern ist die Potenz der Basis eine 0, bei den Zehnern die 1, den Hunde
 In der Grafik haben wir als Beispiel die Zahl 1010<sub>10</sub> genommen.  
 Der größte Teiler aus der Zehner Potenzreihe, ist die 1000<sub>10</sub>, welche 1 Mal hinein passt. Es bleibt als Rest die 10 Übrig. In die 10 passt nun kein vollständiger Hunderter mehr hinein, also steht in der Tabelle eine 0. Danach folgt wieder ein Zehner und zum Schluss bleibt kein Rest mehr, weshalb bei der Einerstelle wieder eine Null steht.
 
-<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210115/7jxfc48f.png" title="Kostenlos Bilder und Fotos hochladen" width="500"></a>
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210115/aadithss.png" title="Kostenlos Bilder und Fotos hochladen" width="1080"></a>
 
 ## Binär-/ Dualsystem
 Während wir im Dezimalsystem die Basis 10 haben, wird im Dualsystem mit der Basis 2 gearbeitet. die Potenzen verhalten sich genau gleich wie im Dezimalsystem, sie sind also von Null aufsteigend. 
@@ -52,7 +52,7 @@ Das liegt daran, dass wir Ziffern von 0 bis 9 haben, hier jede Stelle jedoch 16 
 
 Ansonsten gehen wir wieder die einzelnen Stellen von links nach rechts durch und schreiben uns heraus, wie oft die einzelnen Stellen in der Hexadezimalzahl vorkommen (Beispiel siehe Grafik). So können wir die Hexadezimalzahl in eine Dezimalzahl umrechnen.
 
-<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210115/33o29ccs.png" title="Kostenlos Bilder und Fotos hochladen" width="500"></a>
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210115/wumf625r.png" title="Kostenlos Bilder und Fotos hochladen" width="1080"></a>
 
 ## Quiz
 [Teste dein Wissen](https://docs.google.com/forms/d/e/1FAIpQLSfXIkcVCIhrjinNUnThLmMph7-aaaTI-jY5NCp8acal9_OXIQ/viewform)

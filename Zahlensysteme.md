@@ -57,4 +57,5 @@ Ansonsten gehen wir wieder die einzelnen Stellen von links nach rechts durch und
 ## Quiz
 [Teste dein Wissen](https://docs.google.com/forms/d/e/1FAIpQLSfXIkcVCIhrjinNUnThLmMph7-aaaTI-jY5NCp8acal9_OXIQ/viewform)
 
+## Credits
 **Text:** Marvin | **Bild:** Nyal | **Quiz:** Jannes

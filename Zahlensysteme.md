@@ -19,8 +19,6 @@ Um zu zeigen, in welchem Zahlensystem sich eine Zahl befindet, hängt man einen 
 
 Das jeweilige Zahlensystem muss immer mit dem sogenannten Index gekennzeichnet werden.
 
-<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/benytt5d.png" title="Binär"></a>
-
 Im Dezimalsystem wird mit der Basis 10 gezählt.
 In der Grundschule haben wahrscheinlich einige die Schreibweise kennen gelernt, bei der über die entsprechenden Stellen einer Zahl die Einerstellen, Zehnerstellen, Hunderterstellen und Tausenderstellen geschrieben werden. Das ist auch in der Grafik unten zu sehen.  
 Bei den Einern ist die Potenz der Basis eine 0, bei den Zehnern die 1, den Hundertern die 2 und so weiter. Nach diesem Schema funktionieren auch die anderen Zahlensysteme, nur das die Basis eine andere ist.  
@@ -28,7 +26,7 @@ Bei den Einern ist die Potenz der Basis eine 0, bei den Zehnern die 1, den Hunde
 In der Grafik haben wir als Beispiel die Zahl 1010<sub>10</sub> genommen.  
 Der größte Teiler aus der Zehner Potenzreihe, ist die 1000<sub>10</sub>, welche 1 Mal hinein passt. Es bleibt als Rest die 10 Übrig. In die 10 passt nun kein vollständiger Hunderter mehr hinein, also steht in der Tabelle eine 0. Danach folgt wieder ein Zehner und zum Schluss bleibt kein Rest mehr, weshalb bei der Einerstelle wieder eine Null steht.
 
-![](https://codimd.s3.shivering-isles.com/demo/uploads/upload_af76db0434fae61d88dfe96c000b21d1.png)
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/fveid6t5.png" title="Dezimal"></a>
 
 ## Binär-/ Dualsystem
 Während wir im Dezimalsystem die Basis 10 haben, wird im Dualsystem mit der Basis 2 gearbeitet. die Potenzen verhalten sich genau gleich wie im Dezimalsystem, sie sind also von Null aufsteigend. 
@@ -41,7 +39,7 @@ Wenn wir nun die 8 und die 2 addieren, erhalten wir die Zahl 10<sub>10</sub>. So
 
 Aufgrund der Arbeitsweise eines Rechners müssen dezimale Zahlen in duale transformiert werden. In der IT-Technik werden nur binäre Signale verarbeitet.
 
-<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/fveid6t5.png" title="Kostenlos Bilder und Fotos hochladen"></a>
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/benytt5d.png" title="Binär"></a>
 
 ## Hexadezimalsystem
 Auch das Hexadezimalsystem funktioniert wieder nach dem gleichen Schema wie das Binär- und auch das Dezimalsystem.  

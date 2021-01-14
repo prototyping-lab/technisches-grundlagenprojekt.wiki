@@ -32,7 +32,9 @@ Der größte Teiler aus der Zehner Potenzreihe, ist die 1000<sub>10</sub>, welch
 ![](https://codimd.s3.shivering-isles.com/demo/uploads/upload_af76db0434fae61d88dfe96c000b21d1.png)
 
 ## Binär-/ Dualsystem
-Während wir im Dezimalsystem die Basis 10 haben, wird im Dualsystem mit der Basis 2 gearbeitet. die Potenzen verhalten sich genau gleich wie im Dezimalsystem, sie sind also von Null aufsteigend.  
+Während wir im Dezimalsystem die Basis 10 haben, wird im Dualsystem mit der Basis 2 gearbeitet. die Potenzen verhalten sich genau gleich wie im Dezimalsystem, sie sind also von Null aufsteigend. 
+
+<a href="https://www.directupload.net" target="_blank"><img src="https://s12.directupload.net/images/210114/benytt5d.png" title="Kostenlos Bilder und Fotos hochladen"></a> 
 
 Wo wir nun im Dezimalsystem die Einer-, Zehner- oder Hunderterstellen haben, sind im Dualsystem Einer-, Zweier-, oder Viererstellen.  
 Wenn wir also eine Binäre Zahl wie die 1010<sub>2</sub> in der Grafik unten haben, gehen wir genauso vor wie mit der 1010<sub>10</sub>, die wir bei den Dezimalzahlen als Beispiel hatten. 

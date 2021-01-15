@@ -17,7 +17,7 @@
 | Format                  | Datum          | Thema               |
 |-------------------------|----------------|---------------------|
 | Referate + Quiz 4-6     | 13. OCT 2020   |Wie sehen wir, [Bild- und Videoformate](Bild-und-Videoformat), Hardware|
-| Referate + Quiz         | 20. OCT 2020   |[Augen & Farben](Augen-&-Farben)
+| Referate + Quiz         | 20. OCT 2020   |[Augen & Farben](Augen-&-Farben), [Displays, Scanner und Digitalkameras] (Displays,-Scanner-und-Digitalkameras)
 | Recherche               | 20. OCT 2020   |[Biologisches Hören und Sounds in der Gestaltung](Biologisches-Hören-und-Sounds-in-der-Gestaltung), Ohren und Sound      |
 | Referate + Quiz 7-9     | 27. OCT 2020   |Wie hören wir, Audioformate, [Mikrofon- und Lautsprecher-Typen](Mikrofon-und-Lautsprecher-Typen)|
 | Recherche               | 03. NOV 2020   |Netzwerk Technologien|

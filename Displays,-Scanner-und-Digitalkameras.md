@@ -114,7 +114,7 @@ Diese Farbwertsignale werden anschließend in ein Digitalsignal umgewandelt welc
 > Ein digitaler Fotoapparat, auch Digitalkamera genannt, ist ein Fotoapparat, bei dem das Aufnahmemedium Film durch einen elektronischen Bildwandler (Sensor) ersetzt wurde. 
 > 
 
-<img src="https://i.imgur.com/syZXN6V.jpg" alt="Digitalkamera" width="800" height="540">
+<img src="https://i.imgur.com/syZXN6V.jpg" alt="Digitalkamera" width="500">
 
 *Abbildung 6 - Digitalkamera*
 
@@ -123,7 +123,7 @@ Die qualitätsbestimmenden Größen einer Digitalkamera sind die Pixelzahl, die 
 
 
 
-<img src="https://i.imgur.com/X4w1k3c.png" alt="Aufbau_Digitalkamera" width="800" height="400">
+<img src="https://i.imgur.com/X4w1k3c.png" alt="Aufbau_Digitalkamera" width="500">
 
 *Abbildung 7 - Aufbau einer Digitalkamera*
 

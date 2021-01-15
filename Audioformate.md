@@ -31,26 +31,26 @@ MP3 ist das am weitesten verbreitete Audioformat auf der Welt. Es wurde mit MP3 
 Die Höhe der Bitrate kann auch manuell angpasst werden. 192 kBit/s entsprechen in etwa CD-Qualität.
 Bei Bitraten höher als 192 kBit/s hört es sich für den Menschen unkomprimiert an. Bitraten darunter werden zum Beispiel im Radio verwendet.
 
-###1.4.2 AAC
+### 1.4.2 AAC
 AAC ( Advanced Audio Coding ) kann man als Nachfolger des MP3 Formats sehen. Das Ziel der Entwickler war die Größe noch weiter zu verringern und dabei dieselbe Qualität zu behalten. AAC wird immer häufiger verwendet, vorallem bei Internet Radios und Musik Websiten.
 
-###1.4.3 WMA
+### 1.4.3 WMA
 Auch WMA weist eine hohe Komprimierung auf. Das Verfahren zur Verkleinerung der Audiodatei ähnelt dem der MP3 und auch die Qualität ist vergleichbar. Bei niedrigen Bitraten hat WMA allerdings die Nase vorn. Die Datei lässt sich somit bei einer hohen Qualität stark verkleinern.
 
-###1.4.4 Opus
+### 1.4.4 Opus
 Wurde vorallem für Echtzeitübertragungen, also Straming entwickelt, und ermöglicht eine hohe Qualität mit minimaler Verzögerung.
 
 ![](https://i.ibb.co/BVtNXDt/Bild1.png)
 
-#2. MIDI
+# 2. MIDI
 MIDI ( Musical Instrument Digital Interface ) ist ein Tool welches die Kommunikation zwischen Musikinstrument und anderer Hardware erlaubt. MIDI wurde 1982 als Standart für Musik-Hardware Kommunikation eingeführt.
 Kann mit hilfe von VST Plugins nahezu jedes Instrument das man benötigt erstellen.
 ![](https://i.ibb.co/nj4qxvD/Midi.png)
 
-##2.1 VST Plugins
+## 2.1 VST Plugins
 VST ( Virtual Studio Technology ) ist eine Programmierschnittstelle für Audio-Plug-ins. Technisch formuliert ermöglicht VST den Dialog zwischen einem VST-Host und virtuellen Instrumenten und Effekten, die sich dadurch innerhalb des Sequenzer-Programms als Plug-in betreiben lassen.
 
-###2.1.1 VST - Host
+### 2.1.1 VST - Host
 Ein VST-Host ist eine Software oder eine Hardware, die mit VST-Plugins kommunizieren kann.
 
 Alles verstanden? Teste dein Wissen!

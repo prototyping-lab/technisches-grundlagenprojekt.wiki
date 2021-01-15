@@ -56,4 +56,4 @@ Ein VST-Host ist eine Software oder eine Hardware, die mit VST-Plugins kommunizi
 Alles verstanden? Teste dein Wissen!
 https://forms.gle/AFaS4ekxnDYXTx6KA
 
-Text: Paul | Bild: Luca | Quiz: Joschua
+Text: Paul | Bild: Luca | Quiz: Henrik

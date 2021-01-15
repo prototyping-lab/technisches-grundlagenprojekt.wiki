@@ -127,7 +127,7 @@ Die qualitätsbestimmenden Größen einer Digitalkamera sind die Pixelzahl, die 
 
 *Abbildung 7 - Aufbau einer Digitalkamera*
 
-
+**Text:** Nyal,  **Bild:** Agnes,  **Quiz:** Nadine
 
 ## Quiz:
 

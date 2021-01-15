@@ -31,7 +31,7 @@ Die Monitortechnologie bietet zwei wesentliche Medientypen.
 Röhrenmonitore stellen Bilder durch Ablenken von Elektronenstrahlen dar, indem am hinteren Ende der Röhre die Kathode ein Elektronenstrahl erzeugt, der in Richtung Anzeigefläche gerichtet ist und dort auf die Scheibe prallt. Jede Kathodenstrahl-Röhre verfügt über drei Kathoden. Jeweils eine für die Farben Rot, Grün und Blau (Grundfarben).
 Bevor die Strahlen jedoch verwendet werden können, verläuft ihr Weg durch eine Loch- oder eine Streifenmaske , in derer die drei Elektronenstrahlen (Rot, Grün und Blau) so gebündelt werden, dass sie exakt ihre Farbe im Phosphor innerhalb der Scheibe treffen. Je besser dies gelingt, desto hochwertiger und klarer ist die Bilddarstellung. Bei Röhrenmonitore handelt es sich um eine additive Farbmischung, je nachdem welcher der drei Farbpunkte innerhalb eines Farbtripels (RGB) leuchtet, ergibt sich ein sogenannter Pixel-Farbpunkt. Leuchten beispielsweise Rot und Grün, ergibt sich die Farbe Gelb.
  
- <img src="https://i.imgur.com/c0Gh543.png" alt="Röhrenmonitore" width="800" height="350">
+ <img src="https://i.imgur.com/c0Gh543.png" alt="Röhrenmonitore" width="500">
  
 
 *Abbildung 2 - Kombinationen der Elektronenstrahlen*
@@ -72,7 +72,7 @@ OLED sind flexible Kunststoff-Displays aus organischen Leuchtdioden. Derzeit gib
 > 
 
 
-<img src="https://i.imgur.com/LiPxtYE.jpg" alt="Drucker" width="800" height="700">
+<img src="https://i.imgur.com/LiPxtYE.jpg" alt="Drucker" width="400" >
 
 *Abbildung 4 - Drucker*
 

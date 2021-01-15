@@ -11,7 +11,7 @@ Man unterscheidet zwei Kategorien der Darstellungsmedien:
 > Ein Bildschirm (auch Monitor bzw. englisch Screen oder Display) ist eine elektrisch angesteuerte Anzeige zur optischen Signalisierung von veränderlichen Informationen wie Zeichen und Bilder.
 > 
 
-<img src="https://i.imgur.com/ZPoboMG.png" alt="Monitore" width="800" height="500">
+<img src="https://i.imgur.com/ZPoboMG.png" alt="Monitore" width="500" height="300">
 
 
 *Abbildung 1 - Computer-Monitor*

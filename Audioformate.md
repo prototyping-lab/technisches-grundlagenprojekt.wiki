@@ -40,13 +40,12 @@ Auch WMA weist eine hohe Komprimierung auf. Das Verfahren zur Verkleinerung der 
 ###1.4.4 Opus
 Wurde vorallem für Echtzeitübertragungen, also Straming entwickelt, und ermöglicht eine hohe Qualität mit minimaler Verzögerung.
 
-Bild1
+![](https://i.ibb.co/BVtNXDt/Bild1.png)
 
 #2. MIDI
 MIDI ( Musical Instrument Digital Interface ) ist ein Tool welches die Kommunikation zwischen Musikinstrument und anderer Hardware erlaubt. MIDI wurde 1982 als Standart für Musik-Hardware Kommunikation eingeführt.
 Kann mit hilfe von VST Plugins nahezu jedes Instrument das man benötigt erstellen.
-
-Midi
+![](https://i.ibb.co/nj4qxvD/Midi.png)
 
 ##2.1 VST Plugins
 VST ( Virtual Studio Technology ) ist eine Programmierschnittstelle für Audio-Plug-ins. Technisch formuliert ermöglicht VST den Dialog zwischen einem VST-Host und virtuellen Instrumenten und Effekten, die sich dadurch innerhalb des Sequenzer-Programms als Plug-in betreiben lassen.
